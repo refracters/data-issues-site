@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T17:55:05.473Z",
+  "generated_at": "2026-12-31T18:05:06.821Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9578469355880777,
+      "score": 1.9564980701161234,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6033488476184795,
+      "score": 0.6029331683264456,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -586,7 +586,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07238671682213636,
+      "score": 0.07233684574121849,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -731,7 +731,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4360785609966926,
+      "score": 1.4350891696654646,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -770,7 +770,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08091125071072591,
+      "score": 0.08085550662246627,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -855,7 +855,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4588586955354509,
+      "score": 0.4585425632374335,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1165,45 +1165,6 @@
       "images": []
     },
     {
-      "id": "1561236997413019711",
-      "title": "Missing German Title",
-      "body": "Missing German Title for\nThe Arena (2026) Series",
-      "author_key": "Amber Badger",
-      "posted_at": "2026-10-18T04:38:26.564Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "This is the original Title L'Arène",
-          "date": "2026-10-18T04:39:17.578Z",
-          "is_team": false,
-          "author_key": "Amber Badger",
-          "reactions": []
-        },
-        {
-          "text": "i guess it's solved already?",
-          "date": "2026-12-31T17:25:07.917Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Lilac Tern",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1555162621043413093",
       "title": "Show still in production shows up in 'not yet started'",
       "body": "I've got a show appearing within the 'Not Yet Started' section while this show is currently still in production.\nEpisode 1 has no release date on TMDB\n\nThe show in question:\nName; Saep on the Beach\nTMDB Link: https://www.themoviedb.org/tv/335395-on-the-beach\nRefract Link: https://getrefract.app/item/tv/335395\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released\n\nThank you for all the work put into the app 💜",
@@ -1403,7 +1364,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.8768279717997263,
+      "score": 1.875534924625332,
       "reactions": [
         {
           "emoji": "💜",
@@ -1481,10 +1442,10 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.924963487829503,
+      "score": 11.916747742660323,
       "reactions": [],
-      "comments_count": 42,
-      "activity_7d": 18,
+      "comments_count": 44,
+      "activity_7d": 21,
       "comments": [
         {
           "text": "https://discord.com/channels/1490347491151970366/1554288868881207337\none more show and movie - and some dead duplicates too",
@@ -1661,15 +1622,6 @@
           "reactions": []
         },
         {
-          "text": "The series The Bear (Hulu 2023) is being treated as a 16-hour film rather than as a series with 4 seasons.",
-          "date": "2026-12-17T05:30:28.964Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
           "text": "I'll check all these tomorrow, I've set up something to clean these once and for all, once a day, as this is a TMDB glitch",
           "date": "2026-12-17T15:25:22.576Z",
           "is_team": true,
@@ -1828,7 +1780,12 @@
           "team_role": "mod",
           "author_key": "Coral Badger",
           "team_name": "megtortem",
-          "reactions": []
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
         },
         {
           "text": "this one is fixed",
@@ -1837,7 +1794,12 @@
           "team_role": "mod",
           "author_key": "Coral Badger",
           "team_name": "megtortem",
-          "reactions": []
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
         },
         {
           "text": "this one is fixed",
@@ -1846,7 +1808,44 @@
           "team_role": "mod",
           "author_key": "Coral Badger",
           "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:55:36.227Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
           "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:56:02.502Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:56:19.634Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
         }
       ],
       "images": []
@@ -2495,7 +2494,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006666283839051719,
+      "score": 0.00006661691079560003,
       "reactions": [
         {
           "emoji": "👍",
@@ -2738,7 +2737,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006988687779086795,
+      "score": 0.00006983872898276588,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2805,7 +2804,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000059863490347208725,
+      "score": 0.00005982224718683079,
       "reactions": [
         {
           "emoji": "💗",
@@ -2887,7 +2886,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019799176596643458,
+      "score": 0.000019785535884900952,
       "reactions": [
         {
           "emoji": "💜",
@@ -2919,7 +2918,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.0000595890410623573,
+      "score": 0.00005954798698477097,
       "reactions": [
         {
           "emoji": "💜",
@@ -3055,7 +3054,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006526829262400653,
+      "score": 0.00006522332580625712,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3198,7 +3197,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010850226220292632,
+      "score": 0.000010842750919110783,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3287,7 +3286,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009804615039076712,
+      "score": 0.0000097978601153635,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3358,7 +3357,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.424192566483659e-7,
+      "score": 7.419077643131857e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3561,7 +3560,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000002111536149042052,
+      "score": 0.0000021100813988506756,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3793,7 +3792,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9172327458035527,
+      "score": 1.9159118616192448,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -3874,7 +3873,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2820606788369851,
+      "score": 0.2818663521489466,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3927,7 +3926,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.17045748882521247,
+      "score": 0.170340051544017,
       "reactions": [
         {
           "emoji": "👍",
@@ -4072,7 +4071,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8905277204984227,
+      "score": 0.8899141883207208,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4300,6 +4299,69 @@
       ]
     },
     {
+      "id": "1561236997413019711",
+      "title": "Missing German Title",
+      "body": "Missing German Title for\nThe Arena (2026) Series",
+      "author_key": "Amber Badger",
+      "posted_at": "2026-10-18T04:38:26.564Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T18:01:29.170Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T18:01:29.170Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 3,
+      "comments": [
+        {
+          "text": "This is the original Title L'Arène",
+          "date": "2026-10-18T04:39:17.578Z",
+          "is_team": false,
+          "author_key": "Amber Badger",
+          "reactions": []
+        },
+        {
+          "text": "i guess it's solved already?",
+          "date": "2026-12-31T17:25:07.917Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Tern",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "Yes its fixed",
+          "date": "2026-12-31T17:58:38.210Z",
+          "is_team": false,
+          "author_key": "Amber Badger",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "thanks :octolove:",
+          "date": "2026-12-31T18:01:25.392Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Tern",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1560766774507733124",
       "title": "Mean Girls - Extra Entry?",
       "body": "This seems to be a phantom record that came over with my import. I thought I had marked Mean Girls, the 2004 movie but instead I have this one on my account, which I could not find a corresponding link to on TMDB or on the internet. \n\nIncluding two screenshots, one from before the episode revamp. Thanks!\n\n[name removed] is the account name in case it's needed.",
@@ -4496,7 +4558,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000039510394788086126,
+      "score": 0.00003948317396385098,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4603,7 +4665,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008401413679198469,
+      "score": 0.000008395625495954175,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4742,7 +4804,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004339731012686271,
+      "score": 0.000004336741139875393,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4847,7 +4909,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001248347482184801,
+      "score": 0.000001247487428834812,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4977,7 +5039,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.365782808825878e-7,
+      "score": 9.359330220107606e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5142,7 +5204,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4137390899690084,
+      "score": 0.4134540429805474,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5230,7 +5292,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.721086147209511,
+      "score": 0.7205893523944541,
       "reactions": [
         {
           "emoji": "✅",
@@ -5475,7 +5537,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.477374217982259,
+      "score": 7.472222654946261,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5896,7 +5958,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.4119115612537292,
+      "score": 0.41162777334754785,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6056,7 +6118,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000001249828759759335,
+      "score": 0.0000012489676858779969,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6124,7 +6186,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00025877411280780257,
+      "score": 0.00025859582948061416,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6286,7 +6348,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009629804776416669,
+      "score": 0.00009623170288843372,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6433,7 +6495,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006256643403451389,
+      "score": 0.00000625233286716591,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6605,7 +6667,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3399755353835387e-7,
+      "score": 1.3390523545668505e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6648,7 +6710,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003955079762232209,
+      "score": 0.000003952354896241348,
       "reactions": [
         {
           "emoji": "💜",
