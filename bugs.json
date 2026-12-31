@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T17:35:08.248Z",
+  "generated_at": "2026-12-31T17:45:09.348Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9605351640540858,
+      "score": 1.959185003370991,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.604177277828022,
+      "score": 0.6037611993913282,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -506,7 +506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.17069153606627863,
+      "score": 0.17057398601914905,
       "reactions": [
         {
           "emoji": "👍",
@@ -641,7 +641,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07248610765253533,
+      "score": 0.07243618868427736,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -786,7 +786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4380503736021228,
+      "score": 1.4370600322349563,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -825,7 +825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08102234618168801,
+      "score": 0.08096654856669373,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -910,7 +910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4594887330449169,
+      "score": 0.4591722971895153,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1458,7 +1458,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.879404956898961,
+      "score": 1.8781106681114181,
       "reactions": [
         {
           "emoji": "💜",
@@ -1536,7 +1536,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.94133709994462,
+      "score": 11.933113465831072,
       "reactions": [],
       "comments_count": 41,
       "activity_7d": 11,
@@ -2536,7 +2536,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006675437002995684,
+      "score": 0.00006670839833432416,
       "reactions": [
         {
           "emoji": "👍",
@@ -2779,7 +2779,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006998283620869052,
+      "score": 0.0000699346411670138,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2846,7 +2846,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000059945686118441355,
+      "score": 0.00005990440335544776,
       "reactions": [
         {
           "emoji": "💗",
@@ -2928,7 +2928,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019826361924139282,
+      "score": 0.000019812708114276762,
       "reactions": [
         {
           "emoji": "💜",
@@ -2943,44 +2943,6 @@
           "url": "./assets/bugs/1548620039089815623/1548620040092524594.webp"
         }
       ]
-    },
-    {
-      "id": "1548608275778371594",
-      "title": "24 incorrectly categorized as movie instead of TV series",
-      "body": "24 is in the system as a movie, but it was actually a TV show with six seasons of 24 episodes and a 7th season with 12 episodes.\n\n📱 via app · SM-S721W · samsung/r12scs/r12s:16/BP4A.251205.006/S721WVLUBDZDP:user/release-keys 16 · v1.6.723-01a091ce",
-      "author_key": "Silver Panda",
-      "posted_at": "2026-09-13T08:16:24.696Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.00003956464467148706,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "This is the movie \nhttps://getrefract.app/item/movie/1973\nhttps://getrefract.app/item/tv/1973\nThis is the TV show entry on TMDB https://www.themoviedb.org/tv/1973-24",
-          "date": "2026-09-13T08:30:48.986Z",
-          "is_team": false,
-          "author_key": "Azure Heron",
-          "reactions": []
-        },
-        {
-          "text": "https://getrefract.app/item/movie/1973 - this one shouldn't be there, indeed.",
-          "date": "2026-09-13T08:42:16.801Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Sage Panda",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": []
     },
     {
       "id": "1545385020280021082",
@@ -2998,7 +2960,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005967086000005565,
+      "score": 0.00005962976650141538,
       "reactions": [
         {
           "emoji": "💜",
@@ -3134,7 +3096,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000065357909477587,
+      "score": 0.00006531289948168196,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3277,7 +3239,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010865124160707582,
+      "score": 0.000010857641681572449,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3366,7 +3328,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009818077299464474,
+      "score": 0.000009811315889520716,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3397,7 +3359,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008412949269134852,
+      "score": 0.00000840715552794606,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3508,7 +3470,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.434386379611513e-7,
+      "score": 7.429266544794609e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3550,54 +3512,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1531489271179903008",
-      "title": "Cunk on Earth doesn’t its episodes",
-      "body": "The show Cunk on Earth is lacking a lot of information on its page, it doesn’t say if it’s ended or returning and when I scroll to mark any episode they don’t show up.",
-      "author_key": "Amber Robin",
-      "posted_at": "2026-07-28T02:31:35.944Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔢 Episode Count",
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "can you try this one please?\nhttps://getrefract.app/item/tv/79063",
-          "date": "2026-07-28T04:28:57.893Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Velvet Lynx",
-          "team_name": "Eli",
-          "reactions": [
-            {
-              "emoji": "❤️",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "This one actually works, thank you! I actually think it puts two diferente shows as two seasons of the same show, but it is perfect for me",
-          "date": "2026-07-28T11:07:08.122Z",
-          "is_team": false,
-          "author_key": "Amber Robin",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1531489271179903008/1531489272144728204.webp"
-        }
-      ]
     },
     {
       "id": "1512575093010599957",
@@ -3745,38 +3659,6 @@
       ]
     },
     {
-      "id": "1538921459169099917",
-      "title": "Remove Fear the walking dead Flight 462",
-      "body": "Hi, as detailed in a bug ticket, the series Fear the walking dead appear like a standalone serie but is a TV speciali on TVDB. It need to be fixed on refract side, as said by moderator.",
-      "author_key": "Velvet Badger",
-      "posted_at": "2026-08-17T14:44:27.644Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔢 Episode Count",
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "as mentioned in the bug report, fear the walking dead: flight 462 is still displayed on refract after being deleted from TMDB, needs updating on refract side",
-          "date": "2026-08-17T14:54:41.018Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Azure Fox",
-          "team_name": "Eli",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1537475378086420612",
       "title": "Combined genres on TV shows but not on movies / missing genres from TV shows",
       "body": "So I realise this is an issue with TMDB - in their database, for whatever reason, they have completely different genres for movies and TV shows. TV shows have some combined genres like Action & Adventure and Sci-fi & Fantasy, which are separate genres for movies. They also are missing some rather big genres like Horror and Romance, which are available only for movies. But having looked on their forums it doesn't seem like there are any plans to fix this on their end despite people asking for it for years.\n\nSo I'm wondering whether it would be possible/if there are plans for Refract to fix this in its own database? Or alternatively, maybe use the genres from TVDB as these seem to be more accurate and consistent? (Though I appreciate there are worries TVDB could go the same way as TV Time, but maybe it could work as a temporary fix at least until our own catalog is ready)\n\nJust a thought anyway and this might be something that's already been thought of - if so, ignore me! But I can't find a dedicated post for this so thought I'd raise it just in case. Thank you all for your hard work 😊",
@@ -3791,7 +3673,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000211443540101097,
+      "score": 0.0000021129792539355584,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4023,7 +3905,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9198652088166455,
+      "score": 1.918543056289462,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4104,7 +3986,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2824479632217899,
+      "score": 0.2822534499368694,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4244,7 +4126,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.891750462646697,
+      "score": 0.8911363413415185,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4800,7 +4682,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004345689695273286,
+      "score": 0.0000043426969515188945,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4855,6 +4737,40 @@
       ]
     },
     {
+      "id": "1538921459169099917",
+      "title": "Remove Fear the walking dead Flight 462",
+      "body": "Hi, as detailed in a bug ticket, the series Fear the walking dead appear like a standalone serie but is a TV speciali on TVDB. It need to be fixed on refract side, as said by moderator.",
+      "author_key": "Velvet Badger",
+      "posted_at": "2026-08-17T14:44:27.644Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:38:07.253Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:38:07.253Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔢 Episode Count"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "as mentioned in the bug report, fear the walking dead: flight 462 is still displayed on refract after being deleted from TMDB, needs updating on refract side",
+          "date": "2026-08-17T14:54:41.018Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Azure Fox",
+          "team_name": "Eli",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1538100608064692294",
       "title": "Matilda (2024) showing as a movie",
       "body": "So the original Matilda movie is https://getrefract.app/item/movie/10830\nThere is a 2024 TV show called Matilda \nhttps://getrefract.app/item/tv/244793\nThe search also returns a movie called Matilda released in 2024 with the same cover photo as the TV show\nhttps://getrefract.app/item/movie/244793\nOne of the reviews in the 2024 movie entry says \"Classic of my childhood ❤️\" so I think some of the imports might have associated the original movie with that one because that comment is 9 years old",
@@ -4871,7 +4787,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000012500615299870481,
+      "score": 0.000001249200650794375,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4905,6 +4821,84 @@
       ]
     },
     {
+      "id": "1531489271179903008",
+      "title": "Cunk on Earth doesn’t its episodes",
+      "body": "The show Cunk on Earth is lacking a lot of information on its page, it doesn’t say if it’s ended or returning and when I scroll to mark any episode they don’t show up.",
+      "author_key": "Amber Robin",
+      "posted_at": "2026-07-28T02:31:35.944Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:40:40.782Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:40:40.782Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔢 Episode Count"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "can you try this one please?\nhttps://getrefract.app/item/tv/79063",
+          "date": "2026-07-28T04:28:57.893Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Lynx",
+          "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "❤️",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "This one actually works, thank you! I actually think it puts two diferente shows as two seasons of the same show, but it is perfect for me",
+          "date": "2026-07-28T11:07:08.122Z",
+          "is_team": false,
+          "author_key": "Amber Robin",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1531489271179903008/1531489272144728204.webp"
+        }
+      ]
+    },
+    {
+      "id": "1539186254170824744",
+      "title": "Incorrect TV show title displayed in Refract",
+      "body": "The show with ID tv/256478 is displaying the wrong title. It currently shows \"Absolutely Nothing Prepared\" (a later iteration), but should display \"NO PREPARE\" as listed on TMDB.\n\n📱 via app · SM-A515F · Android 12 · v1.6.713-01a001cf",
+      "author_key": "Coral Seal",
+      "posted_at": "2026-08-18T08:16:39.692Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:37:15.176Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:37:15.176Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1539186254170824744/1539186254711758908.webp"
+        }
+      ]
+    },
+    {
       "id": "1530251963084570745",
       "title": "Family Guy Duplicate",
       "body": "Family Guy is twice on the Refract App but not Tmdb",
@@ -4923,7 +4917,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.378642529111185e-7,
+      "score": 9.372183744471269e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5088,7 +5082,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41430717584892984,
+      "score": 0.4140218551519021,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5176,7 +5170,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7220762370230391,
+      "score": 0.721578965174362,
       "reactions": [
         {
           "emoji": "✅",
@@ -5421,7 +5415,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.487641052359553,
+      "score": 7.482484542676188,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5842,7 +5836,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.41247713783906503,
+      "score": 0.4121930774333163,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6002,7 +5996,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012515448414348486,
+      "score": 0.0000012506829407308892,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6055,6 +6049,44 @@
       ]
     },
     {
+      "id": "1548608275778371594",
+      "title": "24 incorrectly categorized as movie instead of TV series",
+      "body": "24 is in the system as a movie, but it was actually a TV show with six seasons of 24 episodes and a 7th season with 12 episodes.\n\n📱 via app · SM-S721W · samsung/r12scs/r12s:16/BP4A.251205.006/S721WVLUBDZDP:user/release-keys 16 · v1.6.723-01a091ce",
+      "author_key": "Silver Panda",
+      "posted_at": "2026-09-13T08:16:24.696Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:47:46.223Z",
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.00003953739770920071,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "This is the movie \nhttps://getrefract.app/item/movie/1973\nhttps://getrefract.app/item/tv/1973\nThis is the TV show entry on TMDB https://www.themoviedb.org/tv/1973-24",
+          "date": "2026-09-13T08:30:48.986Z",
+          "is_team": false,
+          "author_key": "Azure Heron",
+          "reactions": []
+        },
+        {
+          "text": "https://getrefract.app/item/movie/1973 - this one shouldn't be there, indeed.",
+          "date": "2026-09-13T08:42:16.801Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Sage Panda",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1557693267947032576",
       "title": "Some mistakes I found",
       "body": "Hi! I´ve found some mistakes in some of the listings:\nAmerican beauty star and far north are ended, not returning \nBig little lies and Ethos: returning, not ended\nMissing completely:\nQual o próximo youtuber de sucesso?\nQual o próximo tiktoker de sucesso?\nMaria´s house \nYour home in their hands\nVocê na dia TV\nNot officially ended: Patrocinio and Proud ( marked as ended)\nIncomplete: Mari e as Marias",
@@ -6070,7 +6102,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002591294234930611,
+      "score": 0.0002589509689741892,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6232,7 +6264,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009643027012972298,
+      "score": 0.00009636386154813962,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6379,7 +6411,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006265234109186912,
+      "score": 0.000006260919433826988,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6551,7 +6583,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3418153933992486e-7,
+      "score": 1.340891326123458e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6578,31 +6610,6 @@
       ]
     },
     {
-      "id": "1539186254170824744",
-      "title": "Incorrect TV show title displayed in Refract",
-      "body": "The show with ID tv/256478 is displaying the wrong title. It currently shows \"Absolutely Nothing Prepared\" (a later iteration), but should display \"NO PREPARE\" as listed on TMDB.\n\n📱 via app · SM-A515F · Android 12 · v1.6.713-01a001cf",
-      "author_key": "Coral Seal",
-      "posted_at": "2026-08-18T08:16:39.692Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T17:37:23.128Z",
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1539186254170824744/1539186254711758908.webp"
-        }
-      ]
-    },
-    {
       "id": "1532099164379418836",
       "title": "Mismatch episode count on TMDB vs Refract",
       "body": "TV serie: Echte Gooische Moeders (https://www.themoviedb.org/tv/119177-echte-gooische-moeders/seasons?language=nl) has 6 seasons, season 6 has 8 episodes. However, in Refract for season 6 it shows 10 episodes (incorrect) of which 8 are aired (correct). \nDue to this data mismatch the tv serie still shows in my `Continue` as `ONGOING`.",
@@ -6619,7 +6626,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003960510298097352,
+      "score": 0.000003957782815628522,
       "reactions": [
         {
           "emoji": "💜",
