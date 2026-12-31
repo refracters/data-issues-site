@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T16:05:06.945Z",
+  "generated_at": "2026-12-31T16:25:07.000Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -64,8 +64,7 @@
       "terminal_attribution": null,
       "tags": [
         "📺 TMDB",
-        "🔢 Episode Count",
-        "⏳ Waiting on us"
+        "🔢 Episode Count"
       ],
       "status_tags": [],
       "reactors_unique": 0,
@@ -300,7 +299,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9727091208786782,
+      "score": 1.9699978103437932,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -348,7 +347,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6079289208638288,
+      "score": 0.6070933774630536,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -498,7 +497,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1717514463542927,
+      "score": 0.1715153895018386,
       "reactions": [
         {
           "emoji": "👍",
@@ -711,7 +710,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07293621064539363,
+      "score": 0.07283596641059771,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -856,7 +855,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4469799574631028,
+      "score": 1.4449912141856904,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -895,7 +894,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08152545500744526,
+      "score": 0.08141340563195268,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -980,7 +979,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.46234193154909914,
+      "score": 0.4617064843174413,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1404,7 +1403,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.891075135134326,
+      "score": 1.888476023140631,
       "reactions": [
         {
           "emoji": "💜",
@@ -1482,10 +1481,10 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.997667772650715,
+      "score": 11.998972714584287,
       "reactions": [],
       "comments_count": 41,
-      "activity_7d": 9,
+      "activity_7d": 11,
       "comments": [
         {
           "text": "https://discord.com/channels/1490347491151970366/1554288868881207337\none more show and movie - and some dead duplicates too",
@@ -2491,45 +2490,6 @@
       "images": []
     },
     {
-      "id": "1538100608064692294",
-      "title": "Matilda (2024) showing as a movie",
-      "body": "So the original Matilda movie is https://getrefract.app/item/movie/10830\nThere is a 2024 TV show called Matilda \nhttps://getrefract.app/item/tv/244793\nThe search also returns a movie called Matilda released in 2024 with the same cover photo as the TV show\nhttps://getrefract.app/item/movie/244793\nOne of the reviews in the 2024 movie entry says \"Classic of my childhood ❤️\" so I think some of the imports might have associated the original movie with that one because that comment is 9 years old",
-      "author_key": "Sage Lynx",
-      "posted_at": "2026-08-15T08:22:41.490Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data",
-        "🖼 Artwork/Metadata"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.0000012578237958077112,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Matilda 2024\nIt is showing as a movie\nIt's showing as a movie when it's a TV show and it appears that some of the ratings on it is referring to the original film and not the 2024 movie/TV show",
-          "date": "2026-08-16T11:10:40.638Z",
-          "is_team": false,
-          "author_key": "Sage Lynx",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1538100608064692294/1538100608358158336.webp"
-        }
-      ]
-    },
-    {
       "id": "1563014306251935744",
       "title": "Imitation Game Duplicate",
       "body": "Duplicate of The Imitation Game was imported with an empty record. \n\nhttps://getrefract.app/item/tmdb-movie-84824\n\nThis is the correct one, I believe: https://www.themoviedb.org/movie/205596-the-imitation-game",
@@ -2862,7 +2822,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006716888175792657,
+      "score": 0.00006707656419584954,
       "reactions": [
         {
           "emoji": "👍",
@@ -3105,7 +3065,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007041739511999579,
+      "score": 0.00007032061276966992,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3194,7 +3154,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000060317919276002954,
+      "score": 0.0000602350177431594,
       "reactions": [
         {
           "emoji": "💗",
@@ -3276,7 +3236,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019949473857288235,
+      "score": 0.000019922055107072,
       "reactions": [
         {
           "emoji": "💜",
@@ -3306,7 +3266,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003981032160952019,
+      "score": 0.00003975560591766541,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3346,7 +3306,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000060041386622911545,
+      "score": 0.00005995886515922651,
       "reactions": [
         {
           "emoji": "💜",
@@ -3482,7 +3442,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006576374987398197,
+      "score": 0.00006567336353878445,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3625,7 +3585,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010932591225237434,
+      "score": 0.000010917565365900725,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3714,7 +3674,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009879042719180295,
+      "score": 0.000009865464867121117,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3745,7 +3705,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008465189536510694,
+      "score": 0.000008453554897968592,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3916,7 +3876,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.480550253875093e-7,
+      "score": 7.470268913105996e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4121,56 +4081,6 @@
       "images": []
     },
     {
-      "id": "1530251963084570745",
-      "title": "Family Guy Duplicate",
-      "body": "Family Guy is twice on the Refract App but not Tmdb",
-      "author_key": "Teal Heron",
-      "posted_at": "2026-07-24T16:34:58.706Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔧 Our data",
-        "🖼 Artwork/Metadata",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 9.436879275544532e-7,
-      "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "This si probably because of the issues with syncing the data from TMDB. Should be updated eventually.",
-          "date": "2026-07-27T07:31:32.791Z",
-          "is_team": false,
-          "author_key": "Teal Wren",
-          "reactions": []
-        },
-        {
-          "text": "This is also happening with the TV show Joey. (The friends spin off series).",
-          "date": "2026-07-30T03:47:58.521Z",
-          "is_team": false,
-          "author_key": "Teal Fox",
-          "reactions": []
-        },
-        {
-          "text": "Piggybacking on this, the show seems to have unmarked itself. I had to remark the entire show as watched.",
-          "date": "2026-07-30T13:32:01.958Z",
-          "is_team": false,
-          "author_key": "Teal Fox",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1530251963084570745/1530251963403603989.webp"
-        }
-      ]
-    },
-    {
       "id": "1534353758576971826",
       "title": "Two Off Campus links don't exist",
       "body": "The first and third item on the grid doesn't exist, trying to go into either of them asked the Unable to load content message. Here are the links to both of them:\nhttps://getrefract.app/item/tmdb-movie-1697418\nhttps://getrefract.app/item/tmdb-movie-1698017",
@@ -4289,67 +4199,6 @@
       ]
     },
     {
-      "id": "1538993137106813091",
-      "title": "Oklahoma Honey",
-      "body": "I wanted to add Oklahoma Honey to my Watchlist, but when I tap it, it shows a completely different movie!",
-      "author_key": "Silver Seal",
-      "posted_at": "2026-08-17T19:29:16.996Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🗂 TVDB",
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.000004372674285855141,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Try restarting your app, when I search it I get this as the result, so I think it’s just a matter of app not refreshing maybe",
-          "date": "2026-08-17T22:49:09.937Z",
-          "is_team": false,
-          "author_key": "Ivory Badger",
-          "reactions": []
-        },
-        {
-          "text": "And I’m not sure how you got that but it’s missing from TMDB database so maybe someone deleted it?",
-          "date": "2026-08-17T22:50:26.870Z",
-          "is_team": false,
-          "author_key": "Ivory Badger",
-          "reactions": []
-        },
-        {
-          "text": "Only fix I can think of is you need to create a TMDB account and report the missing show/movie",
-          "date": "2026-08-17T22:51:25.088Z",
-          "is_team": false,
-          "author_key": "Ivory Badger",
-          "reactions": []
-        },
-        {
-          "text": "Sorry to interrupt mod, but I’m unable to see it in TMDB, are you sure it’s there?",
-          "date": "2026-08-17T22:53:55.363Z",
-          "is_team": false,
-          "author_key": "Ivory Badger",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1538993137106813091/1538993138180292629.webp"
-        }
-      ]
-    },
-    {
       "id": "1538921459169099917",
       "title": "Remove Fear the walking dead Flight 462",
       "body": "Hi, as detailed in a bug ticket, the series Fear the walking dead appear like a standalone serie but is a TV speciali on TVDB. It need to be fixed on refract side, as said by moderator.",
@@ -4396,7 +4245,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021275650024342247,
+      "score": 0.000002124640856474895,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4628,7 +4477,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9317866252695084,
+      "score": 1.9291315590092022,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4824,7 +4673,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2842018258265012,
+      "score": 0.28381121608265125,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4852,7 +4701,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8972877933865967,
+      "score": 0.8960545523470109,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4962,6 +4811,180 @@
       "images": []
     },
     {
+      "id": "1538993137106813091",
+      "title": "Oklahoma Honey",
+      "body": "I wanted to add Oklahoma Honey to my Watchlist, but when I tap it, it shows a completely different movie!",
+      "author_key": "Silver Seal",
+      "posted_at": "2026-08-17T19:29:16.996Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T16:19:18.556Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T16:19:18.556Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🗂 TVDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.000004366664439937474,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 5,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Try restarting your app, when I search it I get this as the result, so I think it’s just a matter of app not refreshing maybe",
+          "date": "2026-08-17T22:49:09.937Z",
+          "is_team": false,
+          "author_key": "Ivory Badger",
+          "reactions": []
+        },
+        {
+          "text": "And I’m not sure how you got that but it’s missing from TMDB database so maybe someone deleted it?",
+          "date": "2026-08-17T22:50:26.870Z",
+          "is_team": false,
+          "author_key": "Ivory Badger",
+          "reactions": []
+        },
+        {
+          "text": "Only fix I can think of is you need to create a TMDB account and report the missing show/movie",
+          "date": "2026-08-17T22:51:25.088Z",
+          "is_team": false,
+          "author_key": "Ivory Badger",
+          "reactions": []
+        },
+        {
+          "text": "Sorry to interrupt mod, but I’m unable to see it in TMDB, are you sure it’s there?",
+          "date": "2026-08-17T22:53:55.363Z",
+          "is_team": false,
+          "author_key": "Ivory Badger",
+          "reactions": []
+        },
+        {
+          "text": "at this point .... if i search for \"Oklahoma Honey\" on tmdb i got the a result as The Rivals of Amziah King. my guess, they renamed the movie, that's why...",
+          "date": "2026-12-31T16:18:43.086Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Misty Lynx",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1538993137106813091/1538993138180292629.webp"
+        }
+      ]
+    },
+    {
+      "id": "1538100608064692294",
+      "title": "Matilda (2024) showing as a movie",
+      "body": "So the original Matilda movie is https://getrefract.app/item/movie/10830\nThere is a 2024 TV show called Matilda \nhttps://getrefract.app/item/tv/244793\nThe search also returns a movie called Matilda released in 2024 with the same cover photo as the TV show\nhttps://getrefract.app/item/movie/244793\nOne of the reviews in the 2024 movie entry says \"Classic of my childhood ❤️\" so I think some of the imports might have associated the original movie with that one because that comment is 9 years old",
+      "author_key": "Sage Lynx",
+      "posted_at": "2026-08-15T08:22:41.490Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T16:23:15.429Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T16:23:15.429Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🖼 Artwork/Metadata"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.000001256095030592147,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 2,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Matilda 2024\nIt is showing as a movie\nIt's showing as a movie when it's a TV show and it appears that some of the ratings on it is referring to the original film and not the 2024 movie/TV show",
+          "date": "2026-08-16T11:10:40.638Z",
+          "is_team": false,
+          "author_key": "Sage Lynx",
+          "reactions": []
+        },
+        {
+          "text": "now i find only one show, so i think it's fixed.:octolove:",
+          "date": "2026-12-31T16:23:09.151Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Misty Wren",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1538100608064692294/1538100608358158336.webp"
+        }
+      ]
+    },
+    {
+      "id": "1530251963084570745",
+      "title": "Family Guy Duplicate",
+      "body": "Family Guy is twice on the Refract App but not Tmdb",
+      "author_key": "Teal Heron",
+      "posted_at": "2026-07-24T16:34:58.706Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T16:24:11.707Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T16:24:11.707Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🖼 Artwork/Metadata",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 9.423909137207656e-7,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "This si probably because of the issues with syncing the data from TMDB. Should be updated eventually.",
+          "date": "2026-07-27T07:31:32.791Z",
+          "is_team": false,
+          "author_key": "Teal Wren",
+          "reactions": []
+        },
+        {
+          "text": "This is also happening with the TV show Joey. (The friends spin off series).",
+          "date": "2026-07-30T03:47:58.521Z",
+          "is_team": false,
+          "author_key": "Teal Fox",
+          "reactions": []
+        },
+        {
+          "text": "Piggybacking on this, the show seems to have unmarked itself. I had to remark the entire show as watched.",
+          "date": "2026-07-30T13:32:01.958Z",
+          "is_team": false,
+          "author_key": "Teal Fox",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1530251963084570745/1530251963403603989.webp"
+        }
+      ]
+    },
+    {
       "id": "1584483885155356802",
       "title": "Jojo episodes airing dates are wrong",
       "body": "There seems to be an issue with the airing dates displayed for JoJo's Bizarre Adventure: Steel Ball Run episodes on Refract.\nThe airing dates are currently displayed one day earlier than their actual scheduled release dates.",
@@ -4978,7 +5001,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41687981915744055,
+      "score": 0.41630685549366475,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5066,7 +5089,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7265599744712392,
+      "score": 0.7255613834006347,
       "reactions": [
         {
           "emoji": "✅",
@@ -5311,7 +5334,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.534135611886339,
+      "score": 7.523780622881847,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5732,7 +5755,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.41503841751374343,
+      "score": 0.41446798469023327,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5892,7 +5915,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012593163178883298,
+      "score": 0.0000012575855013359528,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5960,7 +5983,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00026073848946210154,
+      "score": 0.0002603801279551534,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6122,7 +6145,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009702905456708824,
+      "score": 0.00009689569689410278,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6269,7 +6292,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006304138124243433,
+      "score": 0.00000629547365570688,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6441,7 +6464,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3501474054770337e-7,
+      "score": 1.3482917497975493e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6484,7 +6507,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003985103114516256,
+      "score": 0.000003979625950172749,
       "reactions": [
         {
           "emoji": "💜",
