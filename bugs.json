@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T18:05:06.821Z",
+  "generated_at": "2026-12-31T18:50:07.254Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9564980701161234,
+      "score": 1.9504522581956738,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6029331683264456,
+      "score": 0.6010700330686194,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -586,7 +586,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07233684574121849,
+      "score": 0.07211331627755589,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -731,7 +731,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4350891696654646,
+      "score": 1.4306545733111955,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -770,7 +770,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08085550662246627,
+      "score": 0.08060565348269647,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -855,7 +855,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4585425632374335,
+      "score": 0.45712561213628067,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1059,7 +1059,12 @@
           "team_role": "mod",
           "author_key": "Teal Sparrow",
           "team_name": "megtortem",
-          "reactions": []
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
         }
       ],
       "images": [
@@ -1364,7 +1369,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.875534924625332,
+      "score": 1.869739298461568,
       "reactions": [
         {
           "emoji": "💜",
@@ -1442,7 +1447,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.916747742660323,
+      "score": 11.879923573673901,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2494,7 +2499,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006661691079560003,
+      "score": 0.00006641105661176863,
       "reactions": [
         {
           "emoji": "👍",
@@ -2737,7 +2742,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006983872898276588,
+      "score": 0.00006962291899724012,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2804,7 +2809,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005982224718683079,
+      "score": 0.000059637389322325556,
       "reactions": [
         {
           "emoji": "💗",
@@ -2886,7 +2891,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019785535884900952,
+      "score": 0.000019724396223925827,
       "reactions": [
         {
           "emoji": "💜",
@@ -2918,7 +2923,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005954798698477097,
+      "score": 0.00005936397661693555,
       "reactions": [
         {
           "emoji": "💜",
@@ -3054,7 +3059,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006522332580625712,
+      "score": 0.00006502177796592242,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3197,7 +3202,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010842750919110783,
+      "score": 0.000010809245528147966,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3286,7 +3291,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000097978601153635,
+      "score": 0.00000976758356135859,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3357,7 +3362,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.419077643131857e-7,
+      "score": 7.396151810114843e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3560,7 +3565,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021100813988506756,
+      "score": 0.000002103560996163268,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3792,7 +3797,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9159118616192448,
+      "score": 1.9099914659140647,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -3873,7 +3878,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2818663521489466,
+      "score": 0.28099535156999145,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3926,7 +3931,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.170340051544017,
+      "score": 0.16981368050901077,
       "reactions": [
         {
           "emoji": "👍",
@@ -4071,7 +4076,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8899141883207208,
+      "score": 0.8871642475514935,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4558,7 +4563,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003948317396385098,
+      "score": 0.000039361166256583626,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4665,7 +4670,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008395625495954175,
+      "score": 0.000008369682013832537,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4804,7 +4809,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004336741139875393,
+      "score": 0.000004323340093546833,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4909,7 +4914,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001247487428834812,
+      "score": 0.0000012436325441901192,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5039,7 +5044,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.359330220107606e-7,
+      "score": 9.330408775677661e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5204,7 +5209,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4134540429805474,
+      "score": 0.41217642077391703,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5292,7 +5297,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7205893523944541,
+      "score": 0.7183626455231322,
       "reactions": [
         {
           "emoji": "✅",
@@ -5537,7 +5542,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.472222654946261,
+      "score": 7.449132597516843,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5958,7 +5963,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.41162777334754785,
+      "score": 0.4103557945314659,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6118,7 +6123,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012489676858779969,
+      "score": 0.0000012451082270628444,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6186,7 +6191,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00025859582948061416,
+      "score": 0.0002577967375866161,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6348,7 +6353,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009623170288843372,
+      "score": 0.00009593433547195915,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6495,7 +6500,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000625233286716591,
+      "score": 0.000006233012414385351,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6667,7 +6672,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3390523545668505e-7,
+      "score": 1.3349145234025937e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6710,7 +6715,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003952354896241348,
+      "score": 0.00000394014164915947,
       "reactions": [
         {
           "emoji": "💜",
