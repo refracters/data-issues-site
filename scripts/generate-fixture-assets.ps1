@@ -5,13 +5,13 @@ $outputDirectory = Join-Path (Split-Path $PSScriptRoot -Parent) 'assets\bugs'
 New-Item -ItemType Directory -Force -Path $outputDirectory | Out-Null
 
 $assets = @(
-  @{ Name = 'progress-reconnect.png'; Title = 'Progress after reconnect'; Accent = '#6C5CE7'; Lines = @('Episode 4', '42 min watched', 'Reconnect → previous value') },
-  @{ Name = 'subtitle-overlap.png'; Title = 'Subtitle menu'; Accent = '#00B894'; Lines = @('English', 'Norsk', 'Player controls overlap') },
-  @{ Name = 'subtitle-overlap-large-text.png'; Title = 'Large text mode'; Accent = '#FDCB6E'; Lines = @('Subtitle settings', 'English', 'Controls cover final choice') },
-  @{ Name = 'search-clear.png'; Title = 'Search filters'; Accent = '#6C5CE7'; Lines = @('Query visually cleared', '0 active chips', '12 of 148 results') },
-  @{ Name = 'poster-grid.png'; Title = 'Collection grid'; Accent = '#00B894'; Lines = @('Fast scroll', 'Placeholder ratio', 'Poster size corrected') },
-  @{ Name = 'watched-toggle.png'; Title = 'Watched toggle'; Accent = '#6C5CE7'; Lines = @('Search result', 'First tap ignored', 'Fixed: responds once') },
-  @{ Name = 'import-progress.png'; Title = 'Import progress'; Accent = '#00B894'; Lines = @('1,248 items', '99%', 'Completed event received') }
+  @{ Name = 'progress-reconnect.png'; Title = 'Season 2 air dates'; Accent = '#6C5CE7'; Lines = @('Episode 4', 'Shown: 3 August', 'Expected: 10 August') },
+  @{ Name = 'subtitle-overlap.png'; Title = 'Search results'; Accent = '#00B894'; Lines = @('Movie (2024)', 'Movie (2024)', 'Same title, two entries') },
+  @{ Name = 'subtitle-overlap-large-text.png'; Title = 'Second entry'; Accent = '#FDCB6E'; Lines = @('No poster', 'No cast', 'Not on the source') },
+  @{ Name = 'search-clear.png'; Title = 'Game stores'; Accent = '#6C5CE7'; Lines = @('Two stores listed', 'Steam is missing', 'Sold there since 2024') },
+  @{ Name = 'poster-grid.png'; Title = 'TV show poster'; Accent = '#00B894'; Lines = @('Same name', 'Another show', 'Wrong poster') },
+  @{ Name = 'watched-toggle.png'; Title = 'New movie'; Accent = '#6C5CE7'; Lines = @('Search result', 'Poster missing', 'Fixed: poster displayed') },
+  @{ Name = 'import-progress.png'; Title = 'Season episodes'; Accent = '#00B894'; Lines = @('11 episodes aired', '1 episode listed', 'Fixed: 11 episodes') }
 )
 
 foreach ($asset in $assets) {

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://bugs.getrefract.app/bugs.schema.json",
-  "title": "Refract public bugs feed",
-  "description": "Stable public contract produced by the private bug exporter and consumed by bugs.getrefract.app.",
+  "$id": "https://data.getrefract.app/bugs.schema.json",
+  "title": "Refract public data issues feed",
+  "description": "Stable public contract produced by the private exporter and consumed by data.getrefract.app.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "generated_at", "bugs"],
@@ -135,7 +135,7 @@
         "body": { "$ref": "#/$defs/publicText" },
         "author_key": { "$ref": "#/$defs/authorKey" },
         "posted_at": { "type": "string", "format": "date-time" },
-        "status": { "enum": ["open", "fixed", "duplicate", "off_topic", "inactive"] },
+        "status": { "enum": ["open", "fixed", "duplicate", "off_topic", "inactive", "source"] },
         "resolved_at": {
           "oneOf": [
             { "type": "string", "format": "date-time" },

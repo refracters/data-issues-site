@@ -64,8 +64,8 @@ test('clicking the active sort reverses it while a new sort starts descending', 
 
 test('search covers titles, descriptions and tags with token prefixes and typo distance', () => {
   const common = { status: 'open', generatedAt: fixture.generated_at };
-  assert.equal(selectBugs(fixture.bugs, { ...common, query: 'previous progress' }).length, 1);
-  assert.equal(selectBugs(fixture.bugs, { ...common, query: 'track' }).length > 0, true);
+  assert.equal(selectBugs(fixture.bugs, { ...common, query: 'previous dates' }).length, 1);
+  assert.equal(selectBugs(fixture.bugs, { ...common, query: 'epis' }).length > 0, true);
   const exactCase = [{
     ...fixture.bugs[0], title: 'Bug in Importing ratings', body: 'Import fails.', tags: ['Import'],
   }];
@@ -74,9 +74,9 @@ test('search covers titles, descriptions and tags with token prefixes and typo d
 
 test('activity and tag filters compose', () => {
   const selected = selectBugs(fixture.bugs, {
-    status: 'open', activity: 'with-images', tag: 'Android', generatedAt: fixture.generated_at,
+    status: 'open', activity: 'with-images', tag: '📺 TMDB', generatedAt: fixture.generated_at,
   });
-  assert.deepEqual(selected.map((bug) => bug.id), ['1600000000000000001', '1600000000000000005']);
+  assert.deepEqual(selected.map((bug) => bug.id), ['1600000000000000001', '1600000000000000002', '1600000000000000005']);
 });
 
 test('last comment date uses the latest reply and stays absent without comments', () => {
@@ -89,15 +89,11 @@ test('last comment date uses the latest reply and stays absent without comments'
   assert.equal(lastCommentAt(null), null);
 });
 
-test('Investigating and In Progress activity filters use current public status tags', () => {
+test('the Investigating activity filter uses current public status tags', () => {
   const common = { status: 'open', generatedAt: fixture.generated_at };
   assert.deepEqual(
     selectBugs(fixture.bugs, { ...common, activity: 'investigating' }).map((bug) => bug.id),
     ['1600000000000000001', '1600000000000000009'],
-  );
-  assert.deepEqual(
-    selectBugs(fixture.bugs, { ...common, activity: 'in-progress' }).map((bug) => bug.id),
-    ['1600000000000000005'],
   );
 });
 
@@ -133,7 +129,8 @@ test('header counters are derived from accepted entries', () => {
     duplicate: 1,
     offTopic: 1,
     inactive: 0,
-    closed: 8,
+    source: 1,
+    closed: 9,
     opened24h: 1,
     opened7d: 5,
     fixed24h: 1,
@@ -151,8 +148,10 @@ test('age color is continuous and resolution days derive from public dates', () 
   assert.equal(daysBetween('2026-08-01T00:00:00.000Z', '2026-08-13T00:00:00.000Z'), 12);
 });
 
-test('Closed contains Fixed, Duplicate and Off-topic and can filter Fixed by terminal tag', () => {
-  assert.equal(selectBugs(fixture.bugs, { status: 'closed' }).length, 8);
+test('Closed contains Fixed, Duplicate, Off-topic and Source and can filter Fixed by terminal tag', () => {
+  assert.equal(selectBugs(fixture.bugs, { status: 'closed' }).length, 9);
+  assert.deepEqual(selectBugs(fixture.bugs, { status: 'closed', tag: 'Source' }).map((bug) => bug.id), ['1600000000000000021']);
+  assert.equal(bugThreadUrl(fixture.bugs.find((bug) => bug.status === 'source'), '1490347491151970366'), null);
   assert.equal(selectBugs(fixture.bugs, { status: 'closed', tag: 'Fixed' }).length, 6);
 });
 

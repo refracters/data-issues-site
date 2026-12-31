@@ -11,9 +11,6 @@ const ACTIVITY_OPTIONS = {
     ['active-7d', 'Active · 7 days'],
     ['new-7d', 'New · 7 days'],
     ['investigating', '🔍 Investigating'],
-    ['in-progress', '🛠 In Progress'],
-    ['waiting-on-user', '💬 Waiting on user'],
-    ['actionable', 'Actionable'],
     ['discussed', 'Discussed'],
     ['with-images', 'With images'],
   ],
@@ -53,6 +50,7 @@ const TAG_COLORS = Object.freeze({
   Fixed: '#55EFC4',
   Duplicate: '#A29BFE',
   'Off-topic': '#FDCB6E',
+  Source: { accent: '#0984E3', text: '#A8D8FF' },
 });
 
 const state = {
@@ -203,11 +201,7 @@ function renderActivityFilters() {
     }).length;
     const button = el('button', 'chip filter-chip', `${label} · ${count}`);
     button.type = 'button';
-    const colors = {
-      'waiting-on-user': { accent: '#E0A24A', text: '#FFD79A' },
-      actionable: { accent: '#55EFC4', text: '#B9FFE9' },
-    };
-    setChipColor(button, colors[value] ?? { accent: '#B2BEC3', text: '#DFE6E9' });
+    setChipColor(button, { accent: '#B2BEC3', text: '#DFE6E9' });
     setButtonState(button, control.activity === value);
     button.addEventListener('click', () => {
       control.activity = control.activity === value ? '' : value;
@@ -247,8 +241,8 @@ function renderTagFilters() {
 function renderControls() {
   const control = state.controls[state.view];
   elements.search.value = control.query;
-  elements.search.placeholder = state.view === 'open' ? 'Search open bugs…' : 'Search closed bugs…';
-  elements.searchLabel.textContent = state.view === 'open' ? 'Search open bugs' : 'Search closed bugs';
+  elements.search.placeholder = state.view === 'open' ? 'Search open issues…' : 'Search closed issues…';
+  elements.searchLabel.textContent = state.view === 'open' ? 'Search open data issues' : 'Search closed data issues';
   renderSorts();
   renderActivityFilters();
   renderTagFilters();
@@ -380,7 +374,7 @@ function createThumbnail(bug) {
   image.src = imageRecord.thumb ?? imageRecord.url;
   image.loading = 'lazy';
   image.decoding = 'async';
-  image.alt = 'Bug attachment';
+  image.alt = 'Data issue attachment';
   image.addEventListener('error', () => button.remove(), { once: true });
   button.addEventListener('click', (event) => {
     event.stopPropagation();
@@ -512,7 +506,7 @@ function createCard(bug, rank) {
   if (bug.status !== 'open') {
     const days = daysBetween(bug.posted_at, bug.resolved_at) ?? 0;
     const labels = {
-      fixed: '✅ Fixed', duplicate: '🔁 Duplicate', off_topic: '🚫 Off-topic', inactive: '🧊 Inactive',
+      fixed: '✅ Fixed', duplicate: '🔁 Duplicate', off_topic: '🚫 Off-topic', inactive: '🧊 Inactive', source: '🌐 Source',
     };
     const appliedBy = bug.terminal_attribution?.applied_by;
     const terminalText = `${labels[bug.status]} · ${days}d${appliedBy ? ` · by ${appliedBy}` : ''}`;
@@ -635,12 +629,12 @@ function renderList() {
   renderObserver?.disconnect();
   const total = state.bugs.filter((bug) => state.view === 'closed' ? bug.status !== 'open' : bug.status === 'open').length;
   elements.resultCount.textContent = selected.length === total
-    ? plural(total, 'bug')
-    : `${plural(selected.length, 'bug')} of ${total}`;
+    ? plural(total, 'data issue')
+    : `${plural(selected.length, 'data issue')} of ${total}`;
   elements.list.replaceChildren();
   if (selected.length === 0) {
     const empty = el('div', 'empty');
-    empty.append(el('strong', '', 'No bugs match these filters.'), el('span', '', 'Try another search or clear the active filters.'));
+    empty.append(el('strong', '', 'No data issues match these filters.'), el('span', '', 'Try another search or clear the active filters.'));
     elements.list.append(empty);
     return;
   }
@@ -651,7 +645,7 @@ function renderList() {
   selected.slice(0, state.renderLimit).forEach((bug, index) =>
     fragment.append(createCard(bug, popularityRanks.get(bug.id) ?? index + 1)));
   if (state.renderLimit < selected.length) {
-    const sentinel = el('div', 'incremental-sentinel', 'Loading more bugs…');
+    const sentinel = el('div', 'incremental-sentinel', 'Loading more data issues…');
     sentinel.setAttribute('aria-hidden', 'true');
     fragment.append(sentinel);
     renderObserver = new IntersectionObserver((entries) => {
@@ -689,7 +683,7 @@ function renderCounters() {
 function renderFatal(message) {
   elements.list.replaceChildren();
   const error = el('div', 'empty error-state');
-  error.append(el('strong', '', 'The public bug feed is unavailable.'), el('span', '', message));
+  error.append(el('strong', '', 'The public data issue feed is unavailable.'), el('span', '', message));
   elements.list.append(error);
   elements.resultCount.textContent = '';
 }
@@ -701,14 +695,14 @@ async function load() {
     const data = await response.json();
     const validation = validateBugDataset(data);
   if (validation.rootErrors.length || validation.blocked) {
-      console.error('Bug publication rejected', validation);
+      console.error('Data issue publication rejected', validation);
       throw new Error('Validation threshold exceeded.');
     }
     state.data = data;
     state.bugs = validation.accepted;
     state.rejected = validation.rejected;
     if (validation.rejected.length) {
-      console.warn('Rejected invalid bug entries', validation.rejected);
+      console.warn('Rejected invalid data issue entries', validation.rejected);
       elements.rejectedNotice.hidden = false;
       elements.rejectedNotice.textContent = `${validation.rejected.length} invalid ${validation.rejected.length === 1 ? 'entry was' : 'entries were'} omitted.`;
     }

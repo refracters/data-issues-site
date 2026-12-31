@@ -9,7 +9,7 @@ test('the public fixture satisfies the v6 terminal-attribution identity contract
   const result = validateBugDataset(fixture);
   assert.equal(result.blocked, false);
   assert.equal(result.rejected.length, 0);
-  assert.equal(result.accepted.length, 20);
+  assert.equal(result.accepted.length, 21);
 });
 
 test('score and Roadmap-shaped reactions are required contract fields', () => {
@@ -86,7 +86,7 @@ test('an email rejects only its entry below the publication threshold', () => {
   bugs.push({ ...structuredClone(bugs[0]), id: '1600000000000000099', body: 'Reply to person@example.test' });
   const result = validateBugDataset({ ...fixture, bugs });
   assert.equal(result.rejected.length, 1);
-  assert.equal(result.accepted.length, 20);
+  assert.equal(result.accepted.length, 21);
   assert.equal(result.blocked, false);
   assert.match(result.rejected[0].errors.join(' '), /forbidden email/u);
 });
@@ -101,7 +101,7 @@ test('the producer-facing sanitizer removes rejected entries from serialized dat
   const sanitized = sanitizeBugDataset({ ...fixture, bugs });
   assert.equal(sanitized.report.blocked, false);
   assert.equal(sanitized.report.rejected.length, 1);
-  assert.equal(sanitized.data.bugs.length, 20);
+  assert.equal(sanitized.data.bugs.length, 21);
   assert.equal(JSON.stringify(sanitized.data).includes('example.test'), false);
 });
 
@@ -121,6 +121,13 @@ test('terminal attribution names only safe Dev or Mod display text and may be ab
 
   fixed.terminal_attribution = { applied_by: 'Eli | @private' };
   assert.match(validateBugEntry(fixed).join(' '), /safe Dev or Mod display name/u);
+});
+
+test('Source status is accepted and needs a closed date', () => {
+  const source = structuredClone(fixture.bugs.find((bug) => bug.status === 'source'));
+  assert.deepEqual(validateBugEntry(source), []);
+  source.resolved_at = null;
+  assert.match(validateBugEntry(source).join(' '), /closed bugs must have/u);
 });
 
 test('Inactive status and optional bulk_closed marker are accepted safely', () => {

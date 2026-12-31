@@ -1,53 +1,33 @@
-# Refract Bugs
+# Refract Data issues
 
-Static, read-only public bug tracker for Refract. It deliberately mirrors the
-structure and visual language of the public Refract Roadmap while exposing only
-two views: Open and Fixed.
+Public, read-only list of the reports posted in the `#data-issues` forum of the
+Refract Discord. It is a copy of [bugs-site](https://github.com/refracters/bugs-site):
+same page, same data contract, same file names (`bugs.json`, `assets/bugs/`).
+Keep both sites in step when one of them changes.
 
-## Frozen data contract
+## What differs from bugs-site
 
-`bugs.schema.json` is the version-6 public contract. `bugs.fixture.json`
-contains twenty realistic, author-free records. During Part 1, `bugs.json` is an
-exact copy of that fixture so GitHub Pages can exercise the complete UI before
-the private exporter exists.
+- The texts say "data issues".
+- One more closed status, `source`, for the 🌐 Source tag: the error has to be
+  corrected on the source first.
+- No In Progress, Waiting on user or Actionable filter: the forum does not have
+  these tags. To bring one back, add its line to `ACTIVITY_OPTIONS` in `app.mjs`;
+  the logic, the validator and the badges still support them.
 
-Each record contains only its public bug ID, title, body, dates, state, best-effort
-terminal-tag attribution, tags,
-unique reactor count, the shared `/topbugs` score, reaction counts, comment
-count, seven-day activity, author-free comments, and local image paths. There
-is no author or username field. Team comments use
-only `is_team: true` and render a generic `TEAM` badge.
+## Data contract
 
-`score` is producer-owned: the Part 2 exporter must import and call the same
-shared scoring module as `/topbugs`, never a copied or reimplemented formula,
-using `TOPBUGS_REACTION_WEIGHT`,
-`TOPBUGS_COMMENTER_WEIGHT`, and `TOPBUGS_HALF_LIFE_DAYS`. The public site does
-not recalculate it; its Popularity sort consumes the emitted value directly, so
-one configuration change affects `/topbugs` and this site together.
-The synthetic fixture scores are representative contract values, not live
-`/topbugs` output.
+`bugs.schema.json` describes `bugs.json`, version 6. `bugs.fixture.json` holds
+invented records for the tests. The score comes from the exporter; the page never
+recomputes it.
 
-`reactions` uses the Roadmap shape: `{ "emoji": "💜", "count": 12 }`, with
-optional `negative: true`; custom emoji may use `{ "name", "id" }` in place of
-the Unicode string. The site renders the same three-pill row and overflow count
-as Roadmap. It never hotlinks a custom emoji: without a local public asset, the
-safe `:name:` fallback is shown.
+The validator rejects an entry with an email, a token, an unknown field,
+inconsistent dates or an image hosted elsewhere. More than 5% or more than 20
+rejected entries block the whole publication.
 
-The shared validator rejects individual entries containing email or token
-patterns, unknown fields, inconsistent status dates, or non-local image URLs.
-Valid entries continue publishing unless more than 5% or more than 20 entries
-are rejected; either threshold blocks the publication. Producers must serialize
-the value returned by `sanitizeBugDataset()`, never the unfiltered input, so a
-rejected line cannot remain accessible in the served JSON.
+The exporter replaces only `bugs.json` and the files below `assets/bugs/`. It
+refuses to run if another file is added or removed here, except `CNAME`.
 
-## Local verification
+## Check locally
 
-Run `npm test` and `npm run validate`, then serve this directory over HTTP. The
-site has no build step and is deployed directly from the `main` branch with
-GitHub Pages. The intended custom domain is `bugs.getrefract.app`; its `CNAME`
-file must be added only after that DNS name exists, so the working Pages URL
-does not redirect to an unresolved host.
-
-The Part 2 exporter will replace only `bugs.json` and the local files below
-`assets/bugs/`; changing the contract requires coordinated updates on both
-sides.
+Run `npm test` and `npm run validate`, then serve this folder over HTTP. There is
+no build step: GitHub Pages serves `main` as it is.
