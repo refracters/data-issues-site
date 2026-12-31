@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T16:25:07.000Z",
+  "generated_at": "2026-12-31T16:35:07.315Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -70,8 +70,8 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 4,
+      "comments_count": 5,
+      "activity_7d": 5,
       "comments": [
         {
           "text": "the show is in TMDB https://www.themoviedb.org/tv/347509-supermodelme-make-it-or-break-it/edit",
@@ -107,6 +107,15 @@
               "count": 1
             }
           ]
+        },
+        {
+          "text": "tmdb deleted that, i guess you got a reason why.\nhttps://www.themoviedb.org/tv/233911-supermodelme/season/7\nprobably that's why... not a new show it's an old show but different season",
+          "date": "2026-12-31T16:26:10.349Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Azure Heron",
+          "team_name": "megtortem",
+          "reactions": []
         }
       ],
       "images": []
@@ -299,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9699978103437932,
+      "score": 1.9686429041537923,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -347,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6070933774630536,
+      "score": 0.6066758366055387,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -497,7 +506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1715153895018386,
+      "score": 0.17139742629309987,
       "reactions": [
         {
           "emoji": "👍",
@@ -710,7 +719,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07283596641059771,
+      "score": 0.07278587198855,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -855,7 +864,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4449912141856904,
+      "score": 1.443997391994459,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -894,7 +903,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08141340563195268,
+      "score": 0.08135741190106602,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -979,7 +988,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4617064843174413,
+      "score": 0.46138893626216915,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1403,7 +1412,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.888476023140631,
+      "score": 1.8871771852231534,
       "reactions": [
         {
           "emoji": "💜",
@@ -1481,7 +1490,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.998972714584287,
+      "score": 11.990720176272173,
       "reactions": [],
       "comments_count": 41,
       "activity_7d": 11,
@@ -2041,27 +2050,6 @@
           "url": "./assets/bugs/1584424319918932018/1584424320480846014.webp"
         }
       ]
-    },
-    {
-      "id": "1582914534077894799",
-      "title": "The Bear (Hulu 2023) incorrectly categorized as 16-hour film instead of 4-season series",
-      "body": "The series The Bear (Hulu 2023) is being treated as a 16-hour film rather than as a series with 4 seasons.\n\n📱 via app · Pixel 10 Pro · Android 17 · v1.7.778-01a2679b",
-      "author_key": "Ochre Tern",
-      "posted_at": "2026-12-17T00:17:14.054Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1571571191217524852",
@@ -2822,7 +2810,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006707656419584954,
+      "score": 0.00006703043092019024,
       "reactions": [
         {
           "emoji": "👍",
@@ -3065,7 +3053,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007032061276966992,
+      "score": 0.00007027224833341225,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3154,7 +3142,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.0000602350177431594,
+      "score": 0.000060193589880668194,
       "reactions": [
         {
           "emoji": "💗",
@@ -3236,7 +3224,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019922055107072,
+      "score": 0.000019908353307181467,
       "reactions": [
         {
           "emoji": "💜",
@@ -3266,7 +3254,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003975560591766541,
+      "score": 0.00003972826318852015,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3306,7 +3294,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005995886515922651,
+      "score": 0.000059917627226309386,
       "reactions": [
         {
           "emoji": "💜",
@@ -3442,7 +3430,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006567336353878445,
+      "score": 0.00006562819534300794,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3585,7 +3573,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010917565365900725,
+      "score": 0.000010910056587557745,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3674,7 +3662,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009865464867121117,
+      "score": 0.00000985867969236331,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3705,7 +3693,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008453554897968592,
+      "score": 0.000008447740793100733,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3876,7 +3864,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.470268913105996e-7,
+      "score": 7.465131083237263e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4245,7 +4233,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000002124640856474895,
+      "score": 0.00000212317959137457,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4477,7 +4465,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9291315590092022,
+      "score": 1.9278047594173937,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4505,121 +4493,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1587854166741487850",
-      "title": "Immer wieder fehlende Episoden",
-      "body": "Ich stoße immer wieder auf fehlende Folgen in der Datenbank. Meist fallen diese mir auf, wenn ich zusammen mit meinem Sohn diverse kleine Kinderserien schaue. Ich füge gleich noch ein paar Screenshots mit ein.\n\nSo gibt es zum Beispiel eine Serie, die heißt „Dr. Brumm“. Von dieser sind nur wenige Folgen in der Datenbank enthalten. Wir haben jedoch in den letzten Wochen weitere Folgen gesehen, die ich in der App nicht finden kann.\n\nEine nächste Serie ist eine sehr alte mit dem Namen „Pittiplatsch“. In der App sind lediglich 46 Folgen aufgezeichnet. Eine ganze Reihe an Folgen sind nicht aufgeführt beziehungsweise kann ich auch nicht finden.\n\nWeiterhin gibt es eine Serie „Herr Fuchs und Frau Elster“. Diese ist in der App gar nicht enthalten. Von ihr kann ich also auch keinen Screenshot senden.\n\nDer letzte Screenshot betrifft eine Fernsehsendung für Erwachsene. Sie erscheint seit über 20 Jahren als Jahresrückblick mit dem Namen „Der satirische Jahresrückblick“. Die letzte Folge kommt aktuell in diesen Tagen im ZDF in Deutschland. Sie ist bisher nicht aufgeführt. Ich füge einen entsprechenden Screenshot bei, aus dem hervorgeht, dass die Datenbank nur zwei Folgen enthält.\n\nIch bleibe dabei: Die App ist auf einem sehr guten Weg. Doch die Lücken in der Datenbank trüben immer wieder das Fernseh- und Kinoerlebnis.",
-      "author_key": "Silver Badger",
-      "posted_at": "2026-12-30T15:25:34.255Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-30T16:57:44.486Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T16:57:44.486Z",
-        "applied_by": "megtortem"
-      },
-      "tags": [
-        "📺 TMDB",
-        "🔢 Episode Count",
-        "🗂 TVDB"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 6,
-      "activity_7d": 6,
-      "comments": [
-        {
-          "text": "hello, first if you could write in english would make my life easier. second i will check the shows you mentioned maybe i can do something about them.\nno promises though.\nand as Octo said, if something is not in TMDB (from where Refract gets the metadata, info, pictures etc) it won't so up in Refract.",
-          "date": "2026-12-30T15:49:01.075Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Lynx",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "btw Dr. Brumm fixed already - give this a few hours (worst case until the morning) and it will be fine in Refract",
-          "date": "2026-12-30T15:55:04.787Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Lynx",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "Pittiplatsch ✅",
-          "date": "2026-12-30T16:17:41.961Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Lynx",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "Der satirische Jahresrückblick✅",
-          "date": "2026-12-30T16:30:06.393Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Lynx",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": {
-                "name": "firePurple",
-                "id": "1542906418749898752"
-              },
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "all of the shows you mentioned is fixed already.✅ \ni will do some more things to make them more nice.\nthe reason why you have to wait, tmdb need some time to appear here. like i said earlier, wait a few hours, max until the morning.\ndon't forget until refract own database isn't handle shows and movies it's depend from TMDB as main source of infos.\nand if you find more shows that missing episodes or something not good, feel free to open a new data-issue. if i find some infos for them in the internet, i will solve them too.\nenjoy tracking these ones and have fun. :octolove:",
-          "date": "2026-12-30T16:57:27.490Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Lynx",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": {
-                "name": "firePurple",
-                "id": "1542906418749898752"
-              },
-              "count": 2
-            },
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Looks good.\nThanks.",
-          "date": "2026-12-31T13:13:25.581Z",
-          "is_team": false,
-          "author_key": "Silver Badger",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            },
-            {
-              "emoji": {
-                "name": "octolove",
-                "id": "1528814869196050702"
-              },
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1587854166741487850/1587854166964048087.webp"
-        }
-      ]
     },
     {
       "id": "1587807061557641267",
@@ -4673,13 +4546,37 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28381121608265125,
+      "score": 0.28361601912789175,
       "reactions": [
         {
           "emoji": "🛠️",
           "count": 1
         }
       ],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1582914534077894799",
+      "title": "The Bear (Hulu 2023) incorrectly categorized as 16-hour film instead of 4-season series",
+      "body": "The series The Bear (Hulu 2023) is being treated as a 16-hour film rather than as a series with 4 seasons.\n\n📱 via app · Pixel 10 Pro · Android 17 · v1.7.778-01a2679b",
+      "author_key": "Ochre Tern",
+      "posted_at": "2026-12-17T00:17:14.054Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T16:31:42.456Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T16:31:42.456Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
@@ -4701,7 +4598,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8960545523470109,
+      "score": 0.8954382725454909,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4828,7 +4725,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004366664439937474,
+      "score": 0.000004363661177371245,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4899,7 +4796,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001256095030592147,
+      "score": 0.0000012552311256054308,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4951,7 +4848,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.423909137207656e-7,
+      "score": 9.417427651412624e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -4985,6 +4882,121 @@
       ]
     },
     {
+      "id": "1587854166741487850",
+      "title": "Immer wieder fehlende Episoden",
+      "body": "Ich stoße immer wieder auf fehlende Folgen in der Datenbank. Meist fallen diese mir auf, wenn ich zusammen mit meinem Sohn diverse kleine Kinderserien schaue. Ich füge gleich noch ein paar Screenshots mit ein.\n\nSo gibt es zum Beispiel eine Serie, die heißt „Dr. Brumm“. Von dieser sind nur wenige Folgen in der Datenbank enthalten. Wir haben jedoch in den letzten Wochen weitere Folgen gesehen, die ich in der App nicht finden kann.\n\nEine nächste Serie ist eine sehr alte mit dem Namen „Pittiplatsch“. In der App sind lediglich 46 Folgen aufgezeichnet. Eine ganze Reihe an Folgen sind nicht aufgeführt beziehungsweise kann ich auch nicht finden.\n\nWeiterhin gibt es eine Serie „Herr Fuchs und Frau Elster“. Diese ist in der App gar nicht enthalten. Von ihr kann ich also auch keinen Screenshot senden.\n\nDer letzte Screenshot betrifft eine Fernsehsendung für Erwachsene. Sie erscheint seit über 20 Jahren als Jahresrückblick mit dem Namen „Der satirische Jahresrückblick“. Die letzte Folge kommt aktuell in diesen Tagen im ZDF in Deutschland. Sie ist bisher nicht aufgeführt. Ich füge einen entsprechenden Screenshot bei, aus dem hervorgeht, dass die Datenbank nur zwei Folgen enthält.\n\nIch bleibe dabei: Die App ist auf einem sehr guten Weg. Doch die Lücken in der Datenbank trüben immer wieder das Fernseh- und Kinoerlebnis.",
+      "author_key": "Silver Badger",
+      "posted_at": "2026-12-30T15:25:34.255Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-30T16:57:44.486Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T16:57:44.486Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔢 Episode Count",
+        "🗂 TVDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 6,
+      "activity_7d": 6,
+      "comments": [
+        {
+          "text": "hello, first if you could write in english would make my life easier. second i will check the shows you mentioned maybe i can do something about them.\nno promises though.\nand as Octo said, if something is not in TMDB (from where Refract gets the metadata, info, pictures etc) it won't so up in Refract.",
+          "date": "2026-12-30T15:49:01.075Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Lynx",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "btw Dr. Brumm fixed already - give this a few hours (worst case until the morning) and it will be fine in Refract",
+          "date": "2026-12-30T15:55:04.787Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Lynx",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "Pittiplatsch ✅",
+          "date": "2026-12-30T16:17:41.961Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Lynx",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "Der satirische Jahresrückblick✅",
+          "date": "2026-12-30T16:30:06.393Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Lynx",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": {
+                "name": "firePurple",
+                "id": "1542906418749898752"
+              },
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "all of the shows you mentioned is fixed already.✅ \ni will do some more things to make them more nice.\nthe reason why you have to wait, tmdb need some time to appear here. like i said earlier, wait a few hours, max until the morning.\ndon't forget until refract own database isn't handle shows and movies it's depend from TMDB as main source of infos.\nand if you find more shows that missing episodes or something not good, feel free to open a new data-issue. if i find some infos for them in the internet, i will solve them too.\nenjoy tracking these ones and have fun. :octolove:",
+          "date": "2026-12-30T16:57:27.490Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Lynx",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": {
+                "name": "firePurple",
+                "id": "1542906418749898752"
+              },
+              "count": 2
+            },
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Looks good.\nThanks.",
+          "date": "2026-12-31T13:13:25.581Z",
+          "is_team": false,
+          "author_key": "Silver Badger",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            },
+            {
+              "emoji": {
+                "name": "octolove",
+                "id": "1528814869196050702"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1587854166741487850/1587854166964048087.webp"
+        }
+      ]
+    },
+    {
       "id": "1584483885155356802",
       "title": "Jojo episodes airing dates are wrong",
       "body": "There seems to be an issue with the airing dates displayed for JoJo's Bizarre Adventure: Steel Ball Run episodes on Refract.\nThe airing dates are currently displayed one day earlier than their actual scheduled release dates.",
@@ -5001,7 +5013,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41630685549366475,
+      "score": 0.41602053195945243,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5089,7 +5101,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7255613834006347,
+      "score": 0.725062363754809,
       "reactions": [
         {
           "emoji": "✅",
@@ -5334,7 +5346,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.523780622881847,
+      "score": 7.518605989242852,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5755,7 +5767,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.41446798469023327,
+      "score": 0.4141829258769365,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5915,7 +5927,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012575855013359528,
+      "score": 0.000001256720571247571,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5983,7 +5995,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002603801279551534,
+      "score": 0.00026020104620934234,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6145,7 +6157,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009689569689410278,
+      "score": 0.00009682905490149916,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6292,7 +6304,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000629547365570688,
+      "score": 0.00000629114381524699,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6464,7 +6476,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3482917497975493e-7,
+      "score": 1.3473644346360132e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6507,7 +6519,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003979625950172749,
+      "score": 0.000003976888881225019,
       "reactions": [
         {
           "emoji": "💜",
