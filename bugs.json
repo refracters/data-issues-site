@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T16:45:08.071Z",
+  "generated_at": "2026-12-31T17:15:07.031Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9672879355216053,
+      "score": 1.9632360656570789,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6062582765052423,
+      "score": 0.6050096135127353,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -506,7 +506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.17127945764791044,
+      "score": 0.1709266866781276,
       "reactions": [
         {
           "emoji": "👍",
@@ -641,7 +641,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0727357752578515,
+      "score": 0.07258596704192193,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -786,7 +786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4430035240019532,
+      "score": 1.440031481939509,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -825,7 +825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08130141558965302,
+      "score": 0.08113396539091855,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -910,7 +910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.461071373572382,
+      "score": 0.46012174074525947,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1005,6 +1005,37 @@
           "date": "2026-12-12T18:49:58.649Z",
           "is_team": false,
           "author_key": "Silver Badger",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1567124179474583592",
+      "title": "Release date of a new episode",
+      "body": "the release date for a new episode is listed one day earlier than its actual release date. It seems the episode is scheduled to appear a day before it actually airs in continue list and release list too. My region and time setup is correct",
+      "author_key": "Teal Tern",
+      "posted_at": "2026-11-03T10:32:00.146Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "if we don't get more info we can't do anything with this one. and i will close this in 2 days",
+          "date": "2026-12-31T17:12:29.297Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Heron",
+          "team_name": "megtortem",
           "reactions": []
         }
       ],
@@ -1334,7 +1365,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.8858782874474516,
+      "score": 1.881994090699685,
       "reactions": [
         {
           "emoji": "💜",
@@ -1412,7 +1443,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.982467257633704,
+      "score": 11.957787902310454,
       "reactions": [],
       "comments_count": 41,
       "activity_7d": 11,
@@ -1974,33 +2005,6 @@
       ]
     },
     {
-      "id": "1571571191217524852",
-      "title": "Air Date Issue",
-      "body": "Hello!\nOne of my shows in the upcoming, and when it premieres and becomes in my continued watching, says it comes out on Thursdays when it's actually Friday. TMDB says Friday as well as if you go to the actual show and scroll down to the current episode, it says Friday. So I'm kind of confused why it says Thursdays. It gets my hopes up seeing that I have a new episode to watch, but in reality I have to wait another day. \n\n[identity removed]\nSamsung Galaxy S22 Ultra \nAndroid Version 16\nRefract version 1.6.760",
-      "author_key": "Ochre Panda",
-      "posted_at": "2026-11-15T17:02:50.367Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "📅 Air Dates",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1571571191217524852/1571571191456596058.webp"
-        }
-      ]
-    },
-    {
       "id": "1571244548338884668",
       "title": "Tank chair wrong dates",
       "body": "Hi. From episode 7 until the end, the episodes of Tank Chair have the day release as Saturdays, instead of Sundays. On TMDB, the dates are correct. Somehow Refract has the wrong release day. Please fix this. Thanks.\n\nhttps://www.themoviedb.org/tv/320377-tank-chair",
@@ -2056,8 +2060,8 @@
       "terminal_attribution": null,
       "tags": [
         "📺 TMDB",
-        "📅 Air Dates",
-        "⏳ Waiting on us"
+        "🔧 Our data",
+        "📅 Air Dates"
       ],
       "status_tags": [],
       "reactors_unique": 0,
@@ -2138,28 +2142,6 @@
       "images": []
     },
     {
-      "id": "1567124179474583592",
-      "title": "Release date of a new episode",
-      "body": "the release date for a new episode is listed one day earlier than its actual release date. It seems the episode is scheduled to appear a day before it actually airs in continue list and release list too. My region and time setup is correct",
-      "author_key": "Teal Tern",
-      "posted_at": "2026-11-03T10:32:00.146Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📅 Air Dates",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
       "id": "1566848419195261018",
       "title": "Dropout channel media showing as released early",
       "body": "Series and media from the Dropout channel (Make Some Noise, Game Changer, Smartypants, etc.) are displayed as released ahead of their actual air time. For example, the latest Make Some Noise episode airs Monday at 7 PM US time (Tuesday night in France), but it is already marked as released on Monday at noon.\n\n📱 via app · SM-S908B · samsung/b0sxeea/b0s:16/BP2A.250605.031.A3/S908BXXUJGYJ3:user/release-keys 16 · v1.6.752-01a197b6",
@@ -2169,15 +2151,25 @@
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "⏳ Waiting on us"
+        "🔧 Our data"
       ],
       "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 0,
+      "comments_count": 1,
       "activity_7d": 0,
-      "comments": [],
+      "comments": [
+        {
+          "text": "this one indeed weird. on tmdb says 2026.12.28 for example the release date in the app 2026. 12.29",
+          "date": "2026-12-31T17:15:13.186Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Tern",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
       "images": []
     },
     {
@@ -2732,7 +2724,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006698429551843334,
+      "score": 0.00006684633317773738,
       "reactions": [
         {
           "emoji": "👍",
@@ -2975,7 +2967,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007022388166823172,
+      "score": 0.00007007924700405079,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3064,7 +3056,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00006015216010893293,
+      "score": 0.000060028269385856546,
       "reactions": [
         {
           "emoji": "💗",
@@ -3146,7 +3138,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001989465087583002,
+      "score": 0.000019853675411642204,
       "reactions": [
         {
           "emoji": "💜",
@@ -3176,7 +3168,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003970091919925818,
+      "score": 0.000039619150305547815,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3216,7 +3208,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.0000598763873929016,
+      "score": 0.000059753064657427363,
       "reactions": [
         {
           "emoji": "💜",
@@ -3352,7 +3344,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006558302506561065,
+      "score": 0.00006544794881261806,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3495,7 +3487,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001090254746316536,
+      "score": 0.00001088009233460234,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3584,7 +3576,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009851894204904031,
+      "score": 0.000009831603025094216,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3615,7 +3607,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008441926420284134,
+      "score": 0.000008424539241395232,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3786,7 +3778,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.459993016586572e-7,
+      "score": 7.444628249514248e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4155,7 +4147,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021217182589304114,
+      "score": 0.0000021173483209466737,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4387,7 +4379,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9264778986787194,
+      "score": 1.9225100820712013,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4468,7 +4460,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2834208131772883,
+      "score": 0.28283707338447134,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4608,7 +4600,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8948219643421094,
+      "score": 0.8929789691780726,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4718,6 +4710,45 @@
       "images": []
     },
     {
+      "id": "1571571191217524852",
+      "title": "Air Date Issue",
+      "body": "Hello!\nOne of my shows in the upcoming, and when it premieres and becomes in my continued watching, says it comes out on Thursdays when it's actually Friday. TMDB says Friday as well as if you go to the actual show and scroll down to the current episode, it says Friday. So I'm kind of confused why it says Thursdays. It gets my hopes up seeing that I have a new episode to watch, but in reality I have to wait another day. \n\n[identity removed]\nSamsung Galaxy S22 Ultra \nAndroid Version 16\nRefract version 1.6.760",
+      "author_key": "Ochre Panda",
+      "posted_at": "2026-11-15T17:02:50.367Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:10:49.006Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:10:49.006Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "i think it's solved already",
+          "date": "2026-12-31T17:10:45.097Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Misty Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1571571191217524852/1571571191456596058.webp"
+        }
+      ]
+    },
+    {
       "id": "1538993137106813091",
       "title": "Oklahoma Honey",
       "body": "I wanted to add Oklahoma Honey to my Watchlist, but when I tap it, it shows a completely different movie!",
@@ -4735,7 +4766,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004360657776396728,
+      "score": 0.000004351676468925319,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4806,7 +4837,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000012543671808048011,
+      "score": 0.000001251783658338576,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4858,7 +4889,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.410945866911924e-7,
+      "score": 9.391562874078841e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5023,7 +5054,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41573419522973803,
+      "score": 0.41487793986066424,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5111,7 +5142,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7245633211111715,
+      "score": 0.7230709944249037,
       "reactions": [
         {
           "emoji": "✅",
@@ -5356,7 +5387,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.513431117125769,
+      "score": 7.497956287756369,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5777,7 +5808,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.4138978539264235,
+      "score": 0.41304538072662617,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5937,7 +5968,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012558556012980293,
+      "score": 0.000001253269013247948,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6005,7 +6036,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002600219562103733,
+      "score": 0.000259486409222329,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6167,7 +6198,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009676240983763358,
+      "score": 0.00009656311583223621,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6314,7 +6345,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006286813775242146,
+      "score": 0.000006273865314155266,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6486,7 +6517,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.346437076738246e-7,
+      "score": 1.3436639250723329e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6529,7 +6560,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003974151686136776,
+      "score": 0.000003965966435181204,
       "reactions": [
         {
           "emoji": "💜",
