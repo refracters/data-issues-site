@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T17:45:09.348Z",
+  "generated_at": "2026-12-31T17:55:05.473Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.959185003370991,
+      "score": 1.9578469355880777,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6037611993913282,
+      "score": 0.6033488476184795,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -493,61 +493,6 @@
       ]
     },
     {
-      "id": "1581777039147540490",
-      "title": "The movie You Can See Everything shows up twice in search",
-      "body": "No written description was provided.",
-      "author_key": "Sage Tern",
-      "posted_at": "2026-12-13T20:57:14.129Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.17057398601914905,
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": 1
-        }
-      ],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "hello. thanks. i dropped this issue here: https://discord.com/channels/1490347491151970366/1553427214773649512 :octolove:",
-          "date": "2026-12-13T21:00:49.160Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Panda",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "Thank you so much! :octolove:",
-          "date": "2026-12-13T21:05:43.729Z",
-          "is_team": false,
-          "author_key": "Sage Tern",
-          "reactions": [
-            {
-              "emoji": {
-                "name": "octolove",
-                "id": "1528814869196050702"
-              },
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1581777039147540490/1581777039529214012.webp"
-        }
-      ]
-    },
-    {
       "id": "1581773170824843344",
       "title": "Ghost of Tsushima and Ghost of Yotei missing their DLCs",
       "body": "Hey guys.\n\nCan someone tell me why Ghost of Tsushima and Ghost of Yotei are missing their story dlcs? \nJust startet the Yotei DLC and noticed none of them are listed as I wanted to check them as played. \n\nAre they missing in the database or wrongly linked?\n\nOnly the Multiplayer is linked.",
@@ -641,7 +586,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07243618868427736,
+      "score": 0.07238671682213636,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -786,7 +731,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4370600322349563,
+      "score": 1.4360785609966926,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -825,7 +770,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08096654856669373,
+      "score": 0.08091125071072591,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -910,7 +855,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4591722971895153,
+      "score": 0.4588586955354509,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1458,7 +1403,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.8781106681114181,
+      "score": 1.8768279717997263,
       "reactions": [
         {
           "emoji": "💜",
@@ -1521,7 +1466,7 @@
     {
       "id": "1553427214773649512",
       "title": "Duplicate series and one of them is shown as a movie",
-      "body": "All this issues in the same place:\nhttps://discord.com/channels/1490347491151970366/1550410870922678352\nhttps://discord.com/channels/1490347491151970366/1548608275778371594\nhttps://discord.com/channels/1490347491151970366/1539986379780522114\nhttps://discord.com/channels/1490347491151970366/1541290143678337114\nhttps://discord.com/channels/1490347491151970366/1530251963084570745\nhttps://discord.com/channels/1490347491151970366/1538100608064692294\nhttps://discord.com/channels/1490347491151970366/1539563700254412850",
+      "body": "All this issues in the same place:\n\nhttps://discord.com/channels/1490347491151970366/1539563700254412850\nonly joey left with an issue! :octolove:",
       "author_key": "Coral Badger",
       "posted_at": "2026-09-26T15:25:09.284Z",
       "status": "open",
@@ -1536,10 +1481,10 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.933113465831072,
+      "score": 11.924963487829503,
       "reactions": [],
-      "comments_count": 41,
-      "activity_7d": 11,
+      "comments_count": 42,
+      "activity_7d": 18,
       "comments": [
         {
           "text": "https://discord.com/channels/1490347491151970366/1554288868881207337\none more show and movie - and some dead duplicates too",
@@ -1570,24 +1515,6 @@
               "count": 3
             }
           ]
-        },
-        {
-          "text": "https://discord.com/channels/1490347491151970366/1559153794862944308",
-          "date": "2026-10-12T11:11:43.790Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "https://discord.com/channels/1490347491151970366/1559642007603904563",
-          "date": "2026-10-13T19:14:41.587Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
-          "reactions": []
         },
         {
           "text": "There is also this one (another movie)\nhttps://getrefract.app/item/tmdb-movie-1796315 trying to open it shows the unable to load content message",
@@ -1629,24 +1556,6 @@
           "date": "2026-10-14T14:15:27.944Z",
           "is_team": false,
           "author_key": "Silver Robin",
-          "reactions": []
-        },
-        {
-          "text": "https://discord.com/channels/1490347491151970366/1560766774507733124\nthe mean girls 2006 - don't have a movie version but it is show up when you search",
-          "date": "2026-10-19T04:09:36.969Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "another issue, but i think it's somehow related for this issue.. so i drop them here not in a new post.\nso some movies appear twice on the app, but one of them is \"dead\". they appear once on TMDB though.\nhttps://discord.com/channels/1490347491151970366/1560766774507733124\nhttps://discord.com/channels/1490347491151970366/1561549356354502686\nhttps://discord.com/channels/1490347491151970366/1560587923651559524",
-          "date": "2026-10-19T06:51:31.083Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
           "reactions": []
         },
         {
@@ -1711,24 +1620,6 @@
               "count": 1
             }
           ]
-        },
-        {
-          "text": "Cunk on Cinema - movie and a show in the same time. should be only a mini series. thanks Octo for this :octolove:",
-          "date": "2026-11-06T16:35:45.492Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "https://discord.com/channels/1490347491151970366/1563017632230412368\nmy gut is telling me this should belong here.\nthere is a show w the same name (from 2007) and maybe that's why have a broken movie page too.",
-          "date": "2026-11-08T15:49:58.813Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Coral Badger",
-          "team_name": "megtortem",
-          "reactions": []
         },
         {
           "text": "yes, pretty Octo please",
@@ -1887,6 +1778,74 @@
           "date": "2026-12-31T16:02:17.348Z",
           "is_team": false,
           "author_key": "Amber Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed.",
+          "date": "2026-12-31T17:49:45.442Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:51:05.102Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:51:43.039Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:52:25.536Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:54:29.333Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:54:46.933Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "this one is fixed",
+          "date": "2026-12-31T17:55:01.011Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Badger",
+          "team_name": "megtortem",
           "reactions": []
         }
       ],
@@ -2536,7 +2495,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006670839833432416,
+      "score": 0.00006666283839051719,
       "reactions": [
         {
           "emoji": "👍",
@@ -2779,7 +2738,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000699346411670138,
+      "score": 0.00006988687779086795,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2846,7 +2805,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005990440335544776,
+      "score": 0.000059863490347208725,
       "reactions": [
         {
           "emoji": "💗",
@@ -2928,7 +2887,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019812708114276762,
+      "score": 0.000019799176596643458,
       "reactions": [
         {
           "emoji": "💜",
@@ -2960,7 +2919,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005962976650141538,
+      "score": 0.0000595890410623573,
       "reactions": [
         {
           "emoji": "💜",
@@ -3096,7 +3055,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006531289948168196,
+      "score": 0.00006526829262400653,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3239,7 +3198,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010857641681572449,
+      "score": 0.000010850226220292632,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3328,7 +3287,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009811315889520716,
+      "score": 0.000009804615039076712,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3342,77 +3301,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1539986379780522114",
-      "title": "Several entries for “The X-Files: I Want to Believe Vrach Frankenshteyn”",
-      "body": "They re-released this movie with a new cut and title. But Refract has several entries for the same movie. Only one exists on TMDB.",
-      "author_key": "Amber Sparrow",
-      "posted_at": "2026-08-20T13:16:04.503Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.00000840715552794606,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "This is still an issue. I can’t mark the movie watched bc I don’t know which one is going to stay and which will get deleted 😂",
-          "date": "2026-08-28T11:36:14.120Z",
-          "is_team": false,
-          "author_key": "Amber Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "Seems like a similar issue to this https://discord.com/channels/1490347491151970366/1542534042270826567",
-          "date": "2026-08-28T15:57:30.602Z",
-          "is_team": false,
-          "author_key": "Ochre Panda",
-          "reactions": []
-        },
-        {
-          "text": "probably yes, the same issue. that's why our lovely [name removed] said \"this one's on us\". they will check them, they will investigate it. your patience is much appreciated.",
-          "date": "2026-08-28T16:35:59.644Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Teal Sparrow",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Got it, sorry didn’t mean to seem inpatient just thought it might be helpful to link them up!",
-          "date": "2026-08-28T17:16:51.100Z",
-          "is_team": false,
-          "author_key": "Ochre Panda",
-          "reactions": [
-            {
-              "emoji": {
-                "name": "octolove",
-                "id": "1528814869196050702"
-              },
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1539986379780522114/1539986380116074536.webp"
-        }
-      ]
     },
     {
       "id": "1511131330925039716",
@@ -3470,7 +3358,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.429266544794609e-7,
+      "score": 7.424192566483659e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3673,7 +3561,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021129792539355584,
+      "score": 0.000002111536149042052,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3905,7 +3793,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.918543056289462,
+      "score": 1.9172327458035527,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -3986,7 +3874,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2822534499368694,
+      "score": 0.2820606788369851,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4021,6 +3909,64 @@
       "activity_7d": 0,
       "comments": [],
       "images": []
+    },
+    {
+      "id": "1581777039147540490",
+      "title": "The movie You Can See Everything shows up twice in search",
+      "body": "No written description was provided.",
+      "author_key": "Sage Tern",
+      "posted_at": "2026-12-13T20:57:14.129Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:53:28.695Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:53:28.695Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.17045748882521247,
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": 1
+        }
+      ],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "hello. thanks. i dropped this issue here: https://discord.com/channels/1490347491151970366/1553427214773649512 :octolove:",
+          "date": "2026-12-13T21:00:49.160Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Panda",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "Thank you so much! :octolove:",
+          "date": "2026-12-13T21:05:43.729Z",
+          "is_team": false,
+          "author_key": "Sage Tern",
+          "reactions": [
+            {
+              "emoji": {
+                "name": "octolove",
+                "id": "1528814869196050702"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1581777039147540490/1581777039529214012.webp"
+        }
+      ]
     },
     {
       "id": "1581581550892351569",
@@ -4126,7 +4072,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8911363413415185,
+      "score": 0.8905277204984227,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4534,6 +4480,47 @@
       "images": []
     },
     {
+      "id": "1548608275778371594",
+      "title": "24 incorrectly categorized as movie instead of TV series",
+      "body": "24 is in the system as a movie, but it was actually a TV show with six seasons of 24 episodes and a 7th season with 12 episodes.\n\n📱 via app · SM-S721W · samsung/r12scs/r12s:16/BP4A.251205.006/S721WVLUBDZDP:user/release-keys 16 · v1.6.723-01a091ce",
+      "author_key": "Silver Panda",
+      "posted_at": "2026-09-13T08:16:24.696Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:47:47.858Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:47:47.858Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.000039510394788086126,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "This is the movie \nhttps://getrefract.app/item/movie/1973\nhttps://getrefract.app/item/tv/1973\nThis is the TV show entry on TMDB https://www.themoviedb.org/tv/1973-24",
+          "date": "2026-09-13T08:30:48.986Z",
+          "is_team": false,
+          "author_key": "Azure Heron",
+          "reactions": []
+        },
+        {
+          "text": "https://getrefract.app/item/movie/1973 - this one shouldn't be there, indeed.",
+          "date": "2026-09-13T08:42:16.801Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Sage Panda",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1541290143678337114",
       "title": "IT Duplicates",
       "body": "IT (The Original) is 4 times on Refract.",
@@ -4595,6 +4582,79 @@
       "images": [
         {
           "url": "./assets/bugs/1540358011422515291/1540358011736948808.webp"
+        }
+      ]
+    },
+    {
+      "id": "1539986379780522114",
+      "title": "Several entries for “The X-Files: I Want to Believe Vrach Frankenshteyn”",
+      "body": "They re-released this movie with a new cut and title. But Refract has several entries for the same movie. Only one exists on TMDB.",
+      "author_key": "Amber Sparrow",
+      "posted_at": "2026-08-20T13:16:04.503Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:48:03.788Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:48:03.788Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.000008401413679198469,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "This is still an issue. I can’t mark the movie watched bc I don’t know which one is going to stay and which will get deleted 😂",
+          "date": "2026-08-28T11:36:14.120Z",
+          "is_team": false,
+          "author_key": "Amber Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Seems like a similar issue to this https://discord.com/channels/1490347491151970366/1542534042270826567",
+          "date": "2026-08-28T15:57:30.602Z",
+          "is_team": false,
+          "author_key": "Ochre Panda",
+          "reactions": []
+        },
+        {
+          "text": "probably yes, the same issue. that's why our lovely [name removed] said \"this one's on us\". they will check them, they will investigate it. your patience is much appreciated.",
+          "date": "2026-08-28T16:35:59.644Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Teal Sparrow",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Got it, sorry didn’t mean to seem inpatient just thought it might be helpful to link them up!",
+          "date": "2026-08-28T17:16:51.100Z",
+          "is_team": false,
+          "author_key": "Ochre Panda",
+          "reactions": [
+            {
+              "emoji": {
+                "name": "octolove",
+                "id": "1528814869196050702"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1539986379780522114/1539986380116074536.webp"
         }
       ]
     },
@@ -4682,7 +4742,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000043426969515188945,
+      "score": 0.000004339731012686271,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4787,7 +4847,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001249200650794375,
+      "score": 0.000001248347482184801,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4917,7 +4977,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.372183744471269e-7,
+      "score": 9.365782808825878e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5082,7 +5142,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4140218551519021,
+      "score": 0.4137390899690084,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5170,7 +5230,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.721578965174362,
+      "score": 0.721086147209511,
       "reactions": [
         {
           "emoji": "✅",
@@ -5415,7 +5475,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.482484542676188,
+      "score": 7.477374217982259,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5836,7 +5896,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.4121930774333163,
+      "score": 0.4119115612537292,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5996,7 +6056,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012506829407308892,
+      "score": 0.000001249828759759335,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6049,44 +6109,6 @@
       ]
     },
     {
-      "id": "1548608275778371594",
-      "title": "24 incorrectly categorized as movie instead of TV series",
-      "body": "24 is in the system as a movie, but it was actually a TV show with six seasons of 24 episodes and a 7th season with 12 episodes.\n\n📱 via app · SM-S721W · samsung/r12scs/r12s:16/BP4A.251205.006/S721WVLUBDZDP:user/release-keys 16 · v1.6.723-01a091ce",
-      "author_key": "Silver Panda",
-      "posted_at": "2026-09-13T08:16:24.696Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T17:47:46.223Z",
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.00003953739770920071,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "This is the movie \nhttps://getrefract.app/item/movie/1973\nhttps://getrefract.app/item/tv/1973\nThis is the TV show entry on TMDB https://www.themoviedb.org/tv/1973-24",
-          "date": "2026-09-13T08:30:48.986Z",
-          "is_team": false,
-          "author_key": "Azure Heron",
-          "reactions": []
-        },
-        {
-          "text": "https://getrefract.app/item/movie/1973 - this one shouldn't be there, indeed.",
-          "date": "2026-09-13T08:42:16.801Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Sage Panda",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1557693267947032576",
       "title": "Some mistakes I found",
       "body": "Hi! I´ve found some mistakes in some of the listings:\nAmerican beauty star and far north are ended, not returning \nBig little lies and Ethos: returning, not ended\nMissing completely:\nQual o próximo youtuber de sucesso?\nQual o próximo tiktoker de sucesso?\nMaria´s house \nYour home in their hands\nVocê na dia TV\nNot officially ended: Patrocinio and Proud ( marked as ended)\nIncomplete: Mari e as Marias",
@@ -6102,7 +6124,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002589509689741892,
+      "score": 0.00025877411280780257,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6264,7 +6286,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009636386154813962,
+      "score": 0.00009629804776416669,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6411,7 +6433,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006260919433826988,
+      "score": 0.000006256643403451389,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6583,7 +6605,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.340891326123458e-7,
+      "score": 1.3399755353835387e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6626,7 +6648,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003957782815628522,
+      "score": 0.000003955079762232209,
       "reactions": [
         {
           "emoji": "💜",
