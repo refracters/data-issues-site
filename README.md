@@ -27,6 +27,12 @@ rejected entries block the whole publication.
 The exporter replaces only `bugs.json` and the files below `assets/bugs/`. It
 refuses to run if another file is added or removed here, except `CNAME`.
 
+## Discord links
+
+An open card links to its thread twice, from the public ID: `https://discord.com/…` and, on computers,
+`discord://-/…` ("Open in app") for the Discord desktop app. The second one is hidden on phones and
+tablets, where the first already opens the app. Discord does not document the `discord://` format.
+
 ## Check locally
 
 Run `npm test` and `npm run validate`, then serve this folder over HTTP. There is
