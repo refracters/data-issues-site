@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T16:35:07.315Z",
+  "generated_at": "2026-12-31T16:45:08.071Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9686429041537923,
+      "score": 1.9672879355216053,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6066758366055387,
+      "score": 0.6062582765052423,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -506,7 +506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.17139742629309987,
+      "score": 0.17127945764791044,
       "reactions": [
         {
           "emoji": "👍",
@@ -575,84 +575,6 @@
       ]
     },
     {
-      "id": "1581581550892351569",
-      "title": "New Italian Series – Lupus: Chi Mente?",
-      "body": "Hi, I'm currently watching Season 1. You can already watch it on Prime Video:\n\nhttps://app.primevideo.com/detail?gti=amzn1.dv.gti.a8ab95f3-75c9-46ff-9f28-8cea761551f1&ref_=atv_dp_share_seas&r=web\n\nCould you add this newly released Italian series to the list of Italian shows as well?\n\nLupus: Chi Mente?",
-      "author_key": "Misty Wren",
-      "posted_at": "2026-12-13T08:00:26.097Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🗂 TVDB"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "hello.\nit should appear in Refract, since it has exist in TMDB. probably they have some issue with this.\ncan you give some more details?\nlike the episodes names that aired already - the episodes air date - and run time too. that would be a huge help, since on the internet i can't find too much information.",
-          "date": "2026-12-13T11:26:46.531Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Fox",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "And next episodes should be 24 December",
-          "date": "2026-12-13T19:23:36.135Z",
-          "is_team": false,
-          "author_key": "Misty Wren",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "thanks. i did what i could... not the prettiest still, but ... it works",
-          "date": "2026-12-13T20:03:45.677Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Fox",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": "❤️",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Meg the magician ✨🪄💜",
-          "date": "2026-12-13T20:09:40.426Z",
-          "is_team": true,
-          "team_role": "dev",
-          "author_key": "Coral Finch",
-          "team_name": "J",
-          "reactions": [
-            {
-              "emoji": "🔥",
-              "count": 1
-            },
-            {
-              "emoji": {
-                "name": "octolove",
-                "id": "1528814869196050702"
-              },
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1579541971163283648",
       "title": "Ashes of Time Redux should be an edition of Ashes of Time",
       "body": "https://getrefract.app/item/movie/40751\n\nhttps://getrefract.app/item/movie/1610150",
@@ -719,7 +641,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07278587198855,
+      "score": 0.0727357752578515,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -864,7 +786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.443997391994459,
+      "score": 1.4430035240019532,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -903,7 +825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08135741190106602,
+      "score": 0.08130141558965302,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -988,7 +910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.46138893626216915,
+      "score": 0.461071373572382,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1412,7 +1334,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.8871771852231534,
+      "score": 1.8858782874474516,
       "reactions": [
         {
           "emoji": "💜",
@@ -1490,7 +1412,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.990720176272173,
+      "score": 11.982467257633704,
       "reactions": [],
       "comments_count": 41,
       "activity_7d": 11,
@@ -2810,7 +2732,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006703043092019024,
+      "score": 0.00006698429551843334,
       "reactions": [
         {
           "emoji": "👍",
@@ -3053,7 +2975,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007027224833341225,
+      "score": 0.00007022388166823172,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3142,7 +3064,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000060193589880668194,
+      "score": 0.00006015216010893293,
       "reactions": [
         {
           "emoji": "💗",
@@ -3224,7 +3146,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019908353307181467,
+      "score": 0.00001989465087583002,
       "reactions": [
         {
           "emoji": "💜",
@@ -3254,7 +3176,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003972826318852015,
+      "score": 0.00003970091919925818,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3294,7 +3216,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000059917627226309386,
+      "score": 0.0000598763873929016,
       "reactions": [
         {
           "emoji": "💜",
@@ -3430,7 +3352,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006562819534300794,
+      "score": 0.00006558302506561065,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3573,7 +3495,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010910056587557745,
+      "score": 0.00001090254746316536,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3662,7 +3584,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000985867969236331,
+      "score": 0.000009851894204904031,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3693,7 +3615,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008447740793100733,
+      "score": 0.000008441926420284134,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3864,7 +3786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.465131083237263e-7,
+      "score": 7.459993016586572e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4233,7 +4155,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000212317959137457,
+      "score": 0.0000021217182589304114,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4465,7 +4387,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9278047594173937,
+      "score": 1.9264778986787194,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4546,7 +4468,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28361601912789175,
+      "score": 0.2834208131772883,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4583,6 +4505,94 @@
       "images": []
     },
     {
+      "id": "1581581550892351569",
+      "title": "New Italian Series – Lupus: Chi Mente?",
+      "body": "Hi, I'm currently watching Season 1. You can already watch it on Prime Video:\n\nhttps://app.primevideo.com/detail?gti=amzn1.dv.gti.a8ab95f3-75c9-46ff-9f28-8cea761551f1&ref_=atv_dp_share_seas&r=web\n\nCould you add this newly released Italian series to the list of Italian shows as well?\n\nLupus: Chi Mente?",
+      "author_key": "Misty Wren",
+      "posted_at": "2026-12-13T08:00:26.097Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T16:44:22.024Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T16:44:22.024Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🗂 TVDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "hello.\nit should appear in Refract, since it has exist in TMDB. probably they have some issue with this.\ncan you give some more details?\nlike the episodes names that aired already - the episodes air date - and run time too. that would be a huge help, since on the internet i can't find too much information.",
+          "date": "2026-12-13T11:26:46.531Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Golden Fox",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "And next episodes should be 24 December",
+          "date": "2026-12-13T19:23:36.135Z",
+          "is_team": false,
+          "author_key": "Misty Wren",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "thanks. i did what i could... not the prettiest still, but ... it works",
+          "date": "2026-12-13T20:03:45.677Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Golden Fox",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "❤️",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Meg the magician ✨🪄💜",
+          "date": "2026-12-13T20:09:40.426Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Coral Finch",
+          "team_name": "J",
+          "reactions": [
+            {
+              "emoji": "🔥",
+              "count": 1
+            },
+            {
+              "emoji": {
+                "name": "firePurple",
+                "id": "1542906418749898752"
+              },
+              "count": 1
+            },
+            {
+              "emoji": {
+                "name": "octolove",
+                "id": "1528814869196050702"
+              },
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1572637388734210139",
       "title": "Duplicate games",
       "body": "These are some games that appear in the app more than once and are actual duplicates and not just games with the same name.\n\nChroma: Tidy Up The Paint Store!\nhttps://getrefract.app/game/7b989cc4-6a79-42c6-8b1f-046c02c2d0ac\nhttps://getrefract.app/game/de712e94-be67-4271-89a4-c20336ce620c\n\nIt Takes a War\nhttps://getrefract.app/game/b59b9e66-77ac-4e48-adcb-3879a4138dfd\nhttps://getrefract.app/game/db9a5b9e-634d-45f7-ac7a-534a4ddc5f44\n\nLibrarian Together: Manga Tidy Up\nhttps://getrefract.app/game/5b50ea4d-1556-4b93-919e-6c328a4a0dac\nhttps://getrefract.app/game/72f464f1-f84c-4e42-95f4-0c8b33e33c0c\n\nSpace Rocks in Space\nhttps://getrefract.app/game/ff55401f-930c-453b-89bb-dab26d19a7f8\nhttps://getrefract.app/game/cde04398-51a8-4815-97f7-c2ee1cdd561c\n\nIf I was to take a guess, the games aren't correctly being merged when it is synced from IGDB",
@@ -4598,7 +4608,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8954382725454909,
+      "score": 0.8948219643421094,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4725,7 +4735,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004363661177371245,
+      "score": 0.000004360657776396728,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4796,7 +4806,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000012552311256054308,
+      "score": 0.0000012543671808048011,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4848,7 +4858,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.417427651412624e-7,
+      "score": 9.410945866911924e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5013,7 +5023,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41602053195945243,
+      "score": 0.41573419522973803,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5101,7 +5111,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.725062363754809,
+      "score": 0.7245633211111715,
       "reactions": [
         {
           "emoji": "✅",
@@ -5346,7 +5356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.518605989242852,
+      "score": 7.513431117125769,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5767,7 +5777,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.4141829258769365,
+      "score": 0.4138978539264235,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5927,7 +5937,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000001256720571247571,
+      "score": 0.0000012558556012980293,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5995,7 +6005,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00026020104620934234,
+      "score": 0.0002600219562103733,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6157,7 +6167,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009682905490149916,
+      "score": 0.00009676240983763358,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6304,7 +6314,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000629114381524699,
+      "score": 0.000006286813775242146,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6476,7 +6486,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3473644346360132e-7,
+      "score": 1.346437076738246e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6519,7 +6529,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003976888881225019,
+      "score": 0.000003974151686136776,
       "reactions": [
         {
           "emoji": "💜",
