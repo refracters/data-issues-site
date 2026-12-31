@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T15:19:12.318Z",
+  "generated_at": "2026-12-31T16:05:06.945Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -300,7 +300,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9789468318605612,
+      "score": 1.9727091208786782,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -348,7 +348,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6098511935728369,
+      "score": 0.6079289208638288,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -498,7 +498,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1722945248404921,
+      "score": 0.1717514463542927,
       "reactions": [
         {
           "emoji": "👍",
@@ -711,7 +711,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07316683511876611,
+      "score": 0.07293621064539363,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -856,7 +856,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4515553115666069,
+      "score": 1.4469799574631028,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -895,7 +895,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08178323869213587,
+      "score": 0.08152545500744526,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -980,7 +980,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4638038578479565,
+      "score": 0.46234193154909914,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1404,7 +1404,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.897054719257068,
+      "score": 1.891075135134326,
       "reactions": [
         {
           "emoji": "💜",
@@ -1482,10 +1482,10 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.998885363831329,
+      "score": 11.997667772650715,
       "reactions": [],
-      "comments_count": 39,
-      "activity_7d": 7,
+      "comments_count": 41,
+      "activity_7d": 9,
       "comments": [
         {
           "text": "https://discord.com/channels/1490347491151970366/1554288868881207337\none more show and movie - and some dead duplicates too",
@@ -1820,6 +1820,20 @@
           "is_team": false,
           "author_key": "Amber Sparrow",
           "reactions": []
+        },
+        {
+          "text": "Looks like a lot of older anime have the dupe.",
+          "date": "2026-12-31T15:21:33.916Z",
+          "is_team": false,
+          "author_key": "Amber Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Another Movie dupe",
+          "date": "2026-12-31T16:02:17.348Z",
+          "is_team": false,
+          "author_key": "Amber Sparrow",
+          "reactions": []
         }
       ],
       "images": []
@@ -1991,45 +2005,6 @@
       "images": [
         {
           "url": "./assets/bugs/1576700921549824160/1576700921944080497.webp"
-        }
-      ]
-    },
-    {
-      "id": "1584483885155356802",
-      "title": "Jojo episodes airing dates are wrong",
-      "body": "There seems to be an issue with the airing dates displayed for JoJo's Bizarre Adventure: Steel Ball Run episodes on Refract.\nThe airing dates are currently displayed one day earlier than their actual scheduled release dates.",
-      "author_key": "Silver Sparrow",
-      "posted_at": "2026-12-21T08:13:16.508Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📅 Air Dates",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.4181979941476416,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "its fixed now ty",
-          "date": "2026-12-22T20:01:09.985Z",
-          "is_team": false,
-          "author_key": "Silver Sparrow",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1584483885155356802/1584483885461274709.webp"
         }
       ]
     },
@@ -2530,7 +2505,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000012618010376733994,
+      "score": 0.0000012578237958077112,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -2887,7 +2862,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006738126992349443,
+      "score": 0.00006716888175792657,
       "reactions": [
         {
           "emoji": "👍",
@@ -3130,7 +3105,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007064005509262275,
+      "score": 0.00007041739511999579,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3219,7 +3194,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.0000605086446817357,
+      "score": 0.000060317919276002954,
       "reactions": [
         {
           "emoji": "💗",
@@ -3301,7 +3276,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000020012554141576156,
+      "score": 0.000019949473857288235,
       "reactions": [
         {
           "emoji": "💜",
@@ -3331,7 +3306,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003993620194213882,
+      "score": 0.00003981032160952019,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3371,7 +3346,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00006023123763173039,
+      "score": 0.000060041386622911545,
       "reactions": [
         {
           "emoji": "💜",
@@ -3507,7 +3482,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006597169500915522,
+      "score": 0.00006576374987398197,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3650,7 +3625,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001096716010496955,
+      "score": 0.000010932591225237434,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3739,7 +3714,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000991028027600394,
+      "score": 0.000009879042719180295,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3770,7 +3745,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008491956486172333,
+      "score": 0.000008465189536510694,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3941,7 +3916,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.504203771758348e-7,
+      "score": 7.480550253875093e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4162,7 +4137,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.466718710496603e-7,
+      "score": 9.436879275544532e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -4329,7 +4304,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004386500692457311,
+      "score": 0.000004372674285855141,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4421,7 +4396,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021342923680858086,
+      "score": 0.0000021275650024342247,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4653,7 +4628,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9378949392219127,
+      "score": 1.9317866252695084,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4849,7 +4824,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28510047268288097,
+      "score": 0.2842018258265012,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4877,7 +4852,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.9001250195460339,
+      "score": 0.8972877933865967,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4987,6 +4962,47 @@
       "images": []
     },
     {
+      "id": "1584483885155356802",
+      "title": "Jojo episodes airing dates are wrong",
+      "body": "There seems to be an issue with the airing dates displayed for JoJo's Bizarre Adventure: Steel Ball Run episodes on Refract.\nThe airing dates are currently displayed one day earlier than their actual scheduled release dates.",
+      "author_key": "Silver Sparrow",
+      "posted_at": "2026-12-21T08:13:16.508Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T16:03:07.738Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T16:03:07.738Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.41687981915744055,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "its fixed now ty",
+          "date": "2026-12-22T20:01:09.985Z",
+          "is_team": false,
+          "author_key": "Silver Sparrow",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1584483885155356802/1584483885461274709.webp"
+        }
+      ]
+    },
+    {
       "id": "1586838872644395220",
       "title": "RIV4LI",
       "body": "The Numbers of episodes are wrong. There is 15 on the app and only 14 on TVDB or TMDB",
@@ -5050,7 +5066,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7288573588568994,
+      "score": 0.7265599744712392,
       "reactions": [
         {
           "emoji": "✅",
@@ -5295,7 +5311,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.557958566800404,
+      "score": 7.534135611886339,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5716,7 +5732,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.416350769987521,
+      "score": 0.41503841751374343,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5876,7 +5892,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012632982791124246,
+      "score": 0.0000012593163178883298,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5944,7 +5960,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002615629451924995,
+      "score": 0.00026073848946210154,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6106,7 +6122,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009733586067085154,
+      "score": 0.00009702905456708824,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6253,7 +6269,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006324071824145113,
+      "score": 0.000006304138124243433,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6425,7 +6441,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3544165748184052e-7,
+      "score": 1.3501474054770337e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6468,7 +6484,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003997704020143074,
+      "score": 0.000003985103114516256,
       "reactions": [
         {
           "emoji": "💜",
