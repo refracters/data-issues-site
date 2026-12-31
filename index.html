@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#243038">
-  <meta name="description" content="Browse public Refract bug reports, follow fixes, and join open discussions on Discord.">
-  <title>Refract — Bugs</title>
+  <meta name="description" content="Browse public Refract data issue reports, follow fixes, and join open discussions on Discord.">
+  <title>Refract — Data issues</title>
   <link rel="icon" type="image/png" href="./refract-logo.png">
   <link rel="apple-touch-icon" href="./refract-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=mod-identities-v1">
+  <link rel="stylesheet" href="./styles.css?v=data-issues-v1">
 </head>
 <body>
   <div class="spectrum" aria-hidden="true"></div>
@@ -22,7 +22,7 @@
         <img class="brand-logo" src="./refract-logo.png" alt="" width="76" height="76">
         <div class="brand-copy">
           <div class="brand-line">
-            <h1>Refract <span>Bugs</span></h1>
+            <h1>Refract <span>Data issues</span></h1>
             <time class="freshness" id="freshness">loading…</time>
           </div>
           <span class="brand-kicker">Reported by the community</span>
@@ -36,8 +36,8 @@
         Dev replies may show the Dev name, and attachments are served from this site rather than Discord.
       </p>
 
-      <section class="pulse" aria-label="Bug activity">
-        <div class="pulse-stock" aria-label="Open bug total and change">
+      <section class="pulse" aria-label="Data issue activity">
+        <div class="pulse-stock" aria-label="Open data issue total and change">
           <strong id="pulse-open-total">— open</strong>
           <span class="stock-change" id="open-change-24h">— last 24h</span>
           <span class="stock-separator" aria-hidden="true">·</span>
@@ -59,9 +59,9 @@
         </dl>
       </section>
 
-      <nav class="tabs" id="bug-tabs" role="tablist" aria-label="Bug views">
+      <nav class="tabs" id="bug-tabs" role="tablist" aria-label="Data issue views">
         <button class="tab" id="tab-open" role="tab" aria-selected="true" aria-controls="view-open" data-view="open">
-          🐛 Open <span class="count" id="open-count">—</span>
+          📁 Open <span class="count" id="open-count">—</span>
         </button>
         <button class="tab" id="tab-closed" role="tab" aria-selected="false" aria-controls="view-closed" data-view="closed" tabindex="-1">
           Closed <span class="count" id="closed-count">—</span>
@@ -72,25 +72,25 @@
     <main id="bug-main">
       <section id="view-open" role="tabpanel" aria-labelledby="tab-open">
       <div id="bug-content">
-      <div class="toolbar bug-toolbar" aria-label="Bug controls">
+      <div class="toolbar bug-toolbar" aria-label="Data issue controls">
         <div class="toolbar-main">
           <div class="sort-line">
             <span class="toolbar-label">Sort</span>
-            <div class="sorts" id="bug-sorts" role="group" aria-label="Sort bugs"></div>
+            <div class="sorts" id="bug-sorts" role="group" aria-label="Sort data issues"></div>
           </div>
           <div class="search-line">
-            <label class="sr-only" id="bug-search-label" for="bug-search">Search open bugs</label>
-            <input class="search" id="bug-search" type="search" autocomplete="off" placeholder="Search open bugs…">
+            <label class="sr-only" id="bug-search-label" for="bug-search">Search open data issues</label>
+            <input class="search" id="bug-search" type="search" autocomplete="off" placeholder="Search open issues…">
           </div>
         </div>
         <div class="filter-groups">
           <div class="filter-group">
             <span class="toolbar-label">Activity</span>
-            <div class="filters" id="activity-filters" role="group" aria-label="Filter bugs by activity"></div>
+            <div class="filters" id="activity-filters" role="group" aria-label="Filter data issues by activity"></div>
           </div>
           <div class="filter-group">
             <span class="toolbar-label">Tags</span>
-            <div class="filters tag-filter-list" id="tag-filters" role="group" aria-label="Filter bugs by tag"></div>
+            <div class="filters tag-filter-list" id="tag-filters" role="group" aria-label="Filter data issues by tag"></div>
           </div>
         </div>
         <button class="clear-filters" id="clear-filters" type="button" hidden>Clear filters</button>
@@ -99,7 +99,7 @@
       <p class="rejected-notice" id="rejected-notice" hidden></p>
       <p class="result-count" id="result-count" aria-live="polite"></p>
       <div class="list" id="bug-list" aria-live="polite">
-        <p class="loading">Loading the public bug tracker…</p>
+        <p class="loading">Loading the public data issue tracker…</p>
       </div>
       </div>
       </section>
@@ -113,11 +113,11 @@
   </div>
 
   <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">↑</button>
-  <div class="lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="Bug attachment" hidden>
+  <div class="lightbox" id="image-lightbox" role="dialog" aria-modal="true" aria-label="Data issue attachment" hidden>
     <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image">×</button>
-    <img id="lightbox-image" alt="Expanded bug attachment">
+    <img id="lightbox-image" alt="Expanded data issue attachment">
   </div>
-  <noscript>This page needs JavaScript to load and sort the public bug tracker.</noscript>
-  <script type="module" src="./app.mjs?v=last-comment-meta-v1"></script>
+  <noscript>This page needs JavaScript to load and sort the public data issue tracker.</noscript>
+  <script type="module" src="./app.mjs?v=data-issues-v1"></script>
 </body>
 </html>

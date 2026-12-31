@@ -117,6 +117,7 @@ export function terminalTagLabel(status) {
   if (status === 'duplicate') return 'Duplicate';
   if (status === 'off_topic') return 'Off-topic';
   if (status === 'inactive') return 'Inactive';
+  if (status === 'source') return 'Source';
   return null;
 }
 
@@ -171,7 +172,8 @@ export function datasetCounters(bugs, generatedAt) {
   const duplicate = bugs.filter((bug) => bug.status === 'duplicate').length;
   const offTopic = bugs.filter((bug) => bug.status === 'off_topic').length;
   const inactive = bugs.filter((bug) => bug.status === 'inactive').length;
-  const closed = fixed + duplicate + offTopic + inactive;
+  const source = bugs.filter((bug) => bug.status === 'source').length;
+  const closed = fixed + duplicate + offTopic + inactive + source;
   const opened24h = bugs.filter((bug) => bug.status === 'open' && isWithinHours(bug.posted_at, generatedAt, 24)).length;
   const opened7d = bugs.filter((bug) => bug.status === 'open' && isWithinDays(bug.posted_at, generatedAt, 7)).length;
   const fixed24h = bugs.filter((bug) => bug.status === 'fixed' && isWithinHours(bug.resolved_at, generatedAt, 24)).length;
@@ -192,6 +194,7 @@ export function datasetCounters(bugs, generatedAt) {
     duplicate,
     offTopic,
     inactive,
+    source,
     closed,
     opened24h,
     opened7d,

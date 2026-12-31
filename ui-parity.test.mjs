@@ -68,11 +68,9 @@ test('Read more toggles only description text and stops discussion propagation',
   assert.match(styles, /\.description-toggle \{[\s\S]*?min-height: 28px;/u);
 });
 
-test('Activity row includes counted status and actionable filters', () => {
+test('Activity row includes the counted status filter that #data-issues has a tag for', () => {
   assert.match(app, /\['investigating', '🔍 Investigating'\]/u);
-  assert.match(app, /\['in-progress', '🛠 In Progress'\]/u);
-  assert.match(app, /\['waiting-on-user', '💬 Waiting on user'\]/u);
-  assert.match(app, /\['actionable', 'Actionable'\]/u);
+  assert.doesNotMatch(app, /\['(?:in-progress|waiting-on-user|actionable)'/u);
   assert.match(app, /const button = el\('button', 'chip filter-chip', `\$\{label\} · \$\{count\}`\)/u);
 });
 
@@ -86,6 +84,11 @@ test('card metadata adds the last comment age only when a comment exists', () =>
   assert.match(card, /const lastCommentDate = lastCommentAt\(bug\.comments\);/u);
   assert.match(card, /if \(lastCommentDate\) metaParts\.push\(`Last comment \$\{relativeAge\(lastCommentDate, state\.data\.generated_at\)\}`\);/u);
   assert.match(card, /metaParts\.join\(' · '\)/u);
+});
+
+test('Source has its own closed pill', () => {
+  assert.match(app, /source: '🌐 Source'/u);
+  assert.match(styles, /\.terminal-source \{/u);
 });
 
 test('Closed terminal pills include a best-effort named attribution', () => {
