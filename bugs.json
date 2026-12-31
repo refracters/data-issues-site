@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T17:15:07.031Z",
+  "generated_at": "2026-12-31T17:25:06.130Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9632360656570789,
+      "score": 1.9618885441383123,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6050096135127353,
+      "score": 0.6045943483861769,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -506,7 +506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1709266866781276,
+      "score": 0.17080936640653144,
       "reactions": [
         {
           "emoji": "👍",
@@ -641,7 +641,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07258596704192193,
+      "score": 0.07253614565046503,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -786,7 +786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.440031481939509,
+      "score": 1.4390430763964572,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -825,7 +825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08113396539091855,
+      "score": 0.08107827684373892,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -910,7 +910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.46012174074525947,
+      "score": 0.45980592342825266,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1042,6 +1042,140 @@
       "images": []
     },
     {
+      "id": "1566848419195261018",
+      "title": "Dropout channel media showing as released early",
+      "body": "Series and media from the Dropout channel (Make Some Noise, Game Changer, Smartypants, etc.) are displayed as released ahead of their actual air time. For example, the latest Make Some Noise episode airs Monday at 7 PM US time (Tuesday night in France), but it is already marked as released on Monday at noon.\n\n📱 via app · SM-S908B · samsung/b0sxeea/b0s:16/BP2A.250605.031.A3/S908BXXUJGYJ3:user/release-keys 16 · v1.6.752-01a197b6",
+      "author_key": "Lilac Panda",
+      "posted_at": "2026-11-02T16:16:13.772Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🔧 Our data"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "this one indeed weird. on tmdb says 2026.12.28 for example the release date in the app 2026. 12.29",
+          "date": "2026-12-31T17:15:13.186Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Tern",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1563212157468807208",
+      "title": "Wrong air dates",
+      "body": "Hi! I just noticed that the air dates for the Italian comedy show \"Peccato\" are incorrect. The dates are correct on TMDB, but they're wrong on the app. \nI'll leave screenshots of the last episode as proof.",
+      "author_key": "Misty Lynx",
+      "posted_at": "2026-10-23T15:27:01.418Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🔧 Our data",
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "It's wrong on the app.",
+          "date": "2026-10-27T21:08:36.846Z",
+          "is_team": false,
+          "author_key": "Misty Lynx",
+          "reactions": []
+        },
+        {
+          "text": "I just checked again on TMDB and also on TVDB and the air dates are correct there, but on the app the issue is still present.",
+          "date": "2026-11-12T22:27:46.093Z",
+          "is_team": false,
+          "author_key": "Misty Lynx",
+          "reactions": []
+        },
+        {
+          "text": "this is indeed an issue. on tmdb the date is 2026.11.06 for example, in the app 2026.11.07.",
+          "date": "2026-12-31T17:17:01.634Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Teal Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1563212157468807208/1563212157871718520.webp"
+        }
+      ]
+    },
+    {
+      "id": "1562114618166476891",
+      "title": "Refract not fetching the latest TMDB data for the following updated titles",
+      "body": "These titles require an update to show the following latest information:\n\n- [Flawless Life](https://www.themoviedb.org/movie/1072501-kusursuz-hayat) - ~~English title,~~ Country of Origin, Genres (comedy), ~~Trailer, Synopsis~~\n- ~~[Kitz](https://www.themoviedb.org/tv/139799-kitz) - Country of Origin (missing Austria in Passport, it shows up in stats)~~\n- [My Father is Strange](https://www.themoviedb.org/tv/70194) - Genres (Soap)\n- [It's Beautiful Now](https://www.themoviedb.org/tv/196532-it-s-beautiful-now) - Genres (Soap)\n- [Old Fur, New Teeth](https://www.themoviedb.org/movie/976536-old-fur-new-teeth) - ~~Keywords~~, Genres (animation, drama, fantasy), ~~Trailer~~\n\nWhat you did right before it happened: In refract nothing, but some of these titles were updated by me in TMDB. Refract never fetched the latest version.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: 1.6.744-01a1310d",
+      "author_key": "Lilac Sparrow",
+      "posted_at": "2026-10-20T14:45:47.657Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [
+        {
+          "tag": "🔍 Investigating",
+          "applied_at": "2026-12-31T17:23:29.944Z",
+          "applied_by": "megtortem"
+        }
+      ],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "Update:\nFlawless Life is now showing the English title, the rest still remains to be updated (including all the other titles).",
+          "date": "2026-10-24T10:07:33.419Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "Updates:\n- Flawless Life - The country of origin appears in the passport and stats, but it's still not listed in the title page details\n- Kitz - It also appears correctly in passport and stats, it no longer appears in the title page details.\n\nI checked other titles and the country of origin is no longer appearing in title details, I'll make a separate <#1490877136704376923> \n\nAdded:\n- [Old Fur, New Teeth](https://www.themoviedb.org/movie/976536-old-fur-new-teeth) - It also needs a page update.",
+          "date": "2026-10-26T09:33:59.626Z",
+          "is_team": false,
+          "author_key": "Lilac Sparrow",
+          "reactions": []
+        },
+        {
+          "text": "it's indeed not shows as in tmdb.\nmaybe because they are tagged as not a video in tmdb? not sure though",
+          "date": "2026-12-31T17:23:21.769Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Heron",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1561371014959464559",
       "title": "Animes that shows up as tvshows in the app",
       "body": "Animes that in the wrong section somehow - on TMDB they looks fine.\n\nhttps://discord.com/channels/1490347491151970366/1554125287212580945\nhttps://discord.com/channels/1490347491151970366/1561147057803370628",
@@ -1084,86 +1218,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1560766774507733124",
-      "title": "Mean Girls - Extra Entry?",
-      "body": "This seems to be a phantom record that came over with my import. I thought I had marked Mean Girls, the 2004 movie but instead I have this one on my account, which I could not find a corresponding link to on TMDB or on the internet. \n\nIncluding two screenshots, one from before the episode revamp. Thanks!\n\n[name removed] is the account name in case it's needed.",
-      "author_key": "Ivory Seal",
-      "posted_at": "2026-10-16T21:29:56.687Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "hello. https://www.themoviedb.org/tv/323220 it's this one. probably some bad data from the import (not from your side from tvtime(?) i guess). same name but obviously different show/movie.\ni tried to fix this one too on tmdb, not sure i was able to. to find this out probably need a day or so to appear in Refract the changes. 🫡",
-          "date": "2026-10-17T06:16:51.293Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Badger",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "I did a check just now and it's still there 😢. Yeah, from TV time's side most likely. I did see there were two entries for ילדות רעות. The real one you linked to as a TV show and this fake one that's appearing as a movie",
-          "date": "2026-10-19T01:22:54.298Z",
-          "is_team": false,
-          "author_key": "Ivory Seal",
-          "reactions": []
-        },
-        {
-          "text": "i dropped the issue on the duplicate channel here, they will check this one. 👍",
-          "date": "2026-10-19T04:10:30.694Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Badger",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "yes Octo :octolove:",
-          "date": "2026-11-18T05:08:47.905Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "yes dear octo",
-          "date": "2026-12-19T05:56:48.324Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1560766774507733124/1560766775145144320.webp"
-        }
-      ]
     },
     {
       "id": "1555162621043413093",
@@ -1365,7 +1419,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.881994090699685,
+      "score": 1.8807023318634597,
       "reactions": [
         {
           "emoji": "💜",
@@ -1443,7 +1497,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.957787902310454,
+      "score": 11.949580342966428,
       "reactions": [],
       "comments_count": 41,
       "activity_7d": 11,
@@ -2050,48 +2104,6 @@
       "images": []
     },
     {
-      "id": "1563212157468807208",
-      "title": "Wrong air dates",
-      "body": "Hi! I just noticed that the air dates for the Italian comedy show \"Peccato\" are incorrect. The dates are correct on TMDB, but they're wrong on the app. \nI'll leave screenshots of the last episode as proof.",
-      "author_key": "Misty Lynx",
-      "posted_at": "2026-10-23T15:27:01.418Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔧 Our data",
-        "📅 Air Dates"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "It's wrong on the app.",
-          "date": "2026-10-27T21:08:36.846Z",
-          "is_team": false,
-          "author_key": "Misty Lynx",
-          "reactions": []
-        },
-        {
-          "text": "I just checked again on TMDB and also on TVDB and the air dates are correct there, but on the app the issue is still present.",
-          "date": "2026-11-12T22:27:46.093Z",
-          "is_team": false,
-          "author_key": "Misty Lynx",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1563212157468807208/1563212157871718520.webp"
-        }
-      ]
-    },
-    {
       "id": "1570102381977280693",
       "title": "Animated series \"Sealook\" is incorrectly categorized as anime",
       "body": "As the title mention, the animated series [Sealook](https://www.themoviedb.org/tv/329710) is incorrectly categorized as anime. This is a South Korean 3D animated series, co-produced by The Pinkfong Company, AKG Entertainment and Million Volt. Although it is an animated series, it is not a Japanese anime, so it should fall under regular series just like all the other.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: 1.6.726-01a0ae9a",
@@ -2139,75 +2151,6 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": []
-    },
-    {
-      "id": "1566848419195261018",
-      "title": "Dropout channel media showing as released early",
-      "body": "Series and media from the Dropout channel (Make Some Noise, Game Changer, Smartypants, etc.) are displayed as released ahead of their actual air time. For example, the latest Make Some Noise episode airs Monday at 7 PM US time (Tuesday night in France), but it is already marked as released on Monday at noon.\n\n📱 via app · SM-S908B · samsung/b0sxeea/b0s:16/BP2A.250605.031.A3/S908BXXUJGYJ3:user/release-keys 16 · v1.6.752-01a197b6",
-      "author_key": "Lilac Panda",
-      "posted_at": "2026-11-02T16:16:13.772Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "this one indeed weird. on tmdb says 2026.12.28 for example the release date in the app 2026. 12.29",
-          "date": "2026-12-31T17:15:13.186Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Amber Tern",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1562114618166476891",
-      "title": "Refract not fetching the latest TMDB data for the following updated titles",
-      "body": "These titles require an update to show the following latest information:\n\n- [Flawless Life](https://www.themoviedb.org/movie/1072501-kusursuz-hayat) - ~~English title,~~ Country of Origin, Genres (comedy), ~~Trailer, Synopsis~~\n- ~~[Kitz](https://www.themoviedb.org/tv/139799-kitz) - Country of Origin (missing Austria in Passport, it shows up in stats)~~\n- [My Father is Strange](https://www.themoviedb.org/tv/70194) - Genres (Soap)\n- [It's Beautiful Now](https://www.themoviedb.org/tv/196532-it-s-beautiful-now) - Genres (Soap)\n- [Old Fur, New Teeth](https://www.themoviedb.org/movie/976536-old-fur-new-teeth) - ~~Keywords~~, Genres (animation, drama, fantasy), ~~Trailer~~\n\nWhat you did right before it happened: In refract nothing, but some of these titles were updated by me in TMDB. Refract never fetched the latest version.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: 1.6.744-01a1310d",
-      "author_key": "Lilac Sparrow",
-      "posted_at": "2026-10-20T14:45:47.657Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Update:\nFlawless Life is now showing the English title, the rest still remains to be updated (including all the other titles).",
-          "date": "2026-10-24T10:07:33.419Z",
-          "is_team": false,
-          "author_key": "Lilac Sparrow",
-          "reactions": []
-        },
-        {
-          "text": "Updates:\n- Flawless Life - The country of origin appears in the passport and stats, but it's still not listed in the title page details\n- Kitz - It also appears correctly in passport and stats, it no longer appears in the title page details.\n\nI checked other titles and the country of origin is no longer appearing in title details, I'll make a separate <#1490877136704376923> \n\nAdded:\n- [Old Fur, New Teeth](https://www.themoviedb.org/movie/976536-old-fur-new-teeth) - It also needs a page update.",
-          "date": "2026-10-26T09:33:59.626Z",
-          "is_team": false,
-          "author_key": "Lilac Sparrow",
-          "reactions": []
-        }
-      ],
       "images": []
     },
     {
@@ -2369,79 +2312,6 @@
       "images": []
     },
     {
-      "id": "1563017632230412368",
-      "title": "Broken record for Sorcerer's Apprentice",
-      "body": "This seems like a duplicate blank for the 2010 film The Sorcerer's Apprentice. \n\nhttps://getrefract.app/item/tmdb-movie-16706\n\nhttps://www.themoviedb.org/movie/27022-the-sorcerer-s-apprentice",
-      "author_key": "Teal Seal",
-      "posted_at": "2026-10-23T02:34:02.987Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1563014306251935744",
-      "title": "Imitation Game Duplicate",
-      "body": "Duplicate of The Imitation Game was imported with an empty record. \n\nhttps://getrefract.app/item/tmdb-movie-84824\n\nThis is the correct one, I believe: https://www.themoviedb.org/movie/205596-the-imitation-game",
-      "author_key": "Lilac Heron",
-      "posted_at": "2026-10-23T02:20:50.012Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1561549356354502686",
-      "title": "Halloween Duplicated",
-      "body": "I have this extra, blank entry for Halloween by John Carpenter that has the same import data as the real film in my library. Couldn't surface it in a regular search so I presume it's a bad database entry that needs cleaning up? Thanks!",
-      "author_key": "Velvet Badger",
-      "posted_at": "2026-10-19T01:19:38.739Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1561549356354502686/1561549356598038619.webp"
-        }
-      ]
-    },
-    {
       "id": "1561147057803370628",
       "title": "cyberpunk: Edgerunners",
       "body": "The show doesn't have the right Label. This is an anime, not a tv show.\nCan someone update the data or we need to wait until Refract gets an Anime database?",
@@ -2484,37 +2354,6 @@
       "comments_count": 0,
       "activity_7d": 0,
       "comments": [],
-      "images": []
-    },
-    {
-      "id": "1561236997413019711",
-      "title": "Missing German Title",
-      "body": "Missing German Title for\nThe Arena (2026) Series",
-      "author_key": "Golden Heron",
-      "posted_at": "2026-10-18T04:38:26.564Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "This is the original Title L'Arène",
-          "date": "2026-10-18T04:39:17.578Z",
-          "is_team": false,
-          "author_key": "Golden Heron",
-          "reactions": []
-        }
-      ],
       "images": []
     },
     {
@@ -2724,7 +2563,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006684633317773738,
+      "score": 0.00006680045134315641,
       "reactions": [
         {
           "emoji": "👍",
@@ -2967,7 +2806,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00007007924700405079,
+      "score": 0.0000700311461694089,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3056,7 +2895,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000060028269385856546,
+      "score": 0.00005998706731843999,
       "reactions": [
         {
           "emoji": "💗",
@@ -3138,7 +2977,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019853675411642204,
+      "score": 0.000019840048290934812,
       "reactions": [
         {
           "emoji": "💜",
@@ -3168,7 +3007,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000039619150305547815,
+      "score": 0.000039591956603004384,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3208,7 +3047,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000059753064657427363,
+      "score": 0.000059712051484408235,
       "reactions": [
         {
           "emoji": "💜",
@@ -3344,7 +3183,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006544794881261806,
+      "score": 0.00006540302679792671,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3487,7 +3326,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001088009233460234,
+      "score": 0.00001087262448149824,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3576,7 +3415,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009831603025094216,
+      "score": 0.000009824854831704716,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3607,7 +3446,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008424539241395232,
+      "score": 0.000008418756825254827,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3778,7 +3617,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.444628249514248e-7,
+      "score": 7.439518422458332e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4147,7 +3986,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000021173483209466737,
+      "score": 0.000002115895020207602,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4379,7 +4218,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9225100820712013,
+      "score": 1.921190513960695,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4460,7 +4299,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28283707338447134,
+      "score": 0.282642940315424,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4600,7 +4439,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8929789691780726,
+      "score": 0.8923660482981932,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4749,6 +4588,165 @@
       ]
     },
     {
+      "id": "1563017632230412368",
+      "title": "Broken record for Sorcerer's Apprentice",
+      "body": "This seems like a duplicate blank for the 2010 film The Sorcerer's Apprentice. \n\nhttps://getrefract.app/item/tmdb-movie-16706\n\nhttps://www.themoviedb.org/movie/27022-the-sorcerer-s-apprentice",
+      "author_key": "Teal Seal",
+      "posted_at": "2026-10-23T02:34:02.987Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:18:02.808Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:18:02.808Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1563014306251935744",
+      "title": "Imitation Game Duplicate",
+      "body": "Duplicate of The Imitation Game was imported with an empty record. \n\nhttps://getrefract.app/item/tmdb-movie-84824\n\nThis is the correct one, I believe: https://www.themoviedb.org/movie/205596-the-imitation-game",
+      "author_key": "Lilac Heron",
+      "posted_at": "2026-10-23T02:20:50.012Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:19:03.319Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:19:03.319Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1561549356354502686",
+      "title": "Halloween Duplicated",
+      "body": "I have this extra, blank entry for Halloween by John Carpenter that has the same import data as the real film in my library. Couldn't surface it in a regular search so I presume it's a bad database entry that needs cleaning up? Thanks!",
+      "author_key": "Velvet Badger",
+      "posted_at": "2026-10-19T01:19:38.739Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:24:02.048Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:24:02.048Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1561549356354502686/1561549356598038619.webp"
+        }
+      ]
+    },
+    {
+      "id": "1560766774507733124",
+      "title": "Mean Girls - Extra Entry?",
+      "body": "This seems to be a phantom record that came over with my import. I thought I had marked Mean Girls, the 2004 movie but instead I have this one on my account, which I could not find a corresponding link to on TMDB or on the internet. \n\nIncluding two screenshots, one from before the episode revamp. Thanks!\n\n[name removed] is the account name in case it's needed.",
+      "author_key": "Ivory Seal",
+      "posted_at": "2026-10-16T21:29:56.687Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-19T05:02:05.957Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 5,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "hello. https://www.themoviedb.org/tv/323220 it's this one. probably some bad data from the import (not from your side from tvtime(?) i guess). same name but obviously different show/movie.\ni tried to fix this one too on tmdb, not sure i was able to. to find this out probably need a day or so to appear in Refract the changes. 🫡",
+          "date": "2026-10-17T06:16:51.293Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Badger",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "I did a check just now and it's still there 😢. Yeah, from TV time's side most likely. I did see there were two entries for ילדות רעות. The real one you linked to as a TV show and this fake one that's appearing as a movie",
+          "date": "2026-10-19T01:22:54.298Z",
+          "is_team": false,
+          "author_key": "Ivory Seal",
+          "reactions": []
+        },
+        {
+          "text": "i dropped the issue on the duplicate channel here, they will check this one. 👍",
+          "date": "2026-10-19T04:10:30.694Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Badger",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "yes Octo :octolove:",
+          "date": "2026-11-18T05:08:47.905Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "yes dear octo",
+          "date": "2026-12-19T05:56:48.324Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ochre Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1560766774507733124/1560766775145144320.webp"
+        }
+      ]
+    },
+    {
       "id": "1538993137106813091",
       "title": "Oklahoma Honey",
       "body": "I wanted to add Oklahoma Honey to my Watchlist, but when I tap it, it shows a completely different movie!",
@@ -4766,7 +4764,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004351676468925319,
+      "score": 0.0000043486895750987695,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4837,7 +4835,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001251783658338576,
+      "score": 0.0000012509244619098022,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4889,7 +4887,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.391562874078841e-7,
+      "score": 9.385116714450328e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5054,7 +5052,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41487793986066424,
+      "score": 0.41459317688111047,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5142,7 +5140,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7230709944249037,
+      "score": 0.7225746945954395,
       "reactions": [
         {
           "emoji": "✅",
@@ -5387,7 +5385,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.497956287756369,
+      "score": 7.492809857522497,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5808,7 +5806,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.41304538072662617,
+      "score": 0.41276187557485533,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5968,7 +5966,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000001253269013247948,
+      "score": 0.0000012524087973046397,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6036,7 +6034,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000259486409222329,
+      "score": 0.0002593083035291977,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6198,7 +6196,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009656311583223621,
+      "score": 0.00009649683705976477,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6345,7 +6343,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006273865314155266,
+      "score": 0.000006269559072708013,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6517,7 +6515,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3436639250723329e-7,
+      "score": 1.3427416640744328e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6560,7 +6558,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003965966435181204,
+      "score": 0.000003963244284132952,
       "reactions": [
         {
           "emoji": "💜",
