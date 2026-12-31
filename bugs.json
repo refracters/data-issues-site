@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T17:25:06.130Z",
+  "generated_at": "2026-12-31T17:35:08.248Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -308,7 +308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9618885441383123,
+      "score": 1.9605351640540858,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6045943483861769,
+      "score": 0.604177277828022,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -506,7 +506,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.17080936640653144,
+      "score": 0.17069153606627863,
       "reactions": [
         {
           "emoji": "👍",
@@ -641,7 +641,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07253614565046503,
+      "score": 0.07248610765253533,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -786,7 +786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4390430763964572,
+      "score": 1.4380503736021228,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -825,7 +825,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08107827684373892,
+      "score": 0.08102234618168801,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -910,7 +910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.45980592342825266,
+      "score": 0.4594887330449169,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1220,6 +1220,45 @@
       "images": []
     },
     {
+      "id": "1561236997413019711",
+      "title": "Missing German Title",
+      "body": "Missing German Title for\nThe Arena (2026) Series",
+      "author_key": "Amber Badger",
+      "posted_at": "2026-10-18T04:38:26.564Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "This is the original Title L'Arène",
+          "date": "2026-10-18T04:39:17.578Z",
+          "is_team": false,
+          "author_key": "Amber Badger",
+          "reactions": []
+        },
+        {
+          "text": "i guess it's solved already?",
+          "date": "2026-12-31T17:25:07.917Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Tern",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1555162621043413093",
       "title": "Show still in production shows up in 'not yet started'",
       "body": "I've got a show appearing within the 'Not Yet Started' section while this show is currently still in production.\nEpisode 1 has no release date on TMDB\n\nThe show in question:\nName; Saep on the Beach\nTMDB Link: https://www.themoviedb.org/tv/335395-on-the-beach\nRefract Link: https://getrefract.app/item/tv/335395\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released\n\nThank you for all the work put into the app 💜",
@@ -1419,7 +1458,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.8807023318634597,
+      "score": 1.879404956898961,
       "reactions": [
         {
           "emoji": "💜",
@@ -1497,7 +1536,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.949580342966428,
+      "score": 11.94133709994462,
       "reactions": [],
       "comments_count": 41,
       "activity_7d": 11,
@@ -2335,28 +2374,6 @@
       "images": []
     },
     {
-      "id": "1560587923651559524",
-      "title": "Two entries for the movie Clay",
-      "body": "There are two movie entries for the movie\nClay\n\nRefract: \nhttps://getrefract.app/item/movie/1749880\nhttps://getrefract.app/item/movie/1750457\n\nThis one exists in TMDB https://www.themoviedb.org/movie/1749880-clay \nThis one doesn't https://www.themoviedb.org/movie/1750457-clay",
-      "author_key": "Misty Seal",
-      "posted_at": "2026-10-16T09:39:15.320Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
       "id": "1559904259493863454",
       "title": "Avengers Endgame and Encore (\"Extra\" for Italy) version are the same film",
       "body": "Avengers Endgame Encore It was released in theaters this year, but it's nothing more than a version with more post-credits. The entire film is perfectly identical, with no further additions. I believe this version should not be considered a new film, but just a revision of the old one.",
@@ -2392,50 +2409,6 @@
           "url": "./assets/bugs/1559904259493863454/1559904259984851036.webp"
         }
       ]
-    },
-    {
-      "id": "1559642007603904563",
-      "title": "VisionQuest listed as a movie and TV show",
-      "body": "VisionQuest is a TV show but it is listed as both a TV show https://getrefract.app/item/tv/213375 and a movie https://getrefract.app/item/movie/1774182\non Refract \nOn TMDB it is only a TV show https://www.themoviedb.org/tv/213375-vision-quest\nThe movie https://www.themoviedb.org/movie/1774182-visionquest doesn't exist",
-      "author_key": "Lilac Lynx",
-      "posted_at": "2026-10-13T19:00:31.360Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1559153794862944308",
-      "title": "Eternally Yours listed as both movie and TV show",
-      "body": "Eternally Yours is a TV show but it is showing as both\n \nRefract TV show: https://getrefract.app/item/tv/313630\nRefract movie: https://getrefract.app/item/movie/1790469\n\nTMDB link: https://www.themoviedb.org/tv/313630-eternally-yours",
-      "author_key": "Golden Seal",
-      "posted_at": "2026-10-12T10:40:32.372Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1558124565681406034",
@@ -2563,7 +2536,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006680045134315641,
+      "score": 0.00006675437002995684,
       "reactions": [
         {
           "emoji": "👍",
@@ -2806,7 +2779,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000700311461694089,
+      "score": 0.00006998283620869052,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2831,28 +2804,6 @@
           "url": "./assets/bugs/1550664494366068817/1550664495225897102.webp"
         }
       ]
-    },
-    {
-      "id": "1550410870922678352",
-      "title": "Coven Academy duplicate",
-      "body": "The movie doesn't actually exist - https://getrefract.app/item/movie/1750385\nIt's a TV show - https://getrefract.app/item/tv/298505\n\nTMDB TV show link:https://www.themoviedb.org/tv/298505-coven-academy\nSearching for it as a movie doesn't return any results https://www.themoviedb.org/search/movie?query=Coven%20Academy",
-      "author_key": "Ivory Tern",
-      "posted_at": "2026-09-18T07:39:16.869Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1549514156103827516",
@@ -2895,7 +2846,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005998706731843999,
+      "score": 0.000059945686118441355,
       "reactions": [
         {
           "emoji": "💗",
@@ -2977,7 +2928,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019840048290934812,
+      "score": 0.000019826361924139282,
       "reactions": [
         {
           "emoji": "💜",
@@ -3007,7 +2958,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000039591956603004384,
+      "score": 0.00003956464467148706,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3047,7 +2998,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000059712051484408235,
+      "score": 0.00005967086000005565,
       "reactions": [
         {
           "emoji": "💜",
@@ -3183,7 +3134,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006540302679792671,
+      "score": 0.000065357909477587,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3326,7 +3277,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001087262448149824,
+      "score": 0.000010865124160707582,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3415,7 +3366,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009824854831704716,
+      "score": 0.000009818077299464474,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3446,7 +3397,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008418756825254827,
+      "score": 0.000008412949269134852,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3502,41 +3453,6 @@
       ]
     },
     {
-      "id": "1541290143678337114",
-      "title": "IT Duplicates",
-      "body": "IT (The Original) is 4 times on Refract.",
-      "author_key": "Silver Robin",
-      "posted_at": "2026-08-24T03:36:46.039Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "It seems to be a Refract Issue",
-          "date": "2026-08-24T13:07:33.256Z",
-          "is_team": false,
-          "author_key": "Silver Robin",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1541290143678337114/1541290143871144026.webp"
-        }
-      ]
-    },
-    {
       "id": "1511131330925039716",
       "title": "Shows without episodes",
       "body": "From [mention removed]: \n\nHi. These shows appear in the Watching section, when they don't even episodes or they are marked as seen. In these cases they don't appear in the respective section, Up to date or Ended? Thanks.\n\nhttps://www.themoviedb.org/tv/10573-the-adventures-of-rupert-bear\nhttps://www.themoviedb.org/tv/7667-the-slow-norris\nhttps://www.themoviedb.org/tv/40516-henry-s-world\nhttps://www.themoviedb.org/tv/16021-soupe-opera\nhttps://www.themoviedb.org/tv/33776-kampung-boy\nhttps://www.themoviedb.org/tv/30574-zazoo-u\nhttps://www.themoviedb.org/tv/1239-bug-alert\nhttps://www.themoviedb.org/tv/44784-sergeant-stripes\nhttps://www.themoviedb.org/tv/4941-binka?language=en-US\nhttps://www.themoviedb.org/tv/30528-little-clowns-of-happytown\nhttps://www.themoviedb.org/tv/58328-the-blunders?language=en-US\nhttps://www.themoviedb.org/tv/14410-prince-of-atlantis\nhttps://www.themoviedb.org/tv/19395-space-strikers\nhttps://www.themoviedb.org/tv/14107-nellie-the-elephant\nhttps://www.themoviedb.org/tv/14637-twinkle-the-dream-being",
@@ -3578,31 +3494,6 @@
       "images": []
     },
     {
-      "id": "1540358011422515291",
-      "title": "Show title reverted from correct to incorrect display",
-      "body": "The show \"NO PREPARE\" displayed with the correct title in the app last night, but has reverted to displaying an incorrect title \"Absolutely Nothing Prepared\" as of today. The item is tracked at https://getrefract.app/item/tv/256478\n\n📱 via app · SM-A515F · Android 12 · v1.6.716-01a02013",
-      "author_key": "Lilac Heron",
-      "posted_at": "2026-08-21T13:52:48.391Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1540358011422515291/1540358011736948808.webp"
-        }
-      ]
-    },
-    {
       "id": "1530382166909915198",
       "title": "Still quite a bit missing. Mainly a list is my concern.",
       "body": "TVTime\n[mention removed]\n\nI was in the initial wave at the 1st of July and it took close to a whole week for my import. I noticed a lot of things wrong and everything here was nutso so I did a re-import and waited through the line again. That one completed over 24 hours ago and I've had a chance to review things. It caught a lot of missing things and almost everything is good except one list that is missing a lot and has a lot of mismatches. The mismatches I refer to for example is it contained the original Superman movie and it looks like it's replaced it with a cartoon series or something. Some of those things I'm happy to manually adjust, but the list in TV time has 45 shows and 339 movies. In Refract it has 85 shows and 162 movies. To manually correct that much, it's going to take a considerable amount of time. \n\nI tried renaming the current list and refract something differently and reimporting the lists files only, but it even takes the refract list renames it the TV time list and won't import anything telling me it's already there. \n\nI'm afraid to delete the list and try the re-import, but is that something I should do? I've probably only added three or four movies since July 1st to the list, so that is still manageable to recreate. Recreating back to 2022 is not overly appetizing. \n\nOr with all the bugs worked out, is there a way I should just totally start over? If I did that, would I lose all of my refract entries since July 1st?\n\nAlso, has refract launched some sort of a website even if it's a mirror of the app? That would make some of this so much easier on my hands than having to do stuff on my phone. TV time had that and I enjoyed it immensely.",
@@ -3617,7 +3508,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.439518422458332e-7,
+      "score": 7.434386379611513e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3659,67 +3550,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1539941285597814824",
-      "title": "Apocalipsis Z: New World half stuck",
-      "body": "I noticed that when you search Apocalispis Z, the 2nd movie will show in results witqh old temporal title (parte II). \nIf you search for Apocalypse Z (English title) only part 1 will be found but part 2 won't. \n\nBut if you enter the movie it's already updated with correct title (Apocalisis Z: Nuevo Mundo / Apocalypse Z: New World).",
-      "author_key": "Silver Sparrow",
-      "posted_at": "2026-08-20T10:16:53.212Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data",
-        "🖼 Artwork/Metadata"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "TMDB is right, and so is the refract movie card, it's refract search results that's not OK",
-          "date": "2026-08-20T11:33:51.082Z",
-          "is_team": false,
-          "author_key": "Silver Sparrow",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1539941285597814824/1539941285924966410.webp"
-        }
-      ]
-    },
-    {
-      "id": "1539941058010685451",
-      "title": "Digimon Adventure Tri",
-      "body": "Hi, it's been since last month that I have kept checking this anime because it was one of the few bugged ones in my list and now it seems the only one that remained as such. \n\nBasically the same show is listed twice, but the first one is bugged and it doesn't show any episode (it's the one that was added with my tvtime import), while the second one (the one with the Japanese Title) has the correct number of episodes etc..",
-      "author_key": "Sage Robin",
-      "posted_at": "2026-08-20T10:15:58.951Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔢 Episode Count",
-        "🔧 Our data",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1539941058010685451/1539941058740490380.webp"
-        }
-      ]
     },
     {
       "id": "1531489271179903008",
@@ -3915,31 +3745,6 @@
       ]
     },
     {
-      "id": "1539186254170824744",
-      "title": "Incorrect TV show title displayed in Refract",
-      "body": "The show with ID tv/256478 is displaying the wrong title. It currently shows \"Absolutely Nothing Prepared\" (a later iteration), but should display \"NO PREPARE\" as listed on TMDB.\n\n📱 via app · SM-A515F · Android 12 · v1.6.713-01a001cf",
-      "author_key": "Coral Seal",
-      "posted_at": "2026-08-18T08:16:39.692Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔧 Our data"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1539186254170824744/1539186254711758908.webp"
-        }
-      ]
-    },
-    {
       "id": "1538921459169099917",
       "title": "Remove Fear the walking dead Flight 462",
       "body": "Hi, as detailed in a bug ticket, the series Fear the walking dead appear like a standalone serie but is a TV speciali on TVDB. It need to be fixed on refract side, as said by moderator.",
@@ -3986,7 +3791,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000002115895020207602,
+      "score": 0.00000211443540101097,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4218,7 +4023,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.921190513960695,
+      "score": 1.9198652088166455,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4299,7 +4104,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.282642940315424,
+      "score": 0.2824479632217899,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4439,7 +4244,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8923660482981932,
+      "score": 0.891750462646697,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4673,8 +4478,11 @@
       "author_key": "Ivory Seal",
       "posted_at": "2026-10-16T21:29:56.687Z",
       "status": "fixed",
-      "resolved_at": "2026-12-19T05:02:05.957Z",
-      "terminal_attribution": null,
+      "resolved_at": "2026-12-31T17:26:34.387Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:26:34.387Z",
+        "applied_by": "megtortem"
+      },
       "tags": [
         "📺 TMDB",
         "🔀 Sources mismatch"
@@ -4747,6 +4555,234 @@
       ]
     },
     {
+      "id": "1560587923651559524",
+      "title": "Two entries for the movie Clay",
+      "body": "There are two movie entries for the movie\nClay\n\nRefract: \nhttps://getrefract.app/item/movie/1749880\nhttps://getrefract.app/item/movie/1750457\n\nThis one exists in TMDB https://www.themoviedb.org/movie/1749880-clay \nThis one doesn't https://www.themoviedb.org/movie/1750457-clay",
+      "author_key": "Misty Seal",
+      "posted_at": "2026-10-16T09:39:15.320Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:28:24.089Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:28:24.089Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1559642007603904563",
+      "title": "VisionQuest listed as a movie and TV show",
+      "body": "VisionQuest is a TV show but it is listed as both a TV show https://getrefract.app/item/tv/213375 and a movie https://getrefract.app/item/movie/1774182\non Refract \nOn TMDB it is only a TV show https://www.themoviedb.org/tv/213375-vision-quest\nThe movie https://www.themoviedb.org/movie/1774182-visionquest doesn't exist",
+      "author_key": "Lilac Lynx",
+      "posted_at": "2026-10-13T19:00:31.360Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:29:14.144Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:29:14.144Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔧 Our data",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1559153794862944308",
+      "title": "Eternally Yours listed as both movie and TV show",
+      "body": "Eternally Yours is a TV show but it is showing as both\n \nRefract TV show: https://getrefract.app/item/tv/313630\nRefract movie: https://getrefract.app/item/movie/1790469\n\nTMDB link: https://www.themoviedb.org/tv/313630-eternally-yours",
+      "author_key": "Golden Seal",
+      "posted_at": "2026-10-12T10:40:32.372Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:30:17.664Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:30:17.664Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1550410870922678352",
+      "title": "Coven Academy duplicate",
+      "body": "The movie doesn't actually exist - https://getrefract.app/item/movie/1750385\nIt's a TV show - https://getrefract.app/item/tv/298505\n\nTMDB TV show link:https://www.themoviedb.org/tv/298505-coven-academy\nSearching for it as a movie doesn't return any results https://www.themoviedb.org/search/movie?query=Coven%20Academy",
+      "author_key": "Ivory Tern",
+      "posted_at": "2026-09-18T07:39:16.869Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:31:58.393Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:31:58.393Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
+      "id": "1541290143678337114",
+      "title": "IT Duplicates",
+      "body": "IT (The Original) is 4 times on Refract.",
+      "author_key": "Silver Robin",
+      "posted_at": "2026-08-24T03:36:46.039Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:32:56.773Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:32:56.773Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "It seems to be a Refract Issue",
+          "date": "2026-08-24T13:07:33.256Z",
+          "is_team": false,
+          "author_key": "Silver Robin",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1541290143678337114/1541290143871144026.webp"
+        }
+      ]
+    },
+    {
+      "id": "1540358011422515291",
+      "title": "Show title reverted from correct to incorrect display",
+      "body": "The show \"NO PREPARE\" displayed with the correct title in the app last night, but has reverted to displaying an incorrect title \"Absolutely Nothing Prepared\" as of today. The item is tracked at https://getrefract.app/item/tv/256478\n\n📱 via app · SM-A515F · Android 12 · v1.6.716-01a02013",
+      "author_key": "Lilac Heron",
+      "posted_at": "2026-08-21T13:52:48.391Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:33:44.611Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:33:44.611Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1540358011422515291/1540358011736948808.webp"
+        }
+      ]
+    },
+    {
+      "id": "1539941285597814824",
+      "title": "Apocalipsis Z: New World half stuck",
+      "body": "I noticed that when you search Apocalispis Z, the 2nd movie will show in results witqh old temporal title (parte II). \nIf you search for Apocalypse Z (English title) only part 1 will be found but part 2 won't. \n\nBut if you enter the movie it's already updated with correct title (Apocalisis Z: Nuevo Mundo / Apocalypse Z: New World).",
+      "author_key": "Silver Sparrow",
+      "posted_at": "2026-08-20T10:16:53.212Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:34:15.031Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:34:15.031Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🖼 Artwork/Metadata"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "TMDB is right, and so is the refract movie card, it's refract search results that's not OK",
+          "date": "2026-08-20T11:33:51.082Z",
+          "is_team": false,
+          "author_key": "Silver Sparrow",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1539941285597814824/1539941285924966410.webp"
+        }
+      ]
+    },
+    {
+      "id": "1539941058010685451",
+      "title": "Digimon Adventure Tri",
+      "body": "Hi, it's been since last month that I have kept checking this anime because it was one of the few bugged ones in my list and now it seems the only one that remained as such. \n\nBasically the same show is listed twice, but the first one is bugged and it doesn't show any episode (it's the one that was added with my tvtime import), while the second one (the one with the Japanese Title) has the correct number of episodes etc..",
+      "author_key": "Sage Robin",
+      "posted_at": "2026-08-20T10:15:58.951Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:34:54.679Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T17:34:54.679Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔢 Episode Count",
+        "🔧 Our data",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1539941058010685451/1539941058740490380.webp"
+        }
+      ]
+    },
+    {
       "id": "1538993137106813091",
       "title": "Oklahoma Honey",
       "body": "I wanted to add Oklahoma Honey to my Watchlist, but when I tap it, it shows a completely different movie!",
@@ -4764,7 +4800,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000043486895750987695,
+      "score": 0.000004345689695273286,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4835,7 +4871,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000012509244619098022,
+      "score": 0.0000012500615299870481,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4887,7 +4923,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.385116714450328e-7,
+      "score": 9.378642529111185e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5052,7 +5088,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41459317688111047,
+      "score": 0.41430717584892984,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5140,7 +5176,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7225746945954395,
+      "score": 0.7220762370230391,
       "reactions": [
         {
           "emoji": "✅",
@@ -5385,7 +5421,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.492809857522497,
+      "score": 7.487641052359553,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5806,7 +5842,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.41276187557485533,
+      "score": 0.41247713783906503,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5966,7 +6002,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012524087973046397,
+      "score": 0.0000012515448414348486,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6034,7 +6070,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002593083035291977,
+      "score": 0.0002591294234930611,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6196,7 +6232,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009649683705976477,
+      "score": 0.00009643027012972298,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6343,7 +6379,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006269559072708013,
+      "score": 0.000006265234109186912,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6515,7 +6551,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3427416640744328e-7,
+      "score": 1.3418153933992486e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6542,6 +6578,31 @@
       ]
     },
     {
+      "id": "1539186254170824744",
+      "title": "Incorrect TV show title displayed in Refract",
+      "body": "The show with ID tv/256478 is displaying the wrong title. It currently shows \"Absolutely Nothing Prepared\" (a later iteration), but should display \"NO PREPARE\" as listed on TMDB.\n\n📱 via app · SM-A515F · Android 12 · v1.6.713-01a001cf",
+      "author_key": "Coral Seal",
+      "posted_at": "2026-08-18T08:16:39.692Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T17:37:23.128Z",
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1539186254170824744/1539186254711758908.webp"
+        }
+      ]
+    },
+    {
       "id": "1532099164379418836",
       "title": "Mismatch episode count on TMDB vs Refract",
       "body": "TV serie: Echte Gooische Moeders (https://www.themoviedb.org/tv/119177-echte-gooische-moeders/seasons?language=nl) has 6 seasons, season 6 has 8 episodes. However, in Refract for season 6 it shows 10 episodes (incorrect) of which 8 are aired (correct). \nDue to this data mismatch the tv serie still shows in my `Continue` as `ONGOING`.",
@@ -6558,7 +6619,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003963244284132952,
+      "score": 0.000003960510298097352,
       "reactions": [
         {
           "emoji": "💜",
