@@ -1,7 +1,34 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-31T18:50:07.254Z",
+  "generated_at": "2027-01-01T00:50:05.630Z",
   "bugs": [
+    {
+      "id": "1588313425896013845",
+      "title": "I Am Groot Season 1 Episodes show up as movies too",
+      "body": "No written description was provided.",
+      "author_key": "Ivory Seal",
+      "posted_at": "2026-12-31T21:50:30.170Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🗂 TVDB",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1588313425896013845/1588313426650865855.webp"
+        }
+      ]
+    },
     {
       "id": "1587943842395463770",
       "title": "Wrong country (worldmap/passport stamp) for Vampires (2010)",
@@ -308,7 +335,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9504522581956738,
+      "score": 1.9027645933476356,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -356,7 +383,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.6010700330686194,
+      "score": 0.5863741459138669,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -586,7 +613,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.07211331627755589,
+      "score": 0.07035017870611594,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -637,86 +664,6 @@
       ]
     },
     {
-      "id": "1576725879084810370",
-      "title": "Avatar: Frontiers of Pandora playtime missing",
-      "body": "Hi. In the IGDB page, this game has playtime, but Refract not. Probably this happens with other games. Please fix this. Thanks.\n\nhttps://www.igdb.com/games/avatar-frontiers-of-pandora",
-      "author_key": "Velvet Tern",
-      "posted_at": "2026-11-29T22:25:43.724Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🎮 Games",
-        "👾 IGDB",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Another game with playtime missing: https://www.igdb.com/games/pokemon-gold-version\n\nIt's really happening with other games.",
-          "date": "2026-11-29T22:28:42.797Z",
-          "is_team": false,
-          "author_key": "Velvet Tern",
-          "reactions": []
-        },
-        {
-          "text": "Yes when it's on igdb side but don't show on refract's side it's because on igdb side only one user registered some playtime for this game so we choose not to display it as it won't be accurate",
-          "date": "2026-12-01T23:25:22.819Z",
-          "is_team": true,
-          "team_role": "dev",
-          "author_key": "Lilac Fox",
-          "team_name": "J",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "For hltb we are in discussions with them but its very expensive so we'll need more Pro users first",
-          "date": "2026-12-01T23:25:52.291Z",
-          "is_team": true,
-          "team_role": "dev",
-          "author_key": "Lilac Fox",
-          "team_name": "J",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "And there's not some other database with the playtimes that could be reliable and more cheaper?",
-          "date": "2026-12-01T23:40:47.118Z",
-          "is_team": false,
-          "author_key": "Velvet Tern",
-          "reactions": []
-        },
-        {
-          "text": "nope just those 2 but we will find a solution, just be patient",
-          "date": "2026-12-01T23:57:12.452Z",
-          "is_team": true,
-          "team_role": "dev",
-          "author_key": "Lilac Fox",
-          "team_name": "J",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1576281278091763722",
       "title": "Most of the times the crew list is incomplete",
       "body": "As an example below, the crew list on items is usually a lot emptier than it should be",
@@ -731,7 +678,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.4306545733111955,
+      "score": 1.3956757239091133,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -770,7 +717,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.08060565348269647,
+      "score": 0.0786348821541555,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -855,7 +802,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.45712561213628067,
+      "score": 0.4459491001794203,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1369,7 +1316,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.869739298461568,
+      "score": 1.8240250285307953,
       "reactions": [
         {
           "emoji": "💜",
@@ -1447,7 +1394,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.879923573673901,
+      "score": 11.589464880608658,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -1845,6 +1792,86 @@
           "team_role": "mod",
           "author_key": "Coral Badger",
           "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1576725879084810370",
+      "title": "Avatar: Frontiers of Pandora playtime missing",
+      "body": "Hi. In the IGDB page, this game has playtime, but Refract not. Probably this happens with other games. Please fix this. Thanks.\n\nhttps://www.igdb.com/games/avatar-frontiers-of-pandora",
+      "author_key": "Velvet Tern",
+      "posted_at": "2026-11-29T22:25:43.724Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🎮 Games",
+        "👾 IGDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 5,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Another game with playtime missing: https://www.igdb.com/games/pokemon-gold-version\n\nIt's really happening with other games.",
+          "date": "2026-11-29T22:28:42.797Z",
+          "is_team": false,
+          "author_key": "Velvet Tern",
+          "reactions": []
+        },
+        {
+          "text": "Yes when it's on igdb side but don't show on refract's side it's because on igdb side only one user registered some playtime for this game so we choose not to display it as it won't be accurate",
+          "date": "2026-12-01T23:25:22.819Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Lilac Fox",
+          "team_name": "J",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "For hltb we are in discussions with them but its very expensive so we'll need more Pro users first",
+          "date": "2026-12-01T23:25:52.291Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Lilac Fox",
+          "team_name": "J",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "And there's not some other database with the playtimes that could be reliable and more cheaper?",
+          "date": "2026-12-01T23:40:47.118Z",
+          "is_team": false,
+          "author_key": "Velvet Tern",
+          "reactions": []
+        },
+        {
+          "text": "nope just those 2 but we will find a solution, just be patient",
+          "date": "2026-12-01T23:57:12.452Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Lilac Fox",
+          "team_name": "J",
           "reactions": [
             {
               "emoji": "👍",
@@ -2499,7 +2526,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006641105661176863,
+      "score": 0.0000647873366788153,
       "reactions": [
         {
           "emoji": "👍",
@@ -2742,7 +2769,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006962291899724012,
+      "score": 0.00006792067049926664,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2809,7 +2836,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000059637389322325556,
+      "score": 0.00005817928245379549,
       "reactions": [
         {
           "emoji": "💗",
@@ -2891,7 +2918,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000019724396223925827,
+      "score": 0.000019242143765551536,
       "reactions": [
         {
           "emoji": "💜",
@@ -2923,7 +2950,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005936397661693555,
+      "score": 0.00005791255456389125,
       "reactions": [
         {
           "emoji": "💜",
@@ -3059,7 +3086,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006502177796592242,
+      "score": 0.00006343202525988552,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3202,7 +3229,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010809245528147966,
+      "score": 0.000010544964423168072,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3291,7 +3318,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000976758356135859,
+      "score": 0.000009528770614621747,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3362,7 +3389,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.396151810114843e-7,
+      "score": 7.215319284117912e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3565,7 +3592,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000002103560996163268,
+      "score": 0.0000020521298927610043,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3713,8 +3740,8 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
+      "comments_count": 4,
+      "activity_7d": 4,
       "comments": [
         {
           "text": "hello,\ncan you be more specific what seasons at least?\nand just for your information, tmdb now it's pretty damn slow, means 10 seconds to add an episode there now.. so i am not sure i can do this today.\nthank you for your patience and understanding.",
@@ -3735,6 +3762,39 @@
           "reactions": [
             {
               "emoji": "😂",
+              "count": 2
+            },
+            {
+              "emoji": "❤️",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "Thank you! It probably would have helped if I'd linked my original \"bug\" report (that wasn't actually a bug). Sorry about that! Happy New Year! 🥂",
+          "date": "2026-12-31T20:17:21.081Z",
+          "is_team": false,
+          "author_key": "Teal Badger",
+          "reactions": [
+            {
+              "emoji": {
+                "name": "octolove",
+                "id": "1528814869196050702"
+              },
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "don't worry i found that one so.. yeah. 😄\nif you found more issues with this one... now you know what you have to do 🤓 happy new year 🙂",
+          "date": "2026-12-31T20:19:18.305Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Otter",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "👍",
               "count": 1
             }
           ]
@@ -3797,7 +3857,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9099914659140647,
+      "score": 1.863293048915444,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -3878,7 +3938,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.28099535156999145,
+      "score": 0.2741251438562572,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3931,7 +3991,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.16981368050901077,
+      "score": 0.16566181375672384,
       "reactions": [
         {
           "emoji": "👍",
@@ -4076,7 +4136,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8871642475514935,
+      "score": 0.8654734878189098,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4563,7 +4623,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000039361166256583626,
+      "score": 0.00003839880376009872,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4670,7 +4730,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008369682013832537,
+      "score": 0.000008165047120010766,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4809,7 +4869,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004323340093546833,
+      "score": 0.000004217636407369004,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4914,7 +4974,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000012436325441901192,
+      "score": 0.00000121322629778637,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5044,7 +5104,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 9.330408775677661e-7,
+      "score": 9.102284552323799e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5209,7 +5269,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.41217642077391703,
+      "score": 0.4020988959693296,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5297,7 +5357,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7183626455231322,
+      "score": 0.7007990076872861,
       "reactions": [
         {
           "emoji": "✅",
@@ -5542,7 +5602,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.449132597516843,
+      "score": 7.2670047155211055,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5963,7 +6023,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.4103557945314659,
+      "score": 0.40032278320507253,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6123,7 +6183,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000012451082270628444,
+      "score": 0.000001214665900888382,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6191,7 +6251,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002577967375866161,
+      "score": 0.00025149372536507057,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6353,7 +6413,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009593433547195915,
+      "score": 0.00009358878488584122,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6500,7 +6560,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000006233012414385351,
+      "score": 0.0000060806181141599166,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6672,7 +6732,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3349145234025937e-7,
+      "score": 1.3022764743935404e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6715,7 +6775,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00000394014164915947,
+      "score": 0.00000384380698952892,
       "reactions": [
         {
           "emoji": "💜",
