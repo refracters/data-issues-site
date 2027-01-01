@@ -1,7 +1,47 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T12:50:11.117Z",
+  "generated_at": "2027-01-01T17:15:17.450Z",
   "bugs": [
+    {
+      "id": "1588591747368226910",
+      "title": "Movie and comments mismatch",
+      "body": "The film and its comments do not correspond to each other. The film and actors appear to be an adult film. The comments reference actress Auli'i (actress from Vaiana) and likely the film Crush. Error page link: https://getrefract.app/item/movie/1534630\n\n📱 via app · 23021RAA2Y · Redmi/topaz_eea/topaz:15/AQ3A.240829.003/OS2.0.213.0.VMGEUXM:user/release-keys 15 · v1.7.788-01a2c7d0",
+      "author_key": "Ivory Tern",
+      "posted_at": "2027-01-01T16:16:27.180Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "so the right movie might have this one: https://getrefract.app/movie/crush-5rfcxzd8\nit's indeed would be weird if someone make reviews on porn",
+          "date": "2027-01-01T17:09:53.769Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Silver Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "and the ratings are probably way off on the xxx version too",
+          "date": "2027-01-01T17:10:50.964Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Silver Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
     {
       "id": "1588414425642311760",
       "title": "missing favorite characters for harry potter tv show",
@@ -21,9 +61,17 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "It’s not a game. It’s the tv show",
+          "date": "2027-01-01T14:18:29.909Z",
+          "is_team": false,
+          "author_key": "Amber Badger",
+          "reactions": []
+        }
+      ],
       "images": []
     },
     {
@@ -359,7 +407,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8108404532619136,
+      "score": 1.7781281304952077,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -407,7 +455,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5580459232214322,
+      "score": 0.547964980791534,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -637,7 +685,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06695150306066522,
+      "score": 0.06574204301470069,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -702,7 +750,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.32824946886558,
+      "score": 1.3042550163107076,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -741,7 +789,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07483596559451665,
+      "score": 0.07348407495352938,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -826,7 +874,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.424404928241749,
+      "score": 0.4167381727463014,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1347,7 +1395,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.7359048623112134,
+      "score": 1.7045462298894953,
       "reactions": [
         {
           "emoji": "💜",
@@ -1425,7 +1473,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.029568192953095,
+      "score": 10.830322150014661,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2557,7 +2605,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006165740655847064,
+      "score": 0.00006054358287474096,
       "reactions": [
         {
           "emoji": "👍",
@@ -2800,7 +2848,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006463936641597698,
+      "score": 0.00006347167446728755,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2867,7 +2915,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005536859292916008,
+      "score": 0.00005436837489240567,
       "reactions": [
         {
           "emoji": "💗",
@@ -2949,7 +2997,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000018312539796023103,
+      "score": 0.000017981728922317138,
       "reactions": [
         {
           "emoji": "💜",
@@ -2981,7 +3029,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005511475088546183,
+      "score": 0.00005411911843373259,
       "reactions": [
         {
           "emoji": "💜",
@@ -3117,7 +3165,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000603675713614386,
+      "score": 0.00005927704818726269,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3260,7 +3308,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010035528421350933,
+      "score": 0.000009854239426916142,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3349,7 +3397,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009068427780891505,
+      "score": 0.00000890460918714365,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3420,7 +3468,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.866741208324764e-7,
+      "score": 6.742695462407409e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3623,7 +3671,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000195298979082944,
+      "score": 0.0000019177095803157996,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3751,6 +3799,54 @@
           "url": "./assets/bugs/1535817730337407038/1535817730941517994.webp"
         }
       ]
+    },
+    {
+      "id": "1588586453120712817",
+      "title": "Lupin Season 4 missing",
+      "body": "https://getrefract.app/item/tv/96677\n\nThe part/season 4 seems missing in Refract",
+      "author_key": "Velvet Lynx",
+      "posted_at": "2027-01-01T15:55:24.933Z",
+      "status": "source",
+      "resolved_at": "2027-01-01T17:08:18.793Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T17:08:18.793Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "parts 1 and 2 are combined in season 1 so part 4 is season 3 on TMDB",
+          "date": "2027-01-01T16:10:15.337Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Velvet Otter",
+          "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "😭",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "yes, totally what Ake said",
+          "date": "2027-01-01T17:08:14.914Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
     },
     {
       "id": "1588485204966903950",
@@ -4015,7 +4111,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.773275811970799,
+      "score": 1.741242083868972,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4045,40 +4141,6 @@
       "images": []
     },
     {
-      "id": "1587807061557641267",
-      "title": "Incorrect episode count for Chitose Is in the Ramune Bottle",
-      "body": "The anime 'Chitose Is in the Ramune Bottle' shows 25 episodes on Refract, but the actual season contains only 24 episodes. There is a special episode 13.5 that exists between regular episodes, which accounts for 25 total online, but the standard episode count should be 24. Please correct this discrepancy.\n\n📱 via app · SM-S928B · samsung/e3qxeea/e3q:17/CP2A.260605.016/S928BXXU6EZJB:user/release-keys 17 · v1.7.787-01a2c2e2",
-      "author_key": "Ochre Badger",
-      "posted_at": "2026-12-30T12:18:23.504Z",
-      "status": "source",
-      "resolved_at": "2026-12-30T14:52:31.183Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-30T14:52:31.183Z",
-        "applied_by": "megtortem"
-      },
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "https://www.themoviedb.org/tv/261343/discuss/6af45f778e5cb0d33679edb1?language=en-US\nwhen they fix it, it will be fixed",
-          "date": "2026-12-30T14:54:55.840Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Panda",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1583622337427669193",
       "title": "Missing epic games store",
       "body": "There seems to be a bunch of games where it doesent show epic games as the store, in the where to play, owned on store selection and played on store selection.\n\nSome examples are:\n- Make way\n- [REDACTED]\n- Astral ascent\n- Clone drone in the danger zone\n- Zero hour\n\nI have checked the igdb pages and the only place I see the stores mentioned is the links section, and I see Epic games there for these titles, so Im making an assumption that the API has the data.\n\nI didnt check all of mine. If you need some more examples, then let me know",
@@ -4096,7 +4158,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2608819301592187,
+      "score": 0.25616917156803687,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4149,7 +4211,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.15765855374869733,
+      "score": 0.15481049637960706,
       "reactions": [
         {
           "emoji": "👍",
@@ -4294,7 +4356,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8236617437845238,
+      "score": 0.8087825263665936,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4781,7 +4843,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003654372561311821,
+      "score": 0.000035883573502422386,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4888,7 +4950,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007770586902551147,
+      "score": 0.000007630213438734877,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5027,7 +5089,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004013878884606016,
+      "score": 0.0000039413692930607394,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5132,7 +5194,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000011546143262669782,
+      "score": 0.000001133756543658978,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5216,6 +5278,40 @@
       ]
     },
     {
+      "id": "1587807061557641267",
+      "title": "Incorrect episode count for Chitose Is in the Ramune Bottle",
+      "body": "The anime 'Chitose Is in the Ramune Bottle' shows 25 episodes on Refract, but the actual season contains only 24 episodes. There is a special episode 13.5 that exists between regular episodes, which accounts for 25 total online, but the standard episode count should be 24. Please correct this discrepancy.\n\n📱 via app · SM-S928B · samsung/e3qxeea/e3q:17/CP2A.260605.016/S928BXXU6EZJB:user/release-keys 17 · v1.7.787-01a2c2e2",
+      "author_key": "Ochre Badger",
+      "posted_at": "2026-12-30T12:18:23.504Z",
+      "status": "source",
+      "resolved_at": "2026-12-30T14:52:31.183Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-30T14:52:31.183Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "https://www.themoviedb.org/tv/261343/discuss/6af45f778e5cb0d33679edb1?language=en-US\nwhen they fix it, it will be fixed",
+          "date": "2026-12-30T14:54:55.840Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Golden Panda",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1539186254170824744",
       "title": "Incorrect TV show title displayed in Refract",
       "body": "The show with ID tv/256478 is displaying the wrong title. It currently shows \"Absolutely Nothing Prepared\" (a later iteration), but should display \"NO PREPARE\" as listed on TMDB.\n\n📱 via app · SM-A515F · Android 12 · v1.6.713-01a001cf",
@@ -5262,7 +5358,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.662545614983258e-7,
+      "score": 8.506059168246192e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5427,7 +5523,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.382673163868456,
+      "score": 0.3757602809427006,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5515,7 +5611,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6669428247523057,
+      "score": 0.6548946904669599,
       "reactions": [
         {
           "emoji": "✅",
@@ -5760,7 +5856,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.915929673548681,
+      "score": 6.7909953518609605,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6152,7 +6248,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000001155984380945775,
+      "score": 0.00000113510184868588,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6220,7 +6316,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000239343854318508,
+      "score": 0.00023502017500121045,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6382,7 +6478,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008906743284766673,
+      "score": 0.0000874584547590302,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6529,7 +6625,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005786858395649283,
+      "score": 0.000005682320428594972,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6701,7 +6797,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2393624147768037e-7,
+      "score": 1.216973681819094e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6744,7 +6840,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000036581094768658877,
+      "score": 0.0000035920267594693247,
       "reactions": [
         {
           "emoji": "💜",
