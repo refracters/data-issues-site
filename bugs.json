@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T05:05:28.084Z",
+  "generated_at": "2027-01-01T06:50:05.711Z",
   "bugs": [
     {
       "id": "1588414425642311760",
@@ -14,29 +14,6 @@
       "tags": [
         "📺 TMDB",
         "🗂 TVDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1588364273644736532",
-      "title": "Duplicate and Blank Episodes",
-      "body": "The 2003 Strawberry Shortcake aired in two 20 mins sub episodes for each 40 mins ish episodes, but the app seems to include both main episode titles and sub episodes as separate entries instead of just main episode entries or separate sub episode entries, thus making the list more bloated. \n\n(Ex: The Mystery of Seaberry Beach & Legend of the Lost Treasure are sub episodes of Seaberry Beach Party, but they're listed as three separate entries on the app)\n\nThere are also some blank episodes without title or description, particularly on season 2\n\nhttps://thetvdb.com/series/strawberry-shortcake/allseasons/official\n\nhttps://en.wikipedia.org/wiki/List_of_Strawberry_Shortcake_(TV_series)_episodes",
-      "author_key": "Ochre Robin",
-      "posted_at": "2027-01-01T01:12:33.218Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔢 Episode Count",
         "🔀 Sources mismatch",
         "⏳ Waiting on us"
       ],
@@ -382,7 +359,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.869642377167208,
+      "score": 1.8562392428672003,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -430,7 +407,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.576166886807052,
+      "score": 0.5720364486775991,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -660,7 +637,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.069125563829645,
+      "score": 0.06863001493383088,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -725,7 +702,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3713806149888021,
+      "score": 1.3615494308096268,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -764,7 +741,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07726605199243272,
+      "score": 0.07671214538209203,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -849,7 +826,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4381862783604463,
+      "score": 0.4350449987184092,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1363,7 +1340,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.7922734647668224,
+      "score": 1.7794249744651596,
       "reactions": [
         {
           "emoji": "💜",
@@ -1441,7 +1418,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.38772223596777,
+      "score": 11.306085676824775,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2573,7 +2550,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006365955651161428,
+      "score": 0.00006320319245192869,
       "reactions": [
         {
           "emoji": "👍",
@@ -2816,7 +2793,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006673834708455658,
+      "score": 0.00006625991172180537,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2883,7 +2860,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005716653144014207,
+      "score": 0.00005675671472454166,
       "reactions": [
         {
           "emoji": "💗",
@@ -2965,7 +2942,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000018907187750600616,
+      "score": 0.00001877164547805078,
       "reactions": [
         {
           "emoji": "💜",
@@ -2997,7 +2974,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005690444659376598,
+      "score": 0.00005649650871790353,
       "reactions": [
         {
           "emoji": "💜",
@@ -3133,7 +3110,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000623278375633277,
+      "score": 0.00006188102036037356,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3276,7 +3253,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001036140383324529,
+      "score": 0.000010287124768537739,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3365,7 +3342,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009362899333784028,
+      "score": 0.000009295778370576999,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3436,7 +3413,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.089719214632236e-7,
+      "score": 7.038894276160817e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3639,7 +3616,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000002016407612571441,
+      "score": 0.0000020019523443528167,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3767,6 +3744,41 @@
           "url": "./assets/bugs/1535817730337407038/1535817730941517994.webp"
         }
       ]
+    },
+    {
+      "id": "1588364273644736532",
+      "title": "Duplicate and Blank Episodes",
+      "body": "The 2003 Strawberry Shortcake aired in two 20 mins sub episodes for each 40 mins ish episodes, but the app seems to include both main episode titles and sub episodes as separate entries instead of just main episode entries or separate sub episode entries, thus making the list more bloated. \n\n(Ex: The Mystery of Seaberry Beach & Legend of the Lost Treasure are sub episodes of Seaberry Beach Party, but they're listed as three separate entries on the app)\n\nThere are also some blank episodes without title or description, particularly on season 2\n\nhttps://thetvdb.com/series/strawberry-shortcake/allseasons/official\n\nhttps://en.wikipedia.org/wiki/List_of_Strawberry_Shortcake_(TV_series)_episodes",
+      "author_key": "Ochre Robin",
+      "posted_at": "2027-01-01T01:12:33.218Z",
+      "status": "source",
+      "resolved_at": "2027-01-01T06:47:05.635Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T06:47:05.635Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔢 Episode Count",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "hello,\ni might be wrong here, but i see exactly the same things as on tmdb. if tmdb is wrong they have to fix, correct that first, and after we will have the good info too. tmdb is the source of Refract's metadata, info, etc.",
+          "date": "2027-01-01T06:46:49.821Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Panda",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
     },
     {
       "id": "1588113715713146972",
@@ -3904,7 +3916,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8308579303571968,
+      "score": 1.8177328348712931,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -3985,7 +3997,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.26935333324603156,
+      "score": 0.2674223870160251,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4038,7 +4050,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.16277806953146565,
+      "score": 0.16161114244761773,
       "reactions": [
         {
           "emoji": "👍",
@@ -4183,7 +4195,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8504078301636282,
+      "score": 0.8443114073949428,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4670,7 +4682,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000037730379781820785,
+      "score": 0.00003745989738712224,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4777,7 +4789,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008022914742323123,
+      "score": 0.00000796539989077605,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4916,7 +4928,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000041442182528880274,
+      "score": 0.000004114509087921328,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5021,7 +5033,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000011921071620553628,
+      "score": 0.0000011835611574353584,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5151,7 +5163,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.9438372920942e-7,
+      "score": 8.87972051027146e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5316,7 +5328,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.39509939292792834,
+      "score": 0.3922669955187039,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5404,7 +5416,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6885999073294171,
+      "score": 0.683663456835129,
       "reactions": [
         {
           "emoji": "✅",
@@ -5649,7 +5661,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.140504936193069,
+      "score": 7.0893159238993535,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5827,149 +5839,6 @@
       ]
     },
     {
-      "id": "1584966781959938260",
-      "title": "Robocop Showing on Continue Page",
-      "body": "I added a few upcoming shows to my Planned watchlist and now I see that \"Robocop\" is showing on my Continue page. I checked TMDB and do not see any release dates anywhere. Not sure if its a Refract data issue or if its a bug but wanted to start here.\nhttps://getrefract.app/tv/robocop-hbg4s9m8\nhttps://www.themoviedb.org/tv/329324-robocop",
-      "author_key": "Sage Wren",
-      "posted_at": "2026-12-22T16:12:08.078Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-23T14:40:52.757Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-23T14:40:52.757Z",
-        "applied_by": "megtortem"
-      },
-      "tags": [
-        "📺 TMDB",
-        "📅 Air Dates"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 4,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "it's because they deleted the release date ... but that date still in their database - it's showing up in Refract",
-          "date": "2026-12-22T16:27:50.288Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Tern",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "i added a random date for the first episode in early 2028, so after a refreshment in the metadata, will be fine (so in a few hours)",
-          "date": "2026-12-22T16:28:49.278Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Tern",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": {
-                "name": "firePurple",
-                "id": "1542906418749898752"
-              },
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Thanks!",
-          "date": "2026-12-22T16:44:02.291Z",
-          "is_team": false,
-          "author_key": "Sage Wren",
-          "reactions": [
-            {
-              "emoji": "💜",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "no problemo! anytime\n(btw later probably will be a better solution for issues like this one - but for now this is the only solution)",
-          "date": "2026-12-22T16:55:37.957Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Golden Tern",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1584966781959938260/1584966782291017938.webp"
-        }
-      ]
-    },
-    {
-      "id": "1584879618618298378",
-      "title": "Ghost School (2026)",
-      "body": "Movie is missing a poster on Refract. TMDB has multiple posters (and they’ve been around for a while) so I’m not sure why that’s not the case here.",
-      "author_key": "Ochre Wren",
-      "posted_at": "2026-12-22T10:25:46.718Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-23T15:16:23.517Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-23T15:16:23.517Z",
-        "applied_by": "megtortem"
-      },
-      "tags": [
-        "📺 TMDB",
-        "🖼 Artwork/Metadata",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "hello,\nin the app two of the ghost school movie exists. one of them is indeed don't have posters, while the other definitely has some.\nit's because on tmdb it's a duplicate.\nno poster: https://www.themoviedb.org/movie/1599768-ghost-school\nwith posters: https://www.themoviedb.org/movie/1516456\n\nit was reported 2 months ago to the TMDB mods to remove the duplicate, nothing happened yet.\nhttps://www.themoviedb.org/movie/1599768-ghost-school/discuss/6abb0676b21bafc355b60b09\n\nturtle edit: lol this time i was fast. yaay! 🐢 🔥 🥳",
-          "date": "2026-12-22T10:31:45.803Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Seal",
-          "team_name": "megtortem",
-          "reactions": [
-            {
-              "emoji": "😂",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "Oh that explains! I’ll just log the other ghost school then",
-          "date": "2026-12-22T10:37:58.082Z",
-          "is_team": false,
-          "author_key": "Ochre Wren",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "yes, i'd recommend that. :octolove:",
-          "date": "2026-12-22T10:41:17.585Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Seal",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1584879618618298378/1584879619365150720.webp"
-        }
-      ]
-    },
-    {
       "id": "1583518329174360245",
       "title": "Seal Team: incorrect episode counts and synopsis misalignment for seasons 3 and 4",
       "body": "Bug report for the series Seal Team: the episode distribution for seasons 3 and 4 is incorrect. Season 3 shows 20 episodes and season 4 shows 16 episodes. Additionally, there appears to be a misalignment in the episode synopses.\n\n📱 via app · iPhone 11 · iOS 27.3 · v1.7.779-01a27fdc",
@@ -6049,52 +5918,6 @@
           "author_key": "Coral Fox",
           "team_name": "Eli",
           "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1581916366808686744",
-      "title": "Cunk on cinema missing 3 episodes",
-      "body": "as the title says, cunk on cinema only has 3 episodes while 6 were totally released on netflix",
-      "author_key": "Azure Panda",
-      "posted_at": "2026-12-14T06:10:52.432Z",
-      "status": "source",
-      "resolved_at": "2026-12-14T07:07:43.282Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-14T07:07:43.282Z",
-        "applied_by": "megtortem"
-      },
-      "tags": [
-        "🔢 Episode Count"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.3933541976986854,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "hello. tmdb. it's the same, just the lenght of that 3 episode is the same as the 6 one.",
-          "date": "2026-12-14T07:08:13.707Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ochre Robin",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "TMDB takes in consideration the BBC release, which had three episodes. Netflix split those three episodes in halves, getting six episodes in the process. 👍",
-          "date": "2026-12-15T18:56:47.339Z",
-          "is_team": false,
-          "author_key": "Azure Lynx",
-          "reactions": [
-            {
-              "emoji": "👆",
-              "count": 1
-            }
-          ]
         }
       ],
       "images": []
@@ -6230,7 +6053,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000011935217053862792,
+      "score": 0.0000011849655601562474,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6298,7 +6121,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002471158692872953,
+      "score": 0.0002453443394887788,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6460,7 +6283,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009195964590780366,
+      "score": 0.00009130040353111396,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6607,7 +6430,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005974770260782806,
+      "score": 0.000005931938193434015,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6779,7 +6602,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2796072051300961e-7,
+      "score": 1.2704339282344335e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6822,7 +6645,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000037768962395033305,
+      "score": 0.000003749820340842994,
       "reactions": [
         {
           "emoji": "💜",
@@ -6928,6 +6751,187 @@
           "url": "./assets/bugs/1532099164379418836/1532099164664762549.webp"
         }
       ]
+    },
+    {
+      "id": "1584966781959938260",
+      "title": "Robocop Showing on Continue Page",
+      "body": "I added a few upcoming shows to my Planned watchlist and now I see that \"Robocop\" is showing on my Continue page. I checked TMDB and do not see any release dates anywhere. Not sure if its a Refract data issue or if its a bug but wanted to start here.\nhttps://getrefract.app/tv/robocop-hbg4s9m8\nhttps://www.themoviedb.org/tv/329324-robocop",
+      "author_key": "Sage Wren",
+      "posted_at": "2026-12-22T16:12:08.078Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-23T14:40:52.757Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-23T14:40:52.757Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 4,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "it's because they deleted the release date ... but that date still in their database - it's showing up in Refract",
+          "date": "2026-12-22T16:27:50.288Z",
+          "is_team": true,
+          "author_key": "Golden Tern",
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "megtortem"
+        },
+        {
+          "text": "i added a random date for the first episode in early 2028, so after a refreshment in the metadata, will be fine (so in a few hours)",
+          "date": "2026-12-22T16:28:49.278Z",
+          "is_team": true,
+          "author_key": "Golden Tern",
+          "reactions": [
+            {
+              "emoji": {
+                "name": "firePurple",
+                "id": "1542906418749898752"
+              },
+              "count": 1
+            }
+          ],
+          "team_role": "mod",
+          "team_name": "megtortem"
+        },
+        {
+          "text": "Thanks!",
+          "date": "2026-12-22T16:44:02.291Z",
+          "is_team": false,
+          "author_key": "Sage Wren",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "no problemo! anytime\n(btw later probably will be a better solution for issues like this one - but for now this is the only solution)",
+          "date": "2026-12-22T16:55:37.957Z",
+          "is_team": true,
+          "author_key": "Golden Tern",
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "megtortem"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1584879618618298378",
+      "title": "Ghost School (2026)",
+      "body": "Movie is missing a poster on Refract. TMDB has multiple posters (and they’ve been around for a while) so I’m not sure why that’s not the case here.",
+      "author_key": "Ochre Wren",
+      "posted_at": "2026-12-22T10:25:46.718Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-23T15:16:23.517Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-23T15:16:23.517Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🖼 Artwork/Metadata",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "hello,\nin the app two of the ghost school movie exists. one of them is indeed don't have posters, while the other definitely has some.\nit's because on tmdb it's a duplicate.\nno poster: https://www.themoviedb.org/movie/1599768-ghost-school\nwith posters: https://www.themoviedb.org/movie/1516456\n\nit was reported 2 months ago to the TMDB mods to remove the duplicate, nothing happened yet.\nhttps://www.themoviedb.org/movie/1599768-ghost-school/discuss/6abb0676b21bafc355b60b09\n\nturtle edit: lol this time i was fast. yaay! 🐢 🔥 🥳",
+          "date": "2026-12-22T10:31:45.803Z",
+          "is_team": true,
+          "author_key": "Ivory Seal",
+          "reactions": [
+            {
+              "emoji": "😂",
+              "count": 1
+            }
+          ],
+          "team_role": "mod",
+          "team_name": "megtortem"
+        },
+        {
+          "text": "Oh that explains! I’ll just log the other ghost school then",
+          "date": "2026-12-22T10:37:58.082Z",
+          "is_team": false,
+          "author_key": "Ochre Wren",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "yes, i'd recommend that. :octolove:",
+          "date": "2026-12-22T10:41:17.585Z",
+          "is_team": true,
+          "author_key": "Ivory Seal",
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "megtortem"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1581916366808686744",
+      "title": "Cunk on cinema missing 3 episodes",
+      "body": "as the title says, cunk on cinema only has 3 episodes while 6 were totally released on netflix",
+      "author_key": "Azure Panda",
+      "posted_at": "2026-12-14T06:10:52.432Z",
+      "status": "source",
+      "resolved_at": "2026-12-14T07:07:43.282Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-14T07:07:43.282Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🔢 Episode Count"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.3933541976986854,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "hello. tmdb. it's the same, just the lenght of that 3 episode is the same as the 6 one.",
+          "date": "2026-12-14T07:08:13.707Z",
+          "is_team": true,
+          "author_key": "Ochre Robin",
+          "reactions": [],
+          "team_role": "mod",
+          "team_name": "megtortem"
+        },
+        {
+          "text": "TMDB takes in consideration the BBC release, which had three episodes. Netflix split those three episodes in halves, getting six episodes in the process. 👍",
+          "date": "2026-12-15T18:56:47.339Z",
+          "is_team": false,
+          "author_key": "Azure Lynx",
+          "reactions": [
+            {
+              "emoji": "👆",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": []
     }
   ]
 }
