@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T09:35:07.029Z",
+  "generated_at": "2027-01-01T12:50:11.117Z",
   "bugs": [
     {
       "id": "1588414425642311760",
@@ -359,7 +359,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8352943158034363,
+      "score": 1.8108404532619136,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -407,7 +407,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5655818595176048,
+      "score": 0.5580459232214322,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -637,7 +637,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06785562625376303,
+      "score": 0.06695150306066522,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -702,7 +702,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3461863499828428,
+      "score": 1.32824946886558,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -741,7 +741,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07584656175858727,
+      "score": 0.07483596559451665,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -826,7 +826,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.430136156389692,
+      "score": 0.424404928241749,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1157,8 +1157,8 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 17,
-      "activity_7d": 0,
+      "comments_count": 18,
+      "activity_7d": 1,
       "comments": [
         {
           "text": "hello. is this still an issue? i cant replicate this one.",
@@ -1317,6 +1317,13 @@
           "is_team": false,
           "author_key": "Amber Fox",
           "reactions": []
+        },
+        {
+          "text": "Hi, Today a few new shows appeared in the 'not yet started' section, with a release date of 1 jan 2027 on refract while they have no release date within TMDB.\n1.\nThe show in question:\nName; Banana Scandal\nTMDB Link: https://www.themoviedb.org/tv/339522\nRefract link: https://getrefract.app/tv/banana-scandal-ta4b0bdt\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released.\n2.\nThe show in question:\nName; How Come I Became the Protagonist?\nTMDB Link: https://www.themoviedb.org/tv/341138\nRefract link: https://getrefract.app/tv/how-come-i-became-the-protagonist-phm5by1y\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released.\n3.\nThe show in question:\nName; Lock on You\nTMDB Link: https://www.themoviedb.org/tv/341133-lock-on-you\nRefract link: https://getrefract.app/tv/lock-on-you-j08hrmcg\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released.\n4. \nThe show in question:\nName; Sword of Lips\nTMDB Link: https://www.themoviedb.org/tv/341137-sword-of-lips\nRefract link: https://getrefract.app/tv/sword-of-lips-ed53ae00\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released.\n5.\nThe show in question:\nName; The City of Suits\nTMDB Link: https://www.themoviedb.org/tv/341136-the-city-of-suits\nRefract link: https://getrefract.app/tv/the-city-of-suits-npnfh7zs\nWhat is wrong; It shows up in 'Not Yet Started'\nWhat it should be; Not show up here until episode 1 has been released.\n\nThank you for all the work put into the app 💜",
+          "date": "2027-01-01T11:32:22.677Z",
+          "is_team": false,
+          "author_key": "Amber Fox",
+          "reactions": []
         }
       ],
       "images": [
@@ -1340,7 +1347,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.7593467833328331,
+      "score": 1.7359048623112134,
       "reactions": [
         {
           "emoji": "💜",
@@ -1418,7 +1425,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.178513145003938,
+      "score": 11.029568192953095,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2550,7 +2557,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006249003747409413,
+      "score": 0.00006165740655847064,
       "reactions": [
         {
           "emoji": "👍",
@@ -2793,7 +2800,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000655122661671726,
+      "score": 0.00006463936641597698,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2860,7 +2867,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005611629875722919,
+      "score": 0.00005536859292916008,
       "reactions": [
         {
           "emoji": "💗",
@@ -2942,7 +2949,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000018559835094817333,
+      "score": 0.000018312539796023103,
       "reactions": [
         {
           "emoji": "💜",
@@ -2974,7 +2981,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005585902879229542,
+      "score": 0.00005511475088546183,
       "reactions": [
         {
           "emoji": "💜",
@@ -3110,7 +3117,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006118278414806432,
+      "score": 0.0000603675713614386,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3253,7 +3260,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001017104971043259,
+      "score": 0.000010035528421350933,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3342,7 +3349,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009190889197093134,
+      "score": 0.000009068427780891505,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3413,7 +3420,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.959470717053202e-7,
+      "score": 6.866741208324764e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3616,7 +3623,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000019793632594604914,
+      "score": 0.00000195298979082944,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4008,7 +4015,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.79722239593187,
+      "score": 1.773275811970799,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4089,7 +4096,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.26440491908305724,
+      "score": 0.2608819301592187,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4142,7 +4149,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.15978759863220496,
+      "score": 0.15765855374869733,
       "reactions": [
         {
           "emoji": "👍",
@@ -4287,7 +4294,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8347845961743827,
+      "score": 0.8236617437845238,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4774,7 +4781,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000037037217594307716,
+      "score": 0.00003654372561311821,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4881,7 +4888,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007875522079827344,
+      "score": 0.000007770586902551147,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5020,7 +5027,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004068082910325494,
+      "score": 0.000004013878884606016,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5125,7 +5132,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000011702064122357564,
+      "score": 0.0000011546143262669782,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5255,7 +5262,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.779525937212562e-7,
+      "score": 8.662545614983258e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5420,7 +5427,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3878408399774761,
+      "score": 0.382673163868456,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5508,7 +5515,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.675949321227558,
+      "score": 0.6669428247523057,
       "reactions": [
         {
           "emoji": "✅",
@@ -5753,7 +5760,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.009323430728753,
+      "score": 6.915929673548681,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6145,7 +6152,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000011715949683395322,
+      "score": 0.000001155984380945775,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6213,7 +6220,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00024257598981841923,
+      "score": 0.000239343854318508,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6375,7 +6382,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009027021289151854,
+      "score": 0.00008906743284766673,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6522,7 +6529,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000058650050040374275,
+      "score": 0.000005786858395649283,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6694,7 +6701,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2560989517121748e-7,
+      "score": 1.2393624147768037e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6737,7 +6744,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000037075091388559793,
+      "score": 0.0000036581094768658877,
       "reactions": [
         {
           "emoji": "💜",
