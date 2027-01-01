@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T17:15:17.450Z",
+  "generated_at": "2027-01-01T18:50:07.956Z",
   "bugs": [
     {
       "id": "1588591747368226910",
@@ -12,14 +12,14 @@
       "resolved_at": null,
       "terminal_attribution": null,
       "tags": [
-        "General"
+        "🔧 Our data"
       ],
       "status_tags": [],
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
+      "comments_count": 3,
+      "activity_7d": 3,
       "comments": [
         {
           "text": "so the right movie might have this one: https://getrefract.app/movie/crush-5rfcxzd8\nit's indeed would be weird if someone make reviews on porn",
@@ -38,6 +38,20 @@
           "author_key": "Silver Sparrow",
           "team_name": "megtortem",
           "reactions": []
+        },
+        {
+          "text": "i don't know man... [mention removed] liked it 🤷🏻‍♀️",
+          "date": "2027-01-01T18:30:33.291Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Sage Heron",
+          "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "😂",
+              "count": 1
+            }
+          ]
         }
       ],
       "images": []
@@ -407,7 +421,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.7781281304952077,
+      "score": 1.7665693449782174,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -455,7 +469,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.547964980791534,
+      "score": 0.5444029148328637,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -685,7 +699,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06574204301470069,
+      "score": 0.06531468451245144,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -750,7 +764,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3042550163107076,
+      "score": 1.2957766599231981,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -789,7 +803,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07348407495352938,
+      "score": 0.07300638909572468,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -874,7 +888,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4167381727463014,
+      "score": 0.4140291513473904,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1395,7 +1409,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.7045462298894953,
+      "score": 1.693465766149461,
       "reactions": [
         {
           "emoji": "💜",
@@ -1473,7 +1487,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.830322150014661,
+      "score": 10.759919253471393,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2605,7 +2619,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006054358287474096,
+      "score": 0.000060150017148583645,
       "reactions": [
         {
           "emoji": "👍",
@@ -2848,7 +2862,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006347167446728755,
+      "score": 0.00006305907457699331,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2915,7 +2929,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005436837489240567,
+      "score": 0.000054014951326628396,
       "reactions": [
         {
           "emoji": "💗",
@@ -2997,7 +3011,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000017981728922317138,
+      "score": 0.00001786483805024043,
       "reactions": [
         {
           "emoji": "💜",
@@ -3029,7 +3043,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005411911843373259,
+      "score": 0.00005376731516848084,
       "reactions": [
         {
           "emoji": "💜",
@@ -3165,7 +3179,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00005927704818726269,
+      "score": 0.00005889171561514588,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3308,7 +3322,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009854239426916142,
+      "score": 0.000009790181591029429,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3397,7 +3411,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000890460918714365,
+      "score": 0.000008846724456599441,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3468,7 +3482,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.742695462407409e-7,
+      "score": 6.698864329363792e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3671,7 +3685,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000019177095803157996,
+      "score": 0.000001905243440591337,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3817,10 +3831,10 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0,
+      "score": 1.9879294656796447,
       "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 2,
+      "comments_count": 7,
+      "activity_7d": 7,
       "comments": [
         {
           "text": "parts 1 and 2 are combined in season 1 so part 4 is season 3 on TMDB",
@@ -3832,7 +3846,7 @@
           "reactions": [
             {
               "emoji": "😭",
-              "count": 1
+              "count": 2
             }
           ]
         },
@@ -3843,6 +3857,54 @@
           "team_role": "mod",
           "author_key": "Coral Sparrow",
           "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "Cosa sarebbe TMDB?",
+          "date": "2027-01-01T17:22:05.977Z",
+          "is_team": false,
+          "author_key": "Ochre Finch",
+          "reactions": []
+        },
+        {
+          "text": "https://www.themoviedb.org/\nit's the database, the site where from Refract gets its data, metadata, infos. for shows, movies.",
+          "date": "2027-01-01T17:34:12.634Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Sparrow",
+          "team_name": "megtortem",
+          "reactions": [
+            {
+              "emoji": "❤️",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "On TMDB:",
+          "date": "2027-01-01T18:44:42.075Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Velvet Lynx",
+          "team_name": "Boulet",
+          "reactions": []
+        },
+        {
+          "text": "ofc it's locked 🤷",
+          "date": "2027-01-01T18:44:58.683Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Velvet Lynx",
+          "team_name": "Boulet",
+          "reactions": []
+        },
+        {
+          "text": "Thank you both Eli, Meg 😄\n\nBtw, I discover that in TDMB they have/allow to override the episode grouping wording: \"season\" -> \"part\". cc Exooo \nhttps://www.themoviedb.org/tv/96677-lupin/edit?active_nav_item=episode_groups",
+          "date": "2027-01-01T18:47:00.466Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Velvet Lynx",
+          "team_name": "Boulet",
           "reactions": []
         }
       ],
@@ -4111,7 +4173,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.741242083868972,
+      "score": 1.7299230774175114,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4158,7 +4220,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.25616917156803687,
+      "score": 0.25450393470493443,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4211,7 +4273,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.15481049637960706,
+      "score": 0.15380414521022742,
       "reactions": [
         {
           "emoji": "👍",
@@ -4356,7 +4418,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8087825263665936,
+      "score": 0.8035250066233132,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4843,7 +4905,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000035883573502422386,
+      "score": 0.000035650311049293025,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4950,7 +5012,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007630213438734877,
+      "score": 0.000007580612963339077,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5089,7 +5151,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000039413692930607394,
+      "score": 0.000003915748280986069,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5194,7 +5256,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001133756543658978,
+      "score": 0.0000011263865186917753,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5358,7 +5420,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.506059168246192e-7,
+      "score": 8.4507652263562e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5523,7 +5585,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3757602809427006,
+      "score": 0.37331763779526267,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5611,7 +5673,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6548946904669599,
+      "score": 0.6506375241056048,
       "reactions": [
         {
           "emoji": "✅",
@@ -5856,7 +5918,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.7909953518609605,
+      "score": 6.7468502436582245,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6248,7 +6310,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00000113510184868588,
+      "score": 0.0000011277230785152274,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6316,7 +6378,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00023502017500121045,
+      "score": 0.00023349241794680273,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6478,7 +6540,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000874584547590302,
+      "score": 0.00008688992794542805,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6625,7 +6687,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005682320428594972,
+      "score": 0.000005645382301388887,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6797,7 +6859,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.216973681819094e-7,
+      "score": 1.2090627008685488e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6840,7 +6902,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000035920267594693247,
+      "score": 0.0000035686766610304468,
       "reactions": [
         {
           "emoji": "💜",
