@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T06:55:07.203Z",
+  "generated_at": "2027-01-01T09:35:07.029Z",
   "bugs": [
     {
       "id": "1588414425642311760",
@@ -359,7 +359,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8555979618390357,
+      "score": 1.8352943158034363,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -407,7 +407,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5718388253791126,
+      "score": 0.5655818595176048,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -637,7 +637,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06860630509863114,
+      "score": 0.06785562625376303,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -702,7 +702,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.3610790518850127,
+      "score": 1.3461863499828428,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -741,7 +741,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07668564338691423,
+      "score": 0.07584656175858727,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -826,7 +826,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.43489470230314475,
+      "score": 0.430136156389692,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1340,7 +1340,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.7788102307129459,
+      "score": 1.7593467833328331,
       "reactions": [
         {
           "emoji": "💜",
@@ -1418,7 +1418,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 11.302179726514106,
+      "score": 11.178513145003938,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2550,7 +2550,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00006318135743879958,
+      "score": 0.00006249003747409413,
       "reactions": [
         {
           "emoji": "👍",
@@ -2793,7 +2793,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000066237020693896,
+      "score": 0.0000655122661671726,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2860,7 +2860,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005673710679710804,
+      "score": 0.00005611629875722919,
       "reactions": [
         {
           "emoji": "💗",
@@ -2942,7 +2942,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000018765160376435338,
+      "score": 0.000018559835094817333,
       "reactions": [
         {
           "emoji": "💜",
@@ -2974,7 +2974,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000056476990684687944,
+      "score": 0.00005585902879229542,
       "reactions": [
         {
           "emoji": "💜",
@@ -3110,7 +3110,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00006185964212235119,
+      "score": 0.00006118278414806432,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3253,7 +3253,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000010283570841976935,
+      "score": 0.00001017104971043259,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3342,7 +3342,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000009292566927691074,
+      "score": 0.000009190889197093134,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3413,7 +3413,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.036462526387249e-7,
+      "score": 6.959470717053202e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3616,7 +3616,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000020012607233440226,
+      "score": 0.0000019793632594604914,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3744,6 +3744,75 @@
           "url": "./assets/bugs/1535817730337407038/1535817730941517994.webp"
         }
       ]
+    },
+    {
+      "id": "1588485204966903950",
+      "title": "Missing movie The Kiss [1882]",
+      "body": "The Kiss [1882] is not currently listen in the database. It is only several seconds but is culturally significant and deserves an entry",
+      "author_key": "Velvet Robin",
+      "posted_at": "2027-01-01T09:13:05.492Z",
+      "status": "source",
+      "resolved_at": "2027-01-01T09:26:25.091Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-01T09:26:25.091Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 6,
+      "activity_7d": 6,
+      "comments": [
+        {
+          "text": "none of those I am talking about the one from 1882",
+          "date": "2027-01-01T09:27:01.769Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "that movie (?) not in TMDB database, that's why it not shows up in Refract.",
+          "date": "2027-01-01T09:27:39.845Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Sage Robin",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "I see. I am not certain if it qualifies for TMDB addition. though you can find info about it https://flashbak.com/first-naked-kiss-eadweard-muybridge-61902/ here",
+          "date": "2027-01-01T09:30:12.800Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "Warning for NSFW",
+          "date": "2027-01-01T09:30:25.280Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "https://en.wikipedia.org/wiki/Eadweard_Muybridge made it",
+          "date": "2027-01-01T09:30:46.352Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "but if https://getrefract.app/movie/sallie-gardner-at-a-gallop-n8mm9g6e makes it in I see no reason why The Kiss shouldnt be included",
+          "date": "2027-01-01T09:31:27.644Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        }
+      ],
+      "images": []
     },
     {
       "id": "1588364273644736532",
@@ -3939,7 +4008,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8171048567775456,
+      "score": 1.79722239593187,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4020,7 +4089,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.26732999973138016,
+      "score": 0.26440491908305724,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4073,7 +4142,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1615553101188972,
+      "score": 0.15978759863220496,
       "reactions": [
         {
           "emoji": "👍",
@@ -4218,7 +4287,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8440197203780316,
+      "score": 0.8347845961743827,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4705,7 +4774,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003744695599413985,
+      "score": 0.000037037217594307716,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4812,7 +4881,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007962648058084604,
+      "score": 0.000007875522079827344,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -4951,7 +5020,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000004113087635041028,
+      "score": 0.000004068082910325494,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5056,7 +5125,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000011831522687003216,
+      "score": 0.0000011702064122357564,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5186,7 +5255,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.876652804252159e-7,
+      "score": 8.779525937212562e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5351,7 +5420,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.39213147775979,
+      "score": 0.3878408399774761,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5439,7 +5508,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.683427269389894,
+      "score": 0.675949321227558,
       "reactions": [
         {
           "emoji": "✅",
@@ -5684,7 +5753,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 7.0868667547946,
+      "score": 7.009323430728753,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6076,7 +6145,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000011845561862376228,
+      "score": 0.0000011715949683395322,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6144,7 +6213,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000245259579579254,
+      "score": 0.00024257598981841923,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6306,7 +6375,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00009126886168279171,
+      "score": 0.00009027021289151854,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6453,7 +6522,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005929888867390355,
+      "score": 0.0000058650050040374275,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6625,7 +6694,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2699950272798078e-7,
+      "score": 1.2560989517121748e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6668,7 +6737,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003748524878174132,
+      "score": 0.0000037075091388559793,
       "reactions": [
         {
           "emoji": "💜",
