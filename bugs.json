@@ -1,7 +1,58 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-01T18:50:07.956Z",
+  "generated_at": "2027-01-02T00:50:08.423Z",
   "bugs": [
+    {
+      "id": "1587943842395463770",
+      "title": "Wrong country (worldmap/passport stamp) for Vampires (2010)",
+      "body": "The movie named Vampires (released in 2010) has Belgium as production country but France for the last two sections. I think it should be Belgium everywhere.\nLink to TMDB page if needed: https://www.themoviedb.org/movie/65997-vampires?language=fr\nA screenshot is attached as well.",
+      "author_key": "Golden Fox",
+      "posted_at": "2026-12-30T21:21:54.597Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🖼 Artwork/Metadata"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 3,
+      "activity_7d": 3,
+      "comments": [
+        {
+          "text": "hello. i might be wrong here, but production country means ... where it was filmed. the stamp shows france because it's a french movie at least tmdb say so",
+          "date": "2026-12-30T21:54:06.623Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Silver Finch",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "Hi!\nI might be wrong too, I just thought it was odd. I haven't seen anything on tmdb stating that it was a french movie, would you mind point it out to me? Also, I was thinking Belgium was the correct country since the director is belgian. But again I might be wrong and I apologize if that's the case. \n\nThanks for the quick response!",
+          "date": "2026-12-30T22:02:39.209Z",
+          "is_team": false,
+          "author_key": "Golden Fox",
+          "reactions": []
+        },
+        {
+          "text": "it's not just about the director. who gave the money, found, production, etc.\nit's a hard area i'd say ... but if director the matter way more US movies would be around, if you know what i mean.\na movie can be an US movie even if every actor, director is from china for example. and the opposite is possible ofc..\nbelgium appear there because it's where the story is going and they filmed there.\ni said it's a french movie because, everything else is set to french on tmdb (origin country, language, etc).",
+          "date": "2026-12-31T06:50:29.448Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Silver Finch",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1587943842395463770/1587943842642919626.webp"
+        }
+      ]
+    },
     {
       "id": "1588591747368226910",
       "title": "Movie and comments mismatch",
@@ -18,8 +69,8 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 3,
+      "comments_count": 5,
+      "activity_7d": 5,
       "comments": [
         {
           "text": "so the right movie might have this one: https://getrefract.app/movie/crush-5rfcxzd8\nit's indeed would be weird if someone make reviews on porn",
@@ -40,12 +91,35 @@
           "reactions": []
         },
         {
-          "text": "i don't know man... [mention removed] liked it 🤷🏻‍♀️",
+          "text": "i don't know man... leo she her liked it 🤷🏻‍♀️",
           "date": "2027-01-01T18:30:33.291Z",
           "is_team": true,
           "team_role": "mod",
           "author_key": "Sage Heron",
           "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "😂",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "it was definitely not that crush 😭😭😭😭",
+          "date": "2027-01-01T23:30:43.339Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Sparrow",
+          "team_name": "leo she her",
+          "reactions": []
+        },
+        {
+          "text": "this is me being set up",
+          "date": "2027-01-01T23:36:12.486Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Sparrow",
+          "team_name": "leo she her",
           "reactions": [
             {
               "emoji": "😂",
@@ -112,57 +186,6 @@
       "images": [
         {
           "url": "./assets/bugs/1588313425896013845/1588313426650865855.webp"
-        }
-      ]
-    },
-    {
-      "id": "1587943842395463770",
-      "title": "Wrong country (worldmap/passport stamp) for Vampires (2010)",
-      "body": "The movie named Vampires (released in 2010) has Belgium as production country but France for the last two sections. I think it should be Belgium everywhere.\nLink to TMDB page if needed: https://www.themoviedb.org/movie/65997-vampires?language=fr\nA screenshot is attached as well.",
-      "author_key": "Golden Fox",
-      "posted_at": "2026-12-30T21:21:54.597Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🖼 Artwork/Metadata"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 3,
-      "comments": [
-        {
-          "text": "hello. i might be wrong here, but production country means ... where it was filmed. the stamp shows france because it's a french movie at least tmdb say so",
-          "date": "2026-12-30T21:54:06.623Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Silver Finch",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "Hi!\nI might be wrong too, I just thought it was odd. I haven't seen anything on tmdb stating that it was a french movie, would you mind point it out to me? Also, I was thinking Belgium was the correct country since the director is belgian. But again I might be wrong and I apologize if that's the case. \n\nThanks for the quick response!",
-          "date": "2026-12-30T22:02:39.209Z",
-          "is_team": false,
-          "author_key": "Golden Fox",
-          "reactions": []
-        },
-        {
-          "text": "it's not just about the director. who gave the money, found, production, etc.\nit's a hard area i'd say ... but if director the matter way more US movies would be around, if you know what i mean.\na movie can be an US movie even if every actor, director is from china for example. and the opposite is possible ofc..\nbelgium appear there because it's where the story is going and they filmed there.\ni said it's a french movie because, everything else is set to french on tmdb (origin country, language, etc).",
-          "date": "2026-12-31T06:50:29.448Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Silver Finch",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1587943842395463770/1587943842642919626.webp"
         }
       ]
     },
@@ -421,7 +444,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.7665693449782174,
+      "score": 1.723373403204813,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -469,7 +492,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5444029148328637,
+      "score": 0.5310912400450949,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -699,7 +722,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06531468451245144,
+      "score": 0.06371761767940112,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -712,40 +735,6 @@
       "images": [
         {
           "url": "./assets/bugs/1578644773143847043/1578644773840097351.webp"
-        }
-      ]
-    },
-    {
-      "id": "1577815051186872362",
-      "title": "Love Exposure and The Forest of Love as editions/versions",
-      "body": "These 2 tv shows probably should be under editions and versions, as they're extended versions of the films",
-      "author_key": "Misty Otter",
-      "posted_at": "2026-12-02T22:33:42.589Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🖼 Artwork/Metadata",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "https://getrefract.app/item/movie/28422\n\nhttps://getrefract.app/item/tv/83649\n\nhttps://getrefract.app/item/movie/631997\n\nhttps://getrefract.app/item/tv/102846",
-          "date": "2026-12-02T22:41:54.158Z",
-          "is_team": false,
-          "author_key": "Misty Otter",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1577815051186872362/1577815051841175802.webp"
         }
       ]
     },
@@ -764,7 +753,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2957766599231981,
+      "score": 1.2640924844264991,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -803,7 +792,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07300638909572468,
+      "score": 0.07122124562460648,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -888,7 +877,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.4140291513473904,
+      "score": 0.40390536018972467,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1409,7 +1398,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.693465766149461,
+      "score": 1.6520573443188715,
       "reactions": [
         {
           "emoji": "💜",
@@ -1487,7 +1476,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.759919253471393,
+      "score": 10.496818998233342,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -1894,6 +1883,40 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "1577815051186872362",
+      "title": "Love Exposure and The Forest of Love as editions/versions",
+      "body": "These 2 tv shows probably should be under editions and versions, as they're extended versions of the films",
+      "author_key": "Misty Otter",
+      "posted_at": "2026-12-02T22:33:42.589Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🖼 Artwork/Metadata",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "https://getrefract.app/item/movie/28422\n\nhttps://getrefract.app/item/tv/83649\n\nhttps://getrefract.app/item/movie/631997\n\nhttps://getrefract.app/item/tv/102846",
+          "date": "2026-12-02T22:41:54.158Z",
+          "is_team": false,
+          "author_key": "Misty Otter",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1577815051186872362/1577815051841175802.webp"
+        }
+      ]
     },
     {
       "id": "1576725879084810370",
@@ -2619,7 +2642,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000060150017148583645,
+      "score": 0.00005867923614255888,
       "reactions": [
         {
           "emoji": "👍",
@@ -2862,7 +2885,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006305907457699331,
+      "score": 0.00006151716164758819,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2929,7 +2952,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000054014951326628396,
+      "score": 0.000052694184214354485,
       "reactions": [
         {
           "emoji": "💗",
@@ -3011,7 +3034,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001786483805024043,
+      "score": 0.00001742800917261773,
       "reactions": [
         {
           "emoji": "💜",
@@ -3043,7 +3066,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005376731516848084,
+      "score": 0.00005245260322584913,
       "reactions": [
         {
           "emoji": "💜",
@@ -3179,7 +3202,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00005889171561514588,
+      "score": 0.00005745170244731915,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3322,7 +3345,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009790181591029429,
+      "score": 0.000009550793244820848,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3411,7 +3434,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008846724456599441,
+      "score": 0.000008630405411100932,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3482,7 +3505,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.698864329363792e-7,
+      "score": 6.535064502121389e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3685,7 +3708,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000001905243440591337,
+      "score": 0.000001858656656462035,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3831,10 +3854,10 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9879294656796447,
+      "score": 1.9393208527807313,
       "reactions": [],
-      "comments_count": 7,
-      "activity_7d": 7,
+      "comments_count": 11,
+      "activity_7d": 11,
       "comments": [
         {
           "text": "parts 1 and 2 are combined in season 1 so part 4 is season 3 on TMDB",
@@ -3905,7 +3928,58 @@
           "team_role": "dev",
           "author_key": "Velvet Lynx",
           "team_name": "Boulet",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "i think i mentioned that one already somewhere, if not... stupid me.\nbut i think until we could use that, our own catalog will solve all those issues. and those episode groups can be edited (so f up) too",
+          "date": "2027-01-01T18:51:26.849Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Sparrow",
+          "team_name": "megtortem",
           "reactions": []
+        },
+        {
+          "text": "Yep, not sure we gather or have that on our own catalog side poke J 😄",
+          "date": "2027-01-01T18:52:08.213Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Velvet Lynx",
+          "team_name": "Boulet",
+          "reactions": []
+        },
+        {
+          "text": "(yes starting the year doing mess and poking people from a data-issue thread 😇 )",
+          "date": "2027-01-01T18:52:22.169Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Velvet Lynx",
+          "team_name": "Boulet",
+          "reactions": [
+            {
+              "emoji": "😂",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "text": "Yeah we'll fix it in our own catalog later on! We'll have to decide how we deal with such examples beforehand haha",
+          "date": "2027-01-01T22:00:42.576Z",
+          "is_team": true,
+          "team_role": "dev",
+          "author_key": "Golden Fox",
+          "team_name": "J",
+          "reactions": [
+            {
+              "emoji": "💜",
+              "count": 1
+            }
+          ]
         }
       ],
       "images": []
@@ -4173,7 +4247,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.7299230774175114,
+      "score": 1.6876232057838185,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4200,36 +4274,6 @@
           "reactions": []
         }
       ],
-      "images": []
-    },
-    {
-      "id": "1583622337427669193",
-      "title": "Missing epic games store",
-      "body": "There seems to be a bunch of games where it doesent show epic games as the store, in the where to play, owned on store selection and played on store selection.\n\nSome examples are:\n- Make way\n- [REDACTED]\n- Astral ascent\n- Clone drone in the danger zone\n- Zero hour\n\nI have checked the igdb pages and the only place I see the stores mentioned is the links section, and I see Epic games there for these titles, so Im making an assumption that the API has the data.\n\nI didnt check all of mine. If you need some more examples, then let me know",
-      "author_key": "Coral Finch",
-      "posted_at": "2026-12-18T23:09:47.523Z",
-      "status": "fixed",
-      "resolved_at": "2026-12-31T00:05:59.938Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T00:05:59.938Z",
-        "applied_by": "J"
-      },
-      "tags": [
-        "🎮 Games",
-        "🔀 Sources mismatch"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.25450393470493443,
-      "reactions": [
-        {
-          "emoji": "🛠️",
-          "count": 1
-        }
-      ],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
       "images": []
     },
     {
@@ -4273,7 +4317,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.15380414521022742,
+      "score": 0.15004334469600183,
       "reactions": [
         {
           "emoji": "👍",
@@ -4418,7 +4462,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.8035250066233132,
+      "score": 0.7838773095214465,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4905,7 +4949,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000035650311049293025,
+      "score": 0.000034778593918761676,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5012,7 +5056,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007580612963339077,
+      "score": 0.000007395252724239525,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5151,7 +5195,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003915748280986069,
+      "score": 0.000003820000873602589,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5256,7 +5300,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000011263865186917753,
+      "score": 0.0000010988442506149105,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5340,6 +5384,36 @@
       ]
     },
     {
+      "id": "1583622337427669193",
+      "title": "Missing epic games store",
+      "body": "There seems to be a bunch of games where it doesent show epic games as the store, in the where to play, owned on store selection and played on store selection.\n\nSome examples are:\n- Make way\n- [REDACTED]\n- Astral ascent\n- Clone drone in the danger zone\n- Zero hour\n\nI have checked the igdb pages and the only place I see the stores mentioned is the links section, and I see Epic games there for these titles, so Im making an assumption that the API has the data.\n\nI didnt check all of mine. If you need some more examples, then let me know",
+      "author_key": "Coral Finch",
+      "posted_at": "2026-12-18T23:09:47.523Z",
+      "status": "fixed",
+      "resolved_at": "2026-12-31T00:05:59.938Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T00:05:59.938Z",
+        "applied_by": "J"
+      },
+      "tags": [
+        "🎮 Games",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.24828083501407447,
+      "reactions": [
+        {
+          "emoji": "🛠️",
+          "count": 1
+        }
+      ],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
       "id": "1587807061557641267",
       "title": "Incorrect episode count for Chitose Is in the Ramune Bottle",
       "body": "The anime 'Chitose Is in the Ramune Bottle' shows 25 episodes on Refract, but the actual season contains only 24 episodes. There is a special episode 13.5 that exists between regular episodes, which accounts for 25 total online, but the standard episode count should be 24. Please correct this discrepancy.\n\n📱 via app · SM-S928B · samsung/e3qxeea/e3q:17/CP2A.260605.016/S928BXXU6EZJB:user/release-keys 17 · v1.7.787-01a2c2e2",
@@ -5420,7 +5494,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.4507652263562e-7,
+      "score": 8.244128128471474e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5585,7 +5659,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.37331763779526267,
+      "score": 0.3641893196847795,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5673,7 +5747,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6506375241056048,
+      "score": 0.634728213391734,
       "reactions": [
         {
           "emoji": "✅",
@@ -5918,7 +5992,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.7468502436582245,
+      "score": 6.58187707059406,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6310,7 +6384,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000011277230785152274,
+      "score": 0.000001100148129037842,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6378,7 +6452,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00023349241794680273,
+      "score": 0.00022778308934397613,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6540,7 +6614,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008688992794542805,
+      "score": 0.00008476530584729445,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6687,7 +6761,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005645382301388887,
+      "score": 0.000005507342090359184,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6859,7 +6933,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2090627008685488e-7,
+      "score": 1.1794988446997689e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6902,7 +6976,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000035686766610304468,
+      "score": 0.0000034814158072767118,
       "reactions": [
         {
           "emoji": "💜",
