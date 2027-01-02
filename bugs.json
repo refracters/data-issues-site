@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T06:50:05.548Z",
+  "generated_at": "2027-01-02T11:25:06.051Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -444,7 +444,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.681240122873419,
+      "score": 1.6497451932612548,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -492,7 +492,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5181070451766144,
+      "score": 0.5084012662712697,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -722,7 +722,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06215984021646573,
+      "score": 0.06099539037632329,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -753,7 +753,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.233187769921734,
+      "score": 1.210086273898735,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -792,7 +792,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0694800183886097,
+      "score": 0.06817843852572782,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -877,7 +877,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.39403062396797517,
+      "score": 0.38664918773047996,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1398,7 +1398,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.6116676092316973,
+      "score": 1.581475992210207,
       "reactions": [
         {
           "emoji": "💜",
@@ -1476,7 +1476,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.240191260670478,
+      "score": 10.048360183965798,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2642,7 +2642,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00005724463775463612,
+      "score": 0.00005617226515763041,
       "reactions": [
         {
           "emoji": "👍",
@@ -2870,48 +2870,6 @@
       ]
     },
     {
-      "id": "1550664494366068817",
-      "title": "Incorrect Release Date",
-      "body": "I've noticed a release date that doesn't match what is shown in TMDB, so I'm unsure why it's incorrect as TMDB fixed this a week ago. See attached screenshots, the date in Refract is 6 days earlier than it should be.",
-      "author_key": "Azure Fox",
-      "posted_at": "2026-09-19T00:27:05.410Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "📅 Air Dates",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0.00006001318124956794,
-      "reactions": [],
-      "comments_count": 2,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "The Releasedate in Refract seems to be correct as in some Regions the Release is on September 19th.",
-          "date": "2026-09-19T00:53:25.018Z",
-          "is_team": false,
-          "author_key": "Teal Seal",
-          "reactions": []
-        },
-        {
-          "text": "I thought it could be something like that, but I didn't see it obviously listed on the TMDB data. I did see various edits that kept moving it though",
-          "date": "2026-09-19T02:44:31.975Z",
-          "is_team": false,
-          "author_key": "Azure Fox",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1550664494366068817/1550664495225897102.webp"
-        }
-      ]
-    },
-    {
       "id": "1549514156103827516",
       "title": "Anime appearing in TV show section in favorites",
       "body": "In the favorites section, anime appeared in a TV show section. Example: One Piece\n\n📱 via app · POCO M2 Pro · Android 12 · v1.6.725-01a0a1af",
@@ -2952,7 +2910,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005140590923505586,
+      "score": 0.000050442914436763645,
       "reactions": [
         {
           "emoji": "💗",
@@ -3034,7 +2992,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000017001926702781253,
+      "score": 0.000016683426996826073,
       "reactions": [
         {
           "emoji": "💜",
@@ -3066,7 +3024,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000051170234453233574,
+      "score": 0.000050211654586850054,
       "reactions": [
         {
           "emoji": "💜",
@@ -3202,7 +3160,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.0000560471149793756,
+      "score": 0.000054997175760566395,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3345,7 +3303,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009317294080668184,
+      "score": 0.000009142751778676886,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3434,7 +3392,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000841940802081785,
+      "score": 0.000008261685956382127,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3505,7 +3463,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.375294307142426e-7,
+      "score": 6.255864939065531e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3708,7 +3666,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000018132159517367046,
+      "score": 0.0000017792486986390318,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3838,6 +3796,44 @@
       ]
     },
     {
+      "id": "1588876384808341638",
+      "title": "Wrong poster",
+      "body": "In the posters for the Hong Kong version of *Business Proposal*, the Korean version is listed first. This can be confusing.",
+      "author_key": "Coral Tern",
+      "posted_at": "2027-01-02T11:07:30.034Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-02T11:15:20.963Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:15:20.963Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🖼 Artwork/Metadata"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "hello,\ngive a few hours (max until tomorrow morning) and it will be fixed.",
+          "date": "2027-01-02T11:11:02.180Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Lilac Finch",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588876384808341638/1588876384988569693.webp"
+        }
+      ]
+    },
+    {
       "id": "1588586453120712817",
       "title": "Lupin Season 4 missing",
       "body": "https://getrefract.app/item/tv/96677\n\nThe part/season 4 seems missing in Refract",
@@ -3854,7 +3850,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8919080582054064,
+      "score": 1.85646665378304,
       "reactions": [],
       "comments_count": 11,
       "activity_7d": 11,
@@ -4001,10 +3997,10 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.98892594021452,
+      "score": 1.9516670848977653,
       "reactions": [],
-      "comments_count": 9,
-      "activity_7d": 9,
+      "comments_count": 10,
+      "activity_7d": 10,
       "comments": [
         {
           "text": "none of those I am talking about the one from 1882",
@@ -4069,6 +4065,15 @@
           "date": "2027-01-02T05:29:20.832Z",
           "is_team": false,
           "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "the entry was deleted on TMDB so it doesn't appear in the refract search\nhttps://www.themoviedb.org/movie/1800691-the-kiss",
+          "date": "2027-01-02T11:18:17.359Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Robin",
+          "team_name": "Eli",
           "reactions": []
         }
       ],
@@ -4214,44 +4219,6 @@
       "images": []
     },
     {
-      "id": "1588014378869989427",
-      "title": "Series Already Released",
-      "body": "The anime \"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\" is marked to release on January 6th in Refract, but has already released on sites like Crunchyroll.",
-      "author_key": "Ivory Finch",
-      "posted_at": "2026-12-31T02:02:11.803Z",
-      "status": "source",
-      "resolved_at": "2026-12-31T06:53:40.957Z",
-      "terminal_attribution": {
-        "applied_at": "2026-12-31T06:53:40.957Z",
-        "applied_by": "megtortem"
-      },
-      "tags": [
-        "📅 Air Dates"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "hello, Refract uses TMDB as main source of getting metadata, infos, etc. TMDB have strict rules on animes. i can't change this date on their site - their mods closed that option. means for now it will stay like this, sadly. \nif Refract own database will handle animes, shows, movies too.. we will solve this.\nuntil that thanks your understanding and your patience. :octolove:",
-          "date": "2026-12-31T06:53:42.673Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Amber Sparrow",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1588014378869989427/1588014379150872586.webp"
-        }
-      ]
-    },
-    {
       "id": "1587873378574934036",
       "title": "Another Crabs Treasure missing epic games store",
       "body": "https://www.igdb.com/games/another-crabs-treasure\n\nhttps://getrefract.app/game/6e34ce14-55a4-4c93-9f7e-d6e3c8db6c51\n\nEpic games store doesent show up as an option for owned. On IGDB, the epic games store link is there.\n\nI had a post about this for some other games a week or 2 ago and the other ones all seem to be fixed now, just this one seems to be missing the option",
@@ -4268,7 +4235,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6463639514104906,
+      "score": 1.6155223624784723,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4338,7 +4305,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1463750634679288,
+      "score": 0.1436329969075499,
       "reactions": [
         {
           "emoji": "👍",
@@ -4483,7 +4450,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7647129645419617,
+      "score": 0.7503874790481968,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4930,6 +4897,50 @@
       "images": []
     },
     {
+      "id": "1550664494366068817",
+      "title": "Incorrect Release Date",
+      "body": "I've noticed a release date that doesn't match what is shown in TMDB, so I'm unsure why it's incorrect as TMDB fixed this a week ago. See attached screenshots, the date in Refract is 6 days earlier than it should be.",
+      "author_key": "Azure Fox",
+      "posted_at": "2026-09-19T00:27:05.410Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-02T11:24:40.810Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:24:40.810Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0.0000588889451017732,
+      "reactions": [],
+      "comments_count": 2,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "The Releasedate in Refract seems to be correct as in some Regions the Release is on September 19th.",
+          "date": "2026-09-19T00:53:25.018Z",
+          "is_team": false,
+          "author_key": "Teal Seal",
+          "reactions": []
+        },
+        {
+          "text": "I thought it could be something like that, but I didn't see it obviously listed on the TMDB data. I did see various edits that kept moving it though",
+          "date": "2026-09-19T02:44:31.975Z",
+          "is_team": false,
+          "author_key": "Azure Fox",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1550664494366068817/1550664495225897102.webp"
+        }
+      ]
+    },
+    {
       "id": "1550410870922678352",
       "title": "Coven Academy duplicate",
       "body": "The movie doesn't actually exist - https://getrefract.app/item/movie/1750385\nIt's a TV show - https://getrefract.app/item/tv/298505\n\nTMDB TV show link:https://www.themoviedb.org/tv/298505-coven-academy\nSearching for it as a movie doesn't return any results https://www.themoviedb.org/search/movie?query=Coven%20Academy",
@@ -4970,7 +4981,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003392832186258051,
+      "score": 0.00003329273739467327,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5077,7 +5088,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007214452524136369,
+      "score": 0.00000707930307621001,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5216,7 +5227,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000037266089439288677,
+      "score": 0.0000036567978058384252,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5321,7 +5332,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010719795486497986,
+      "score": 0.0000010518979910120328,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5405,6 +5416,44 @@
       ]
     },
     {
+      "id": "1588014378869989427",
+      "title": "Series Already Released",
+      "body": "The anime \"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\" is marked to release on January 6th in Refract, but has already released on sites like Crunchyroll.",
+      "author_key": "Ivory Finch",
+      "posted_at": "2026-12-31T02:02:11.803Z",
+      "status": "source",
+      "resolved_at": "2026-12-31T06:53:40.957Z",
+      "terminal_attribution": {
+        "applied_at": "2026-12-31T06:53:40.957Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "hello, Refract uses TMDB as main source of getting metadata, infos, etc. TMDB have strict rules on animes. i can't change this date on their site - their mods closed that option. means for now it will stay like this, sadly. \nif Refract own database will handle animes, shows, movies too.. we will solve this.\nuntil that thanks your understanding and your patience. :octolove:",
+          "date": "2026-12-31T06:53:42.673Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Amber Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1588014378869989427/1588014379150872586.webp"
+        }
+      ]
+    },
+    {
       "id": "1583622337427669193",
       "title": "Missing epic games store",
       "body": "There seems to be a bunch of games where it doesent show epic games as the store, in the where to play, owned on store selection and played on store selection.\n\nSome examples are:\n- Make way\n- [REDACTED]\n- Astral ascent\n- Clone drone in the danger zone\n- Zero hour\n\nI have checked the igdb pages and the only place I see the stores mentioned is the links section, and I see Epic games there for these titles, so Im making an assumption that the API has the data.\n\nI didnt check all of mine. If you need some more examples, then let me know",
@@ -5422,7 +5471,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.24221082952187678,
+      "score": 0.2376734568269773,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5515,7 +5564,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.042574500639664e-7,
+      "score": 7.891911716453115e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5680,7 +5729,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.35528556692206215,
+      "score": 0.3486299477929494,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5768,7 +5817,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6192102869230147,
+      "score": 0.6076105254514426,
       "reactions": [
         {
           "emoji": "✅",
@@ -6013,7 +6062,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.420962395221669,
+      "score": 6.300677519832049,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6405,7 +6454,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.00000107325154966589,
+      "score": 0.0000010531461634375956,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6473,7 +6522,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00022221421568012945,
+      "score": 0.0002180514426256139,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6635,7 +6684,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000826929514828841,
+      "score": 0.00008114385171364681,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6782,7 +6831,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000053726978004203485,
+      "score": 0.000005272050226793284,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6954,7 +7003,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1506622876414613e-7,
+      "score": 1.1291067541613873e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6997,7 +7046,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003396301653904402,
+      "score": 0.0000033326782130430305,
       "reactions": [
         {
           "emoji": "💜",
