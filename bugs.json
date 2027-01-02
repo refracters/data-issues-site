@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T00:50:08.423Z",
+  "generated_at": "2027-01-02T05:05:18.224Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -444,7 +444,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.723373403204813,
+      "score": 1.6933984805410218,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -492,7 +492,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5310912400450949,
+      "score": 0.5218538810269246,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -722,7 +722,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06371761767940112,
+      "score": 0.06260936646773142,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -753,7 +753,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2640924844264991,
+      "score": 1.242105911818322,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -792,7 +792,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.07122124562460648,
+      "score": 0.06998248255350044,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -877,7 +877,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.40390536018972467,
+      "score": 0.39688016651279817,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1398,7 +1398,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.6520573443188715,
+      "score": 1.623322833829144,
       "reactions": [
         {
           "emoji": "💜",
@@ -1476,7 +1476,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.496818998233342,
+      "score": 10.314246064763008,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2642,7 +2642,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00005867923614255888,
+      "score": 0.00005765861834604847,
       "reactions": [
         {
           "emoji": "👍",
@@ -2885,7 +2885,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00006151716164758819,
+      "score": 0.00006044718333676286,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -2952,7 +2952,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000052694184214354485,
+      "score": 0.00005177766542990559,
       "reactions": [
         {
           "emoji": "💗",
@@ -3034,7 +3034,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00001742800917261773,
+      "score": 0.00001712488088587407,
       "reactions": [
         {
           "emoji": "💜",
@@ -3066,7 +3066,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005245260322584913,
+      "score": 0.000051540286300053744,
       "reactions": [
         {
           "emoji": "💜",
@@ -3202,7 +3202,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00005745170244731915,
+      "score": 0.00005645243535026458,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3345,7 +3345,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009550793244820848,
+      "score": 0.000009384674695956751,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3434,7 +3434,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008630405411100932,
+      "score": 0.000008480295322205608,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3505,7 +3505,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.535064502121389e-7,
+      "score": 6.421399029108013e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3708,7 +3708,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000001858656656462035,
+      "score": 0.000001826328729483252,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3854,7 +3854,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9393208527807313,
+      "score": 1.9055899199055468,
       "reactions": [],
       "comments_count": 11,
       "activity_7d": 11,
@@ -4003,8 +4003,8 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 6,
-      "activity_7d": 6,
+      "comments_count": 7,
+      "activity_7d": 7,
       "comments": [
         {
           "text": "none of those I am talking about the one from 1882",
@@ -4046,6 +4046,13 @@
         {
           "text": "but if https://getrefract.app/movie/sallie-gardner-at-a-gallop-n8mm9g6e makes it in I see no reason why The Kiss shouldnt be included",
           "date": "2027-01-01T09:31:27.644Z",
+          "is_team": false,
+          "author_key": "Velvet Robin",
+          "reactions": []
+        },
+        {
+          "text": "So how do I fix that?",
+          "date": "2027-01-02T03:57:28.083Z",
           "is_team": false,
           "author_key": "Velvet Robin",
           "reactions": []
@@ -4247,7 +4254,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6876232057838185,
+      "score": 1.6582700923001603,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4317,7 +4324,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.15004334469600183,
+      "score": 0.14743361563489674,
       "reactions": [
         {
           "emoji": "👍",
@@ -4462,7 +4469,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7838773095214465,
+      "score": 0.7702431999970039,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4949,7 +4956,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000034778593918761676,
+      "score": 0.00003417368400131044,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5056,7 +5063,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007395252724239525,
+      "score": 0.000007266625853199246,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5195,7 +5202,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003820000873602589,
+      "score": 0.0000037535589576783222,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5300,7 +5307,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010988442506149105,
+      "score": 0.0000010797318682545459,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5401,7 +5408,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.24828083501407447,
+      "score": 0.24396244480646842,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5494,7 +5501,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 8.244128128471474e-7,
+      "score": 8.100736625143326e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5659,7 +5666,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3641893196847795,
+      "score": 0.35785491376193695,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5747,7 +5754,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.634728213391734,
+      "score": 0.6236882791130904,
       "reactions": [
         {
           "emoji": "✅",
@@ -5992,7 +5999,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.58187707059406,
+      "score": 6.467397378725338,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6000,7 +6007,7 @@
         }
       ],
       "comments_count": 6,
-      "activity_7d": 2,
+      "activity_7d": 1,
       "comments": [
         {
           "text": "I also noticed this problem, I finished the entire series but it doesn't show as finished and when I go fix it the episodes don't show up",
@@ -6384,7 +6391,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000001100148129037842,
+      "score": 0.0000010810130681013675,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6452,7 +6459,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00022778308934397613,
+      "score": 0.00022382121986490208,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6614,7 +6621,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008476530584729445,
+      "score": 0.00008329096866498661,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6761,7 +6768,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005507342090359184,
+      "score": 0.000005411551965633707,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6933,7 +6940,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1794988446997689e-7,
+      "score": 1.158983623456271e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -6976,7 +6983,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000034814158072767118,
+      "score": 0.0000034208629582020083,
       "reactions": [
         {
           "emoji": "💜",
