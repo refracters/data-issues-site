@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T11:25:06.051Z",
+  "generated_at": "2027-01-02T11:35:07.171Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -444,7 +444,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6497451932612548,
+      "score": 1.6486090263493425,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -492,7 +492,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5084012662712697,
+      "score": 0.5080511342029533,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -722,7 +722,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06099539037632329,
+      "score": 0.06095338331692536,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -753,7 +753,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.210086273898735,
+      "score": 1.2092528967259577,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -792,7 +792,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.06817843852572782,
+      "score": 0.06813148455594194,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -877,7 +877,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.38664918773047996,
+      "score": 0.38638290538856945,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1398,7 +1398,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.581475992210207,
+      "score": 1.580386841775538,
       "reactions": [
         {
           "emoji": "💜",
@@ -1476,7 +1476,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.048360183965798,
+      "score": 10.041439955068249,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2627,60 +2627,6 @@
       "images": []
     },
     {
-      "id": "1553058527520759859",
-      "title": "American Horror Story TV Series",
-      "body": "Several Seasons of AHS show up as movies instead of TV Series or the season is not listed at all. Searching TVDB does not produce the correct information either.\n-The Seasons showing up as movies are: Murder House; Asylum; Coven; Freak Show; Hotel; Roanoke; Cult.\n-The Seasons not listed at all: Apocalypse; 1984; Double Feature; NYC; Delicate.",
-      "author_key": "Golden Robin",
-      "posted_at": "2026-09-25T15:00:07.393Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🗂 TVDB",
-        "🔧 Our data",
-        "🔢 Episode Count"
-      ],
-      "status_tags": [],
-      "reactors_unique": 1,
-      "score": 0.00005617226515763041,
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": 1
-        }
-      ],
-      "comments_count": 3,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "hello. the app get the infos from TMDB, not TVDB. so you can browse, search at TVDB, but ... you know. meanwhile if i search for american horror story, i found all the seasons, like 13 seasons overall. https://www.themoviedb.org/tv/1413-american-horror-story/seasons\nmaybe i just don't get the issue with this though.",
-          "date": "2026-09-25T15:05:29.789Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "I do now see the seasons in TMDB via your link. These season episodes do not seem to show up in the app when searching for “American Horror Story”. I now have screenshots I am including from my Refract app search which shows examples of several seasons listed as movies. Since the seasons that are available are listed as a movie there is no option to mark episodes watched. Hope this helps explain the issue better.",
-          "date": "2026-09-25T15:17:41.599Z",
-          "is_team": false,
-          "author_key": "Golden Robin",
-          "reactions": []
-        },
-        {
-          "text": "now it makes sense. the one you are want to track the one with \"yellow line\" under it. others shouldn't be there, that's some glitch i guess",
-          "date": "2026-09-25T15:20:06.442Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
       "id": "1523359486721659003",
       "title": "Export function with bugs",
       "body": "Hi. I detect today two bugs in the export function.\n\n1) There's some original titles that appear in other languages instead in their original language (japanese), which is very strange and they are quite a lot...\n\nExamples:\nhttps://www.themoviedb.org/movie/32873\nhttps://www.themoviedb.org/movie/80861\nhttps://www.themoviedb.org/movie/31051\nhttps://www.themoviedb.org/movie/19545\nhttps://www.themoviedb.org/movie/39469-x-x-sos\nhttps://www.themoviedb.org/movie/36243\nhttps://www.themoviedb.org/movie/492719-godzilla\nhttps://www.themoviedb.org/movie/23446\nhttps://www.themoviedb.org/movie/44729-the-movie\n\n2) I found randomly 3 animes where part of episodes were not exported. Don't know if there's other cases with this problem, but I pretty sure this is happening in the shows/animes that TMDB has all episodes in one season when TvTime/TVDB have more seasons. If it's true, then it's happening in a lot of cases... Is possible somehow fix this?\n\nIn here, only exported the specials, and not from S1 to S8: https://www.themoviedb.org/tv/65930\nIn here, only exported until episode 13, missing EP14 to EP26: https://www.themoviedb.org/tv/280110-illegals\nIn here, not exported between EP50 to EP 224: https://www.themoviedb.org/tv/902-yu-gi-oh-duel-monsters\n\nPlease try to see and fix when it's possible. Many thanks.",
@@ -2910,7 +2856,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000050442914436763645,
+      "score": 0.000050408174786933,
       "reactions": [
         {
           "emoji": "💗",
@@ -2992,7 +2938,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000016683426996826073,
+      "score": 0.000016671937248100917,
       "reactions": [
         {
           "emoji": "💜",
@@ -3024,7 +2970,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000050211654586850054,
+      "score": 0.00005017707420391152,
       "reactions": [
         {
           "emoji": "💜",
@@ -3160,7 +3106,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000054997175760566395,
+      "score": 0.000054959299625752954,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3303,7 +3249,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009142751778676886,
+      "score": 0.000009136455235369961,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3392,7 +3338,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008261685956382127,
+      "score": 0.000008255996196376402,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3463,7 +3409,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.255864939065531e-7,
+      "score": 6.251556572671622e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3666,7 +3612,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000017792486986390318,
+      "score": 0.000001778023343652265,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3850,7 +3796,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.85646665378304,
+      "score": 1.8551881193804471,
       "reactions": [],
       "comments_count": 11,
       "activity_7d": 11,
@@ -3997,7 +3943,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9516670848977653,
+      "score": 1.9503229866855158,
       "reactions": [],
       "comments_count": 10,
       "activity_7d": 10,
@@ -4235,7 +4181,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6155223624784723,
+      "score": 1.614409764568686,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4305,7 +4251,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.1436329969075499,
+      "score": 0.14353407795981676,
       "reactions": [
         {
           "emoji": "👍",
@@ -4450,7 +4396,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7503874790481968,
+      "score": 0.7498706929237151,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4897,6 +4843,62 @@
       "images": []
     },
     {
+      "id": "1553058527520759859",
+      "title": "American Horror Story TV Series",
+      "body": "Several Seasons of AHS show up as movies instead of TV Series or the season is not listed at all. Searching TVDB does not produce the correct information either.\n-The Seasons showing up as movies are: Murder House; Asylum; Coven; Freak Show; Hotel; Roanoke; Cult.\n-The Seasons not listed at all: Apocalypse; 1984; Double Feature; NYC; Delicate.",
+      "author_key": "Golden Robin",
+      "posted_at": "2026-09-25T15:00:07.393Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-02T11:27:49.988Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:27:49.988Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "🗂 TVDB",
+        "🔢 Episode Count"
+      ],
+      "status_tags": [],
+      "reactors_unique": 1,
+      "score": 0.00005613357974772584,
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": 1
+        }
+      ],
+      "comments_count": 3,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "hello. the app get the infos from TMDB, not TVDB. so you can browse, search at TVDB, but ... you know. meanwhile if i search for american horror story, i found all the seasons, like 13 seasons overall. https://www.themoviedb.org/tv/1413-american-horror-story/seasons\nmaybe i just don't get the issue with this though.",
+          "date": "2026-09-25T15:05:29.789Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "I do now see the seasons in TMDB via your link. These season episodes do not seem to show up in the app when searching for “American Horror Story”. I now have screenshots I am including from my Refract app search which shows examples of several seasons listed as movies. Since the seasons that are available are listed as a movie there is no option to mark episodes watched. Hope this helps explain the issue better.",
+          "date": "2026-09-25T15:17:41.599Z",
+          "is_team": false,
+          "author_key": "Golden Robin",
+          "reactions": []
+        },
+        {
+          "text": "now it makes sense. the one you are want to track the one with \"yellow line\" under it. others shouldn't be there, that's some glitch i guess",
+          "date": "2026-09-25T15:20:06.442Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1550664494366068817",
       "title": "Incorrect Release Date",
       "body": "I've noticed a release date that doesn't match what is shown in TMDB, so I'm unsure why it's incorrect as TMDB fixed this a week ago. See attached screenshots, the date in Refract is 6 days earlier than it should be.",
@@ -4914,7 +4916,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000588889451017732,
+      "score": 0.000058848388735144284,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4981,7 +4983,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00003329273739467327,
+      "score": 0.000033269808940758444,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5088,7 +5090,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00000707930307621001,
+      "score": 0.000007074427614261434,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5227,7 +5229,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000036567978058384252,
+      "score": 0.00000365427939712445,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5332,7 +5334,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010518979910120328,
+      "score": 0.0000010511735569012547,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5471,7 +5473,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2376734568269773,
+      "score": 0.23750977293288883,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5564,7 +5566,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.891911716453115e-7,
+      "score": 7.886476617141659e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5729,7 +5731,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3486299477929494,
+      "score": 0.3483898490111484,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5817,7 +5819,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6076105254514426,
+      "score": 0.6071920687242053,
       "reactions": [
         {
           "emoji": "✅",
@@ -6062,7 +6064,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.300677519832049,
+      "score": 6.296338291356097,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6454,7 +6456,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000010531461634375956,
+      "score": 0.0000010524208697200001,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6522,7 +6524,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0002180514426256139,
+      "score": 0.00021790127226281,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6684,7 +6686,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008114385171364681,
+      "score": 0.00008108796856284342,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6831,7 +6833,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005272050226793284,
+      "score": 0.000005268419406076187,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7003,7 +7005,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1291067541613873e-7,
+      "score": 1.1283291469652364e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7046,7 +7048,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000033326782130430305,
+      "score": 0.000003330383023016608,
       "reactions": [
         {
           "emoji": "💜",
