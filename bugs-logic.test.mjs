@@ -1,9 +1,29 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { agePillColor, bugThreadAppUrl, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, selectBugs, teamParticipation } from './bugs-logic.mjs';
+import { agePillColor, bugThreadAppUrl, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, priorityGroup, reactionPillDisplay, selectBugs, teamParticipation } from './bugs-logic.mjs';
 
 const fixture = JSON.parse(await readFile(new URL('./bugs.fixture.json', import.meta.url), 'utf8'));
+
+test('Priority groups reports by who has to act', () => {
+  const group = (...tags) => priorityGroup({ tags });
+  assert.equal(group('⏳ Waiting on us'), 1);
+  assert.equal(group('🔧 Our data', '📺 TMDB'), 1);
+  assert.equal(group('🔀 Sources mismatch', '⏳ Waiting on us'), 1);
+  assert.equal(group('General'), 1);
+  assert.equal(group('🎮 Games', '📅 Air Dates'), 1);
+  for (const tag of ['📺 TMDB', '🗂 TVDB', '👾 IGDB', '♨ Steam', '♨️ Steam', '🔀 Sources mismatch']) {
+    assert.equal(group('🎮 Games', tag), 2, tag);
+  }
+});
+
+test('Priority is the default sort: our group first, oldest first in each group', () => {
+  const ids = (options) => selectBugs(fixture.bugs, { status: 'open', generatedAt: fixture.generated_at, ...options })
+    .map(({ id }) => Number(id.slice(-2)));
+  const expected = [12, 11, 7, 2, 1, 10, 9, 8, 6, 5, 4, 3];
+  assert.deepEqual(ids(), expected);
+  assert.deepEqual(ids({ sort: 'priority', direction: 'asc' }), expected.toReversed());
+});
 
 test('Popularity, Trending and Date sorts use the public contract fields', () => {
   const common = { status: 'open', generatedAt: fixture.generated_at };
@@ -76,7 +96,7 @@ test('activity and tag filters compose', () => {
   const selected = selectBugs(fixture.bugs, {
     status: 'open', activity: 'with-images', tag: '📺 TMDB', generatedAt: fixture.generated_at,
   });
-  assert.deepEqual(selected.map((bug) => bug.id), ['1600000000000000001', '1600000000000000002', '1600000000000000005']);
+  assert.deepEqual(selected.map((bug) => bug.id), ['1600000000000000002', '1600000000000000001', '1600000000000000005']);
 });
 
 test('last comment date uses the latest reply and stays absent without comments', () => {

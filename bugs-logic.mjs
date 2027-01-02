@@ -140,6 +140,16 @@ function matchesActivity(bug, activity, generatedAt) {
   return true;
 }
 
+const OUR_TAGS = new Set(['Waiting on us', 'Our data']);
+const SOURCE_TAGS = new Set(['TMDB', 'TVDB', 'IGDB', 'Steam', 'Sources mismatch']);
+
+// 1: depends on us, or nobody is named yet. 2: depends on the source.
+export function priorityGroup(bug) {
+  const names = bug.tags.map((tag) => tag.replace(/^[^\p{L}\p{N}]+/u, ''));
+  if (names.some((name) => OUR_TAGS.has(name))) return 1;
+  return names.some((name) => SOURCE_TAGS.has(name)) ? 2 : 1;
+}
+
 function dateForSort(bug, status) {
   return status === 'closed' ? bug.resolved_at : bug.posted_at;
 }
@@ -147,7 +157,7 @@ function dateForSort(bug, status) {
 export function selectBugs(items, {
   status,
   query = '',
-  sort = 'popularity',
+  sort = 'priority',
   direction = 'desc',
   activity = '',
   tag = '',
@@ -162,7 +172,10 @@ export function selectBugs(items, {
   const multiplier = direction === 'asc' ? 1 : -1;
   return selected.sort((a, b) => {
     let delta = 0;
-    if (sort === 'popularity') delta = a.score - b.score;
+    if (sort === 'priority') {
+      // Descending is the normal order: group 1 first, then the oldest first.
+      delta = priorityGroup(b) - priorityGroup(a) || Date.parse(b.posted_at) - Date.parse(a.posted_at);
+    } else if (sort === 'popularity') delta = a.score - b.score;
     else if (sort === 'trending') delta = a.activity_7d - b.activity_7d;
     else delta = Date.parse(dateForSort(a, status)) - Date.parse(dateForSort(b, status));
     if (delta === 0) delta = Date.parse(a.posted_at) - Date.parse(b.posted_at);

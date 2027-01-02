@@ -14,12 +14,23 @@ test('Open cards use the Roadmap edge-badge geometry', () => {
   assert.match(styles, /\.bug-card \{[\s\S]*?overflow: visible;/u);
 });
 
-test('Open cards place rank left and status then age right', () => {
-  assert.match(app, /card\.append\(createRankBadge\(rank\), createOpenEdgeBadge\(bug\)\)/u);
-  const edgeBadge = app.slice(app.indexOf('function createOpenEdgeBadge'), app.indexOf('function createCard'));
-  assert.ok(edgeBadge.indexOf("'status-badge-label bug-status-badge-label'") < edgeBadge.indexOf("'eta-badge bug-age-badge'"));
+test('Open cards show a plain rank, the status when there is one, and no age pill', () => {
+  assert.match(app, /el\('span', 'rank-badge', `#\$\{rank\}`\)/u);
+  assert.doesNotMatch(app, /🥇|🥈|🥉/u);
+  assert.match(app, /if \(bug\.status_tags\.length === 0\) return null;/u);
+  assert.match(app, /if \(edgeBadge\) card\.append\(edgeBadge\);/u);
+  assert.doesNotMatch(app, /bug-age-badge/u);
   assert.doesNotMatch(app, /'rank-pill'/u);
   assert.doesNotMatch(app, /'age-pill'/u);
+});
+
+test('Open cards show the days since the report, Closed cards keep the score', () => {
+  const votes = app.slice(app.indexOf('function createVotes'), app.indexOf('function createCard'));
+  assert.match(votes, /if \(bug\.status === 'open'\) \{\s+value = daysBetween\(bug\.posted_at, state\.data\.generated_at\)/u);
+  assert.match(votes, /agePillColor\(value\)/u);
+  assert.match(votes, /let label = 'score';/u);
+  assert.match(votes, /`\+\$\{bug\.activity_7d\} · 7d`/u);
+  assert.match(app, /state\.view === 'open' \? \['priority', 'Priority'\] : \['popularity', 'Popularity'\]/u);
 });
 
 test('mobile edge badges reserve room for the rank badge', () => {

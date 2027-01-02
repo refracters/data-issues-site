@@ -1,4 +1,4 @@
-import { agePillColor, bugThreadAppUrl, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, relativeAge, selectBugs, teamParticipation, terminalTagLabel } from './bugs-logic.mjs?v=open-in-app-v1';
+import { agePillColor, bugThreadAppUrl, bugThreadUrl, datasetCounters, daysBetween, lastCommentAt, nextSortState, reactionPillDisplay, relativeAge, selectBugs, teamParticipation, terminalTagLabel } from './bugs-logic.mjs?v=priority-v1';
 import { validateBugDataset } from './bugs-validator.mjs';
 
 const DISCORD_GUILD_ID = '1490347491151970366';
@@ -60,7 +60,7 @@ const state = {
   view: ['#fixed', '#closed'].includes(location.hash) ? 'closed' : 'open',
   expanded: new Set(initialParams.get('expand') ? [initialParams.get('expand')] : []),
   controls: {
-    open: { query: initialParams.get('q') ?? '', sort: 'popularity', direction: 'desc', activity: '', tag: '' },
+    open: { query: initialParams.get('q') ?? '', sort: 'priority', direction: 'desc', activity: '', tag: '' },
     closed: { query: '', sort: 'date', direction: 'desc', activity: '', tag: '' },
   },
   renderKey: '',
@@ -163,7 +163,7 @@ function renderSorts() {
   elements.sorts.replaceChildren();
   const control = state.controls[state.view];
   const options = [
-    ['popularity', 'Popularity'],
+    state.view === 'open' ? ['priority', 'Priority'] : ['popularity', 'Popularity'],
     ['trending', '🔥 Trending'],
     ['date', 'Date'],
   ];
@@ -428,22 +428,14 @@ function createTeamParticipationRow(bug) {
   return row;
 }
 
-function rankMark(rank) {
-  if (rank === 1) return '🥇 #1';
-  if (rank === 2) return '🥈 #2';
-  if (rank === 3) return '🥉 #3';
-  return `#${rank}`;
-}
-
 function createRankBadge(rank) {
-  const badge = el('span', `rank-badge rank-badge-${rank <= 3 ? rank : 'other'}`, rankMark(rank));
-  badge.setAttribute('aria-label', `Popularity rank ${rank}`);
+  const badge = el('span', 'rank-badge', `#${rank}`);
+  badge.setAttribute('aria-label', `Priority rank ${rank}`);
   return badge;
 }
 
 function createOpenEdgeBadge(bug) {
-  const ageDays = daysBetween(bug.posted_at, state.data.generated_at) ?? 0;
-  const ageColor = agePillColor(ageDays);
+  if (bug.status_tags.length === 0) return null;
   const statusTags = [...bug.status_tags].sort((left, right) => {
     const order = (tag) => tag.includes('Waiting on user') ? 0
       : tag.includes('Investigating') ? 1
@@ -454,7 +446,7 @@ function createOpenEdgeBadge(bug) {
     ? 'status-badge-waiting-user'
     : statusTags.some(({ tag }) => tag.includes('In Progress'))
     ? 'status-badge-progress'
-    : statusTags.length > 0 ? 'status-badge-investigating' : 'bug-age-only';
+    : 'status-badge-investigating';
   const badge = el(
     'span',
     `edge-badge status-badge status-badge-with-eta bug-edge-badge ${statusClass}`,
@@ -465,30 +457,42 @@ function createOpenEdgeBadge(bug) {
     badge.append(el('span', 'status-badge-label bug-status-badge-label', label));
   }
 
-  const age = el('span', 'eta-badge bug-age-badge', `${ageDays}d`);
-  badge.style.setProperty('--age-color', ageColor);
-  age.style.setProperty('--age-color', ageColor);
-  badge.append(age);
-  badge.setAttribute('aria-label', [
-    ...statusTags.map(({ tag, applied_by: appliedBy }) => appliedBy ? `${tag}, by ${appliedBy}` : tag),
-    `${ageDays} days old`,
-  ].join(', '));
+  badge.setAttribute('aria-label', statusTags
+    .map(({ tag, applied_by: appliedBy }) => appliedBy ? `${tag}, by ${appliedBy}` : tag)
+    .join(', '));
   return badge;
 }
 
-function createCard(bug, rank) {
-  const card = el('article', `row bug-card ${bug.status}-card${rank <= 3 ? ` rank-${rank}` : ''}`);
-  card.dataset.bugId = bug.id;
-  if (bug.status === 'open') card.append(createRankBadge(rank), createOpenEdgeBadge(bug));
-  const detailsId = `details-${bug.id}`;
-  const summary = el('div', 'bug-summary');
-
+// Open: days since the report, as few people react in #data-issues. Closed: the public score.
+function createVotes(bug) {
   const votes = el('div', 'votes');
   const prism = el('span', 'prism', '◆');
   prism.setAttribute('aria-hidden', 'true');
-  votes.append(prism, el('strong', 'n', String(Math.round(bug.score))), el('span', 'vote-label', 'score'));
+  let value = Math.round(bug.score);
+  let label = 'score';
+  if (bug.status === 'open') {
+    value = daysBetween(bug.posted_at, state.data.generated_at) ?? 0;
+    label = value === 1 ? 'day' : 'days';
+    votes.classList.add('votes-days');
+    votes.style.setProperty('--age-color', agePillColor(value));
+  }
+  votes.append(prism, el('strong', 'n', String(value)), el('span', 'vote-label', label));
   if (bug.activity_7d > 0) votes.append(el('span', 'trend', `+${bug.activity_7d} · 7d`));
+  return votes;
+}
 
+function createCard(bug, rank) {
+  const card = el('article', `row bug-card ${bug.status}-card${bug.status !== 'open' && rank <= 3 ? ` rank-${rank}` : ''}`);
+  card.dataset.bugId = bug.id;
+  if (bug.status === 'open') {
+    card.append(createRankBadge(rank));
+    const edgeBadge = createOpenEdgeBadge(bug);
+    if (edgeBadge) card.append(edgeBadge);
+  }
+  const detailsId = `details-${bug.id}`;
+  const summary = el('div', 'bug-summary');
+
+  const votes = createVotes(bug);
   const body = el('div', 'body');
   const titleLine = el('div', 'bug-title-line');
   const title = el('h2');
@@ -643,11 +647,11 @@ function renderList() {
     return;
   }
   const fragment = document.createDocumentFragment();
-  const popularityRanks = new Map(selectBugs(state.bugs, {
-    status: 'open', sort: 'popularity', direction: 'desc', generatedAt: state.data.generated_at,
+  const priorityRanks = new Map(selectBugs(state.bugs, {
+    status: 'open', sort: 'priority', direction: 'desc', generatedAt: state.data.generated_at,
   }).map((bug, index) => [bug.id, index + 1]));
   selected.slice(0, state.renderLimit).forEach((bug, index) =>
-    fragment.append(createCard(bug, popularityRanks.get(bug.id) ?? index + 1)));
+    fragment.append(createCard(bug, priorityRanks.get(bug.id) ?? index + 1)));
   if (state.renderLimit < selected.length) {
     const sentinel = el('div', 'incremental-sentinel', 'Loading more data issues…');
     sentinel.setAttribute('aria-hidden', 'true');
