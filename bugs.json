@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T11:35:07.171Z",
+  "generated_at": "2027-01-02T11:45:06.693Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -52,6 +52,30 @@
           "url": "./assets/bugs/1587943842395463770/1587943842642919626.webp"
         }
       ]
+    },
+    {
+      "id": "1588883399127343184",
+      "title": "Wrong episode count and wrong airing date",
+      "body": "Black Clover 2 season has wrong episode count, it should end with 13 episodes. This season has ended and shouldn't be airing for a while, because there is no date for Final Season. TMDB shows it wrong and then Refract does it too. \nHere is TVDB link that has it good: https://thetvdb.com/series/black-clover/seasons/official/2\n\nWrong airing date is on The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend. It had aired on December 31 2026. Both TMDB and TVDB has the date wrong set on January 7 2027 so I'm not sure what should I link here",
+      "author_key": "Lilac Tern",
+      "posted_at": "2027-01-02T11:35:22.378Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🔢 Episode Count",
+        "📅 Air Dates",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
     },
     {
       "id": "1588591747368226910",
@@ -161,33 +185,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1588313425896013845",
-      "title": "I Am Groot Season 1 Episodes show up as movies too",
-      "body": "No written description was provided.",
-      "author_key": "Ivory Seal",
-      "posted_at": "2026-12-31T21:50:30.170Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🗂 TVDB",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1588313425896013845/1588313426650865855.webp"
-        }
-      ]
     },
     {
       "id": "1587832198407528579",
@@ -444,7 +441,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6486090263493425,
+      "score": 1.6474766591432184,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -492,7 +489,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5080511342029533,
+      "score": 0.5077021730883344,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -520,46 +517,6 @@
         }
       ],
       "images": []
-    },
-    {
-      "id": "1583135471352156240",
-      "title": "Duplicate entry",
-      "body": "There are many entries for this documentary.",
-      "author_key": "Golden Otter",
-      "posted_at": "2026-12-17T14:55:09.605Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "fyi meg and J, it keeps getting deleted from TMDB because it's from youtube, so they can all be deleted from refract too",
-          "date": "2026-12-17T14:58:50.983Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Misty Tern",
-          "team_name": "Eli",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1583135471352156240/1583135471570133082.webp"
-        }
-      ]
     },
     {
       "id": "1583116516759568475",
@@ -722,7 +679,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06095338331692536,
+      "score": 0.060911516742578616,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -753,7 +710,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2092528967259577,
+      "score": 1.2084223066331718,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -792,7 +749,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.06813148455594194,
+      "score": 0.06808468761525885,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -877,7 +834,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.38638290538856945,
+      "score": 0.3861175135800351,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1398,7 +1355,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.580386841775538,
+      "score": 1.57930133380851,
       "reactions": [
         {
           "emoji": "💜",
@@ -1476,7 +1433,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.041439955068249,
+      "score": 10.034542869630979,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2169,41 +2126,6 @@
       ]
     },
     {
-      "id": "1584424319918932018",
-      "title": "Wanteez series showing unreleased episode 57",
-      "body": "The Wanteez series is displaying episode 57, which was never released according to TMDB and the official YouTube channel. Episode 56 is the actual final episode of the season. The app incorrectly shows 1 episode remaining instead of marking the series as up to date.\n\n📱 via app · SM-S711B · samsung/r11sxxx/r11s:16/BP4A.251205.006/S711BXXUFGZDP:user/release-keys 16 · v1.7.780-01a294d9",
-      "author_key": "Amber Otter",
-      "posted_at": "2026-12-21T04:16:35.049Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "General"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "once again, false info : https://www.themoviedb.org/tv/208252/season/2/edit?language=en-US&active_nav_item=episodes\nif \"was never released according to TMDB\" why the episode is there? someone added that that is the reason why it shows up.\ni reported the issue in tmdb, now we can't do anything more about this one",
-          "date": "2026-12-21T05:04:00.074Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Badger",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1584424319918932018/1584424320480846014.webp"
-        }
-      ]
-    },
-    {
       "id": "1571244548338884668",
       "title": "Tank chair wrong dates",
       "body": "Hi. From episode 7 until the end, the episodes of Tank Chair have the day release as Saturdays, instead of Sundays. On TMDB, the dates are correct. Somehow Refract has the wrong release day. Please fix this. Thanks.\n\nhttps://www.themoviedb.org/tv/320377-tank-chair",
@@ -2856,7 +2778,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000050408174786933,
+      "score": 0.00005037355131761018,
       "reactions": [
         {
           "emoji": "💗",
@@ -2938,7 +2860,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000016671937248100917,
+      "score": 0.000016660485924772818,
       "reactions": [
         {
           "emoji": "💜",
@@ -2970,7 +2892,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005017707420391152,
+      "score": 0.00005014260946884126,
       "reactions": [
         {
           "emoji": "💜",
@@ -3106,7 +3028,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000054959299625752954,
+      "score": 0.00005492155016085672,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3249,7 +3171,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009136455235369961,
+      "score": 0.000009130179749719086,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3338,7 +3260,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008255996196376402,
+      "score": 0.000008250325464749166,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3409,7 +3331,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.251556572671622e-7,
+      "score": 6.247262614833843e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3612,7 +3534,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000001778023343652265,
+      "score": 0.0000017768020866447535,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3796,7 +3718,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8551881193804471,
+      "score": 1.8539138608060965,
       "reactions": [],
       "comments_count": 11,
       "activity_7d": 11,
@@ -3943,7 +3865,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9503229866855158,
+      "score": 1.9489833835678725,
       "reactions": [],
       "comments_count": 10,
       "activity_7d": 10,
@@ -4084,6 +4006,35 @@
       "images": []
     },
     {
+      "id": "1588313425896013845",
+      "title": "I Am Groot Season 1 Episodes show up as movies too",
+      "body": "No written description was provided.",
+      "author_key": "Ivory Seal",
+      "posted_at": "2026-12-31T21:50:30.170Z",
+      "status": "source",
+      "resolved_at": "2027-01-02T11:40:30.742Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:40:30.742Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🗂 TVDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1588313425896013845/1588313426650865855.webp"
+        }
+      ]
+    },
+    {
       "id": "1588113715713146972",
       "title": "Sesame Street missing lots of episodes",
       "body": "I hope I’m posting in the right place this time!",
@@ -4181,7 +4132,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.614409764568686,
+      "score": 1.6133008875424013,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4209,6 +4160,87 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "1584424319918932018",
+      "title": "Wanteez series showing unreleased episode 57",
+      "body": "The Wanteez series is displaying episode 57, which was never released according to TMDB and the official YouTube channel. Episode 56 is the actual final episode of the season. The app incorrectly shows 1 episode remaining instead of marking the series as up to date.\n\n📱 via app · SM-S711B · samsung/r11sxxx/r11s:16/BP4A.251205.006/S711BXXUFGZDP:user/release-keys 16 · v1.7.780-01a294d9",
+      "author_key": "Amber Otter",
+      "posted_at": "2026-12-21T04:16:35.049Z",
+      "status": "source",
+      "resolved_at": "2027-01-02T11:41:49.098Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:41:49.098Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "once again, false info : https://www.themoviedb.org/tv/208252/season/2/edit?language=en-US&active_nav_item=episodes\nif \"was never released according to TMDB\" why the episode is there? someone added that that is the reason why it shows up.\ni reported the issue in tmdb, now we can't do anything more about this one",
+          "date": "2026-12-21T05:04:00.074Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Badger",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1584424319918932018/1584424320480846014.webp"
+        }
+      ]
+    },
+    {
+      "id": "1583135471352156240",
+      "title": "Duplicate entry",
+      "body": "There are many entries for this documentary.",
+      "author_key": "Golden Otter",
+      "posted_at": "2026-12-17T14:55:09.605Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-02T11:45:05.114Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:45:05.114Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "fyi meg and J, it keeps getting deleted from TMDB because it's from youtube, so they can all be deleted from refract too",
+          "date": "2026-12-17T14:58:50.983Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Misty Tern",
+          "team_name": "Eli",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1583135471352156240/1583135471570133082.webp"
+        }
+      ]
     },
     {
       "id": "1582914534077894799",
@@ -4251,7 +4283,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.14353407795981676,
+      "score": 0.14343548982870427,
       "reactions": [
         {
           "emoji": "👍",
@@ -4396,7 +4428,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7498706929237151,
+      "score": 0.7493556350974331,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4860,7 +4892,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00005613357974772584,
+      "score": 0.00005609502371421355,
       "reactions": [
         {
           "emoji": "👍",
@@ -4916,7 +4948,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000058848388735144284,
+      "score": 0.000058807968001985746,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -4983,7 +5015,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000033269808940758444,
+      "score": 0.000033246957166931936,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5090,7 +5122,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007074427614261434,
+      "score": 0.0000070695684574180415,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5229,7 +5261,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00000365427939712445,
+      "score": 0.0000036517694107752403,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5334,7 +5366,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010511735569012547,
+      "score": 0.000001050451545529998,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5473,7 +5505,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.23750977293288883,
+      "score": 0.23734663645012996,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5566,7 +5598,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.886476617141659e-7,
+      "score": 7.881059694541827e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5731,7 +5763,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3483898490111484,
+      "score": 0.34815055319651833,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5819,7 +5851,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6071920687242053,
+      "score": 0.6067750114501925,
       "reactions": [
         {
           "emoji": "✅",
@@ -6064,7 +6096,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.296338291356097,
+      "score": 6.292013574648958,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6456,7 +6488,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000010524208697200001,
+      "score": 0.0000010516980016167322,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6524,7 +6556,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00021790127226281,
+      "score": 0.00021775160411776191,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6686,7 +6718,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008108796856284342,
+      "score": 0.00008103227230318194,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6833,7 +6865,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005268419406076187,
+      "score": 0.000005264800727985626,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7005,7 +7037,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1283291469652364e-7,
+      "score": 1.127554140336423e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7048,7 +7080,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003330383023016608,
+      "score": 0.0000033280955088402264,
       "reactions": [
         {
           "emoji": "💜",
