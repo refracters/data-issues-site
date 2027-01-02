@@ -455,9 +455,6 @@ button:focus-visible, input:focus-visible, a:focus-visible, [role='button']:focu
   white-space: nowrap;
 }
 .edge-badge { right: 14px; left: auto; }
-.rank-badge-1 { border-color: var(--gold); color: #F4CF72; }
-.rank-badge-2 { border-color: var(--silver); color: #D5DBDE; }
-.rank-badge-3 { border-color: var(--bronze); color: #E6A15D; }
 .rank-movement { margin-left: 5px; font-size: 0.9em; }
 .rank-movement.positive { color: #55EFC4; }
 .rank-movement.negative { color: #FFB3B3; }
@@ -798,16 +795,7 @@ button:focus-visible, input:focus-visible, a:focus-visible, [role='button']:focu
   text-overflow: ellipsis;
 }
 .bug-status-badge-label + .bug-status-badge-label { border-left: 1px solid var(--status-color); }
-.bug-age-badge {
-  flex: 0 0 auto;
-  border-left-color: color-mix(in srgb, var(--age-color) 55%, transparent);
-  background: color-mix(in srgb, var(--age-color) 15%, transparent);
-  color: var(--age-color);
-}
-.bug-age-only {
-  border-color: color-mix(in srgb, var(--age-color, var(--border)) 55%, transparent);
-}
-.bug-age-only .bug-age-badge { border-left: 0; }
+.votes-days .prism, .votes-days .n { color: var(--age-color); }
 .terminal-pill {
   display: inline-flex;
   flex: 0 0 auto;
