@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T11:45:06.693Z",
+  "generated_at": "2027-01-02T11:55:05.247Z",
   "bugs": [
     {
       "id": "1587943842395463770",
@@ -52,30 +52,6 @@
           "url": "./assets/bugs/1587943842395463770/1587943842642919626.webp"
         }
       ]
-    },
-    {
-      "id": "1588883399127343184",
-      "title": "Wrong episode count and wrong airing date",
-      "body": "Black Clover 2 season has wrong episode count, it should end with 13 episodes. This season has ended and shouldn't be airing for a while, because there is no date for Final Season. TMDB shows it wrong and then Refract does it too. \nHere is TVDB link that has it good: https://thetvdb.com/series/black-clover/seasons/official/2\n\nWrong airing date is on The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend. It had aired on December 31 2026. Both TMDB and TVDB has the date wrong set on January 7 2027 so I'm not sure what should I link here",
-      "author_key": "Lilac Tern",
-      "posted_at": "2027-01-02T11:35:22.378Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔢 Episode Count",
-        "📅 Air Dates",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
     },
     {
       "id": "1588591747368226910",
@@ -441,7 +417,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6474766591432184,
+      "score": 1.6463468961772236,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -489,7 +465,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5077021730883344,
+      "score": 0.5073540145212756,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -679,7 +655,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.060911516742578616,
+      "score": 0.06086974645379401,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -696,6 +672,37 @@
       ]
     },
     {
+      "id": "1577064038083461273",
+      "title": "One (2020) missing",
+      "body": "A little shirt film missing \n\nTMDB: https://www.themoviedb.org/movie/1256521-one\nIMDB: https://www.imdb.com/title/tt12797324/?ref_=ext_shr",
+      "author_key": "Coral Badger",
+      "posted_at": "2026-11-30T20:49:27.112Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "it is a weird one, because it's indeed on tmdb but cant find in Refract.\nmaybe because in TMDB it's under \"not a video\" category? just guessing with this",
+          "date": "2027-01-02T11:47:33.309Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Coral Wren",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1576281278091763722",
       "title": "Most of the times the crew list is incomplete",
       "body": "As an example below, the crew list on items is usually a lot emptier than it should be",
@@ -710,7 +717,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2084223066331718,
+      "score": 1.2075936267476393,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -749,7 +756,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.06808468761525885,
+      "score": 0.06803799829909028,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -834,7 +841,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3861175135800351,
+      "score": 0.3858527321247449,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -929,37 +936,6 @@
           "date": "2026-12-12T18:49:58.649Z",
           "is_team": false,
           "author_key": "Silver Badger",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1567124179474583592",
-      "title": "Release date of a new episode",
-      "body": "the release date for a new episode is listed one day earlier than its actual release date. It seems the episode is scheduled to appear a day before it actually airs in continue list and release list too. My region and time setup is correct",
-      "author_key": "Teal Tern",
-      "posted_at": "2026-11-03T10:32:00.146Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📅 Air Dates"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 1,
-      "comments": [
-        {
-          "text": "if we don't get more info we can't do anything with this one. and i will close this in 2 days",
-          "date": "2026-12-31T17:12:29.297Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Ivory Heron",
-          "team_name": "megtortem",
           "reactions": []
         }
       ],
@@ -1355,7 +1331,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.57930133380851,
+      "score": 1.578218322313822,
       "reactions": [
         {
           "emoji": "💜",
@@ -1433,7 +1409,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.034542869630979,
+      "score": 10.027661646244974,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -1842,6 +1818,72 @@
       "images": []
     },
     {
+      "id": "1558124565681406034",
+      "title": "Wrong release hour for animes",
+      "body": "Hi. From where the information of the animes comes from now? Is not only tmdb, because they don't have the release hour.\n\nIn these 2 cases (please see the print-screens and links), the hours are wrong. Iceblade is Friday in Japan, but with timezone is still Thrusday in Europe/USA. And Jojo Steel Run is aired Fridays. Thanks.\n\nhttps://myanimelist.net/anime/64254/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II\n\nhttps://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken/episode",
+      "author_key": "Ivory Otter",
+      "posted_at": "2026-10-09T14:30:45.013Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "🔀 Sources mismatch",
+        "📅 Air Dates",
+        "⏳ Waiting on us"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 0,
+      "comments": [
+        {
+          "text": "Another case. And this is worse. Magical Explorer as airing at 16:00 of Sundays outside the episode, but in his page as 1:00... There's some problem with the timezone conversion...",
+          "date": "2026-10-10T17:43:01.586Z",
+          "is_team": false,
+          "author_key": "Ivory Otter",
+          "reactions": []
+        }
+      ],
+      "images": [
+        {
+          "url": "./assets/bugs/1558124565681406034/1558124566075940895.webp"
+        }
+      ]
+    },
+    {
+      "id": "1567124179474583592",
+      "title": "Release date of a new episode",
+      "body": "the release date for a new episode is listed one day earlier than its actual release date. It seems the episode is scheduled to appear a day before it actually airs in continue list and release list too. My region and time setup is correct",
+      "author_key": "Teal Tern",
+      "posted_at": "2026-11-03T10:32:00.146Z",
+      "status": "open",
+      "resolved_at": null,
+      "terminal_attribution": null,
+      "tags": [
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "if we don't get more info we can't do anything with this one. and i will close this in 2 days",
+          "date": "2026-12-31T17:12:29.297Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Ivory Heron",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1577815051186872362",
       "title": "Love Exposure and The Forest of Love as editions/versions",
       "body": "These 2 tv shows probably should be under editions and versions, as they're extended versions of the films",
@@ -1953,28 +1995,6 @@
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "id": "1577064038083461273",
-      "title": "One (2020) missing",
-      "body": "A little shirt film missing \n\nTMDB: https://www.themoviedb.org/movie/1256521-one\nIMDB: https://www.imdb.com/title/tt12797324/?ref_=ext_shr",
-      "author_key": "Coral Badger",
-      "posted_at": "2026-11-30T20:49:27.112Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
       "images": []
     },
     {
@@ -2148,55 +2168,6 @@
       "activity_7d": 0,
       "comments": [],
       "images": []
-    },
-    {
-      "id": "1572888194901479424",
-      "title": "Missing Writer checkbox for Robert Jordan",
-      "body": "Robert Jordan does not have a Writer option available under his profile, preventing users from checking him as a Writer in Favorites. The user notes this is unexpected for one of the most significant writers of the last century and questions whether this will be resolved in an upcoming Books update.\n\n📱 via app · iPhone 16 Plus · iOS 27.2.1 · v1.6.763-01a1ebb1",
-      "author_key": "Sage Heron",
-      "posted_at": "2026-11-19T08:16:08.514Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": []
-    },
-    {
-      "id": "1570102381977280693",
-      "title": "Animated series \"Sealook\" is incorrectly categorized as anime",
-      "body": "As the title mention, the animated series [Sealook](https://www.themoviedb.org/tv/329710) is incorrectly categorized as anime. This is a South Korean 3D animated series, co-produced by The Pinkfong Company, AKG Entertainment and Million Volt. Although it is an animated series, it is not a Japanese anime, so it should fall under regular series just like all the other.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: 1.6.726-01a0ae9a",
-      "author_key": "Lilac Seal",
-      "posted_at": "2026-11-11T15:46:18.955Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🗂 TVDB",
-        "🔀 Sources mismatch",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
-      "images": [
-        {
-          "url": "./assets/bugs/1570102381977280693/1570102382837243904.webp"
-        }
-      ]
     },
     {
       "id": "1568664357133619384",
@@ -2435,41 +2406,6 @@
       "images": [
         {
           "url": "./assets/bugs/1559904259493863454/1559904259984851036.webp"
-        }
-      ]
-    },
-    {
-      "id": "1558124565681406034",
-      "title": "Wrong release hour for animes",
-      "body": "Hi. From where the information of the animes comes from now? Is not only tmdb, because they don't have the release hour.\n\nIn these 2 cases (please see the print-screens and links), the hours are wrong. Iceblade is Friday in Japan, but with timezone is still Thrusday in Europe/USA. And Jojo Steel Run is aired Fridays. Thanks.\n\nhttps://myanimelist.net/anime/64254/Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_II\n\nhttps://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken/episode",
-      "author_key": "Ivory Otter",
-      "posted_at": "2026-10-09T14:30:45.013Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🔀 Sources mismatch",
-        "📅 Air Dates",
-        "⏳ Waiting on us"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 1,
-      "activity_7d": 0,
-      "comments": [
-        {
-          "text": "Another case. And this is worse. Magical Explorer as airing at 16:00 of Sundays outside the episode, but in his page as 1:00... There's some problem with the timezone conversion...",
-          "date": "2026-10-10T17:43:01.586Z",
-          "is_team": false,
-          "author_key": "Ivory Otter",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1558124565681406034/1558124566075940895.webp"
         }
       ]
     },
@@ -2778,7 +2714,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005037355131761018,
+      "score": 0.000050339007476015514,
       "reactions": [
         {
           "emoji": "💗",
@@ -2860,7 +2796,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000016660485924772818,
+      "score": 0.000016649060937420907,
       "reactions": [
         {
           "emoji": "💜",
@@ -2892,7 +2828,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005014260946884126,
+      "score": 0.00005010822399643901,
       "reactions": [
         {
           "emoji": "💜",
@@ -3028,7 +2964,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.00005492155016085672,
+      "score": 0.000054883887512914326,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3171,7 +3107,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009130179749719086,
+      "score": 0.000009123918696552208,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3260,7 +3196,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008250325464749166,
+      "score": 0.000008244667774780858,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3331,7 +3267,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.247262614833843e-7,
+      "score": 6.242978532323828e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3534,7 +3470,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000017768020866447535,
+      "score": 0.0000017755836383078646,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3664,6 +3600,29 @@
       ]
     },
     {
+      "id": "1588883399127343184",
+      "title": "Wrong episode count and wrong airing date",
+      "body": "Black Clover 2 season has wrong episode count, it should end with 13 episodes. This season has ended and shouldn't be airing for a while, because there is no date for Final Season. TMDB shows it wrong and then Refract does it too. \nHere is TVDB link that has it good: https://thetvdb.com/series/black-clover/seasons/official/2\n\nWrong airing date is on The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend. It had aired on December 31 2026. Both TMDB and TVDB has the date wrong set on January 7 2027 so I'm not sure what should I link here",
+      "author_key": "Lilac Tern",
+      "posted_at": "2027-01-02T11:35:22.378Z",
+      "status": "source",
+      "resolved_at": "2027-01-02T11:35:22.378Z",
+      "terminal_attribution": null,
+      "tags": [
+        "📺 TMDB",
+        "🔢 Episode Count",
+        "📅 Air Dates"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": []
+    },
+    {
       "id": "1588876384808341638",
       "title": "Wrong poster",
       "body": "In the posters for the Hong Kong version of *Business Proposal*, the Korean version is listed first. This can be confusing.",
@@ -3718,7 +3677,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8539138608060965,
+      "score": 1.8526425327964042,
       "reactions": [],
       "comments_count": 11,
       "activity_7d": 11,
@@ -3865,7 +3824,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.9489833835678725,
+      "score": 1.947646861295539,
       "reactions": [],
       "comments_count": 10,
       "activity_7d": 10,
@@ -4132,7 +4091,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6133008875424013,
+      "score": 1.6121945607330737,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4283,7 +4242,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.14343548982870427,
+      "score": 0.14333712843249366,
       "reactions": [
         {
           "emoji": "👍",
@@ -4428,7 +4387,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7493556350974331,
+      "score": 0.7488417618111597,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4573,6 +4532,36 @@
       "images": [
         {
           "url": "./assets/bugs/1571571191217524852/1571571191456596058.webp"
+        }
+      ]
+    },
+    {
+      "id": "1570102381977280693",
+      "title": "Animated series \"Sealook\" is incorrectly categorized as anime",
+      "body": "As the title mention, the animated series [Sealook](https://www.themoviedb.org/tv/329710) is incorrectly categorized as anime. This is a South Korean 3D animated series, co-produced by The Pinkfong Company, AKG Entertainment and Million Volt. Although it is an animated series, it is not a Japanese anime, so it should fall under regular series just like all the other.\n\n[identity removed]\nDevice: Xiaomi 15T Pro\nOS: Xiaomi HyperOS 3.0.336.0\nApp Version: 1.6.726-01a0ae9a",
+      "author_key": "Lilac Seal",
+      "posted_at": "2026-11-11T15:46:18.955Z",
+      "status": "source",
+      "resolved_at": "2027-01-02T11:49:50.216Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:49:50.216Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🗂 TVDB",
+        "🔀 Sources mismatch"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 0,
+      "activity_7d": 0,
+      "comments": [],
+      "images": [
+        {
+          "url": "./assets/bugs/1570102381977280693/1570102382837243904.webp"
         }
       ]
     },
@@ -4892,7 +4881,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00005609502371421355,
+      "score": 0.000056056556352617154,
       "reactions": [
         {
           "emoji": "👍",
@@ -4948,7 +4937,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000058807968001985746,
+      "score": 0.00005876764022921561,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5015,7 +5004,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000033246957166931936,
+      "score": 0.000033224157948059395,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5122,7 +5111,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000070695684574180415,
+      "score": 0.000007064720475758065,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5261,7 +5250,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000036517694107752403,
+      "score": 0.000003649265196941472,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5366,7 +5355,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000001050451545529998,
+      "score": 0.0000010497311946545383,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5450,6 +5439,40 @@
       ]
     },
     {
+      "id": "1572888194901479424",
+      "title": "Missing Writer checkbox for Robert Jordan",
+      "body": "Robert Jordan does not have a Writer option available under his profile, preventing users from checking him as a Writer in Favorites. The user notes this is unexpected for one of the most significant writers of the last century and questions whether this will be resolved in an upcoming Books update.\n\n📱 via app · iPhone 16 Plus · iOS 27.2.1 · v1.6.763-01a1ebb1",
+      "author_key": "Sage Heron",
+      "posted_at": "2026-11-19T08:16:08.514Z",
+      "status": "fixed",
+      "resolved_at": "2027-01-02T11:48:54.144Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:48:54.144Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "General"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 1,
+      "activity_7d": 1,
+      "comments": [
+        {
+          "text": "https://www.themoviedb.org/person/1222524-robert-jordan\ni guess it's fine?",
+          "date": "2027-01-02T11:48:48.034Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Silver Panda",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
       "id": "1588014378869989427",
       "title": "Series Already Released",
       "body": "The anime \"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\" is marked to release on January 6th in Refract, but has already released on sites like Crunchyroll.",
@@ -5505,7 +5528,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.23734663645012996,
+      "score": 0.2371838751518277,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5598,7 +5621,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.881059694541827e-7,
+      "score": 7.875655229885964e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5763,7 +5786,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.34815055319651833,
+      "score": 0.34791180771905794,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5851,7 +5874,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6067750114501925,
+      "score": 0.6063589133326119,
       "reactions": [
         {
           "emoji": "✅",
@@ -6096,7 +6119,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.292013574648958,
+      "score": 6.287698804009431,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6488,7 +6511,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.0000010516980016167322,
+      "score": 0.000001050976795979587,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6556,7 +6579,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00021775160411776191,
+      "score": 0.00021760228018242553,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6718,7 +6741,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008103227230318194,
+      "score": 0.00008097670413486195,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6865,7 +6888,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005264800727985626,
+      "score": 0.000005261190372201331,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7037,7 +7060,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.127554140336423e-7,
+      "score": 1.1267809160829359e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7080,7 +7103,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000033280955088402264,
+      "score": 0.0000033258132555334384,
       "reactions": [
         {
           "emoji": "💜",
