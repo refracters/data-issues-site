@@ -1,58 +1,7 @@
 {
   "schema_version": 6,
-  "generated_at": "2027-01-02T11:55:05.247Z",
+  "generated_at": "2027-01-02T12:05:06.975Z",
   "bugs": [
-    {
-      "id": "1587943842395463770",
-      "title": "Wrong country (worldmap/passport stamp) for Vampires (2010)",
-      "body": "The movie named Vampires (released in 2010) has Belgium as production country but France for the last two sections. I think it should be Belgium everywhere.\nLink to TMDB page if needed: https://www.themoviedb.org/movie/65997-vampires?language=fr\nA screenshot is attached as well.",
-      "author_key": "Golden Fox",
-      "posted_at": "2026-12-30T21:21:54.597Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "🖼 Artwork/Metadata"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 3,
-      "activity_7d": 3,
-      "comments": [
-        {
-          "text": "hello. i might be wrong here, but production country means ... where it was filmed. the stamp shows france because it's a french movie at least tmdb say so",
-          "date": "2026-12-30T21:54:06.623Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Silver Finch",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "Hi!\nI might be wrong too, I just thought it was odd. I haven't seen anything on tmdb stating that it was a french movie, would you mind point it out to me? Also, I was thinking Belgium was the correct country since the director is belgian. But again I might be wrong and I apologize if that's the case. \n\nThanks for the quick response!",
-          "date": "2026-12-30T22:02:39.209Z",
-          "is_team": false,
-          "author_key": "Golden Fox",
-          "reactions": []
-        },
-        {
-          "text": "it's not just about the director. who gave the money, found, production, etc.\nit's a hard area i'd say ... but if director the matter way more US movies would be around, if you know what i mean.\na movie can be an US movie even if every actor, director is from china for example. and the opposite is possible ofc..\nbelgium appear there because it's where the story is going and they filmed there.\ni said it's a french movie because, everything else is set to french on tmdb (origin country, language, etc).",
-          "date": "2026-12-31T06:50:29.448Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Silver Finch",
-          "team_name": "megtortem",
-          "reactions": []
-        }
-      ],
-      "images": [
-        {
-          "url": "./assets/bugs/1587943842395463770/1587943842642919626.webp"
-        }
-      ]
-    },
     {
       "id": "1588591747368226910",
       "title": "Movie and comments mismatch",
@@ -157,73 +106,6 @@
           "date": "2027-01-01T14:18:29.909Z",
           "is_team": false,
           "author_key": "Amber Badger",
-          "reactions": []
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "1587832198407528579",
-      "title": "Supermodelme: make it or break it",
-      "body": "Hi! This one´s missing from the database, could you please add it? \n\nthanks",
-      "author_key": "Sage Otter",
-      "posted_at": "2026-12-30T13:58:16.596Z",
-      "status": "open",
-      "resolved_at": null,
-      "terminal_attribution": null,
-      "tags": [
-        "📺 TMDB",
-        "🔢 Episode Count"
-      ],
-      "status_tags": [],
-      "reactors_unique": 0,
-      "score": 0,
-      "reactions": [],
-      "comments_count": 5,
-      "activity_7d": 5,
-      "comments": [
-        {
-          "text": "the show is in TMDB https://www.themoviedb.org/tv/347509-supermodelme-make-it-or-break-it/edit",
-          "date": "2026-12-30T14:09:10.021Z",
-          "is_team": false,
-          "author_key": "Sage Otter",
-          "reactions": []
-        },
-        {
-          "text": "or it could be add to SuperModelMe as season 7. there is also a season 8 which was the male version",
-          "date": "2026-12-30T14:10:29.958Z",
-          "is_team": false,
-          "author_key": "Sage Otter",
-          "reactions": []
-        },
-        {
-          "text": "hello, if you added this to tmdb - and as far as i can see you did that - wait a few hours and it will appear in Refract. worst case is tomorrow morning",
-          "date": "2026-12-30T14:49:14.606Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Azure Heron",
-          "team_name": "megtortem",
-          "reactions": []
-        },
-        {
-          "text": "got it, cheers",
-          "date": "2026-12-30T14:53:14.903Z",
-          "is_team": false,
-          "author_key": "Sage Otter",
-          "reactions": [
-            {
-              "emoji": "👍",
-              "count": 1
-            }
-          ]
-        },
-        {
-          "text": "tmdb deleted that, i guess you got a reason why.\nhttps://www.themoviedb.org/tv/233911-supermodelme/season/7\nprobably that's why... not a new show it's an old show but different season",
-          "date": "2026-12-31T16:26:10.349Z",
-          "is_team": true,
-          "team_role": "mod",
-          "author_key": "Azure Heron",
-          "team_name": "megtortem",
           "reactions": []
         }
       ],
@@ -417,7 +299,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6463468961772236,
+      "score": 1.6452119232384226,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -465,7 +347,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.5073540145212756,
+      "score": 0.5070042503991389,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -655,7 +537,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.06086974645379401,
+      "score": 0.060827783538701684,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -717,7 +599,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.2075936267476393,
+      "score": 1.2067611253528179,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 1,
@@ -756,7 +638,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.06803799829909028,
+      "score": 0.06799109367221062,
       "reactions": [],
       "comments_count": 7,
       "activity_7d": 0,
@@ -841,7 +723,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.3858527321247449,
+      "score": 0.3855867296131593,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -1331,7 +1213,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 1.578218322313822,
+      "score": 1.5771303164436705,
       "reactions": [
         {
           "emoji": "💜",
@@ -1409,7 +1291,7 @@
         }
       ],
       "reactors_unique": 0,
-      "score": 10.027661646244974,
+      "score": 10.02074868966555,
       "reactions": [],
       "comments_count": 44,
       "activity_7d": 21,
@@ -2714,7 +2596,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.000050339007476015514,
+      "score": 0.00005030430433332792,
       "reactions": [
         {
           "emoji": "💗",
@@ -2796,7 +2678,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000016649060937420907,
+      "score": 0.000016637583263022953,
       "reactions": [
         {
           "emoji": "💜",
@@ -2828,7 +2710,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 4,
-      "score": 0.00005010822399643901,
+      "score": 0.00005007367995327317,
       "reactions": [
         {
           "emoji": "💜",
@@ -2964,7 +2846,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 2,
-      "score": 0.000054883887512914326,
+      "score": 0.00005484605118130756,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3107,7 +2989,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000009123918696552208,
+      "score": 0.000009117628770145761,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -3196,7 +3078,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000008244667774780858,
+      "score": 0.000008238983994020232,
       "reactions": [],
       "comments_count": 1,
       "activity_7d": 0,
@@ -3267,7 +3149,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 6.242978532323828e-7,
+      "score": 6.238674693498517e-7,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -3470,7 +3352,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.0000017755836383078646,
+      "score": 0.0000017743595710200195,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -3606,8 +3488,11 @@
       "author_key": "Lilac Tern",
       "posted_at": "2027-01-02T11:35:22.378Z",
       "status": "source",
-      "resolved_at": "2027-01-02T11:35:22.378Z",
-      "terminal_attribution": null,
+      "resolved_at": "2027-01-02T11:56:44.244Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T11:56:44.244Z",
+        "applied_by": "megtortem"
+      },
       "tags": [
         "📺 TMDB",
         "🔢 Episode Count",
@@ -3617,9 +3502,28 @@
       "reactors_unique": 0,
       "score": 0,
       "reactions": [],
-      "comments_count": 0,
-      "activity_7d": 0,
-      "comments": [],
+      "comments_count": 2,
+      "activity_7d": 2,
+      "comments": [
+        {
+          "text": "as you just said... black cover is wrong on tmdb, that's why it's wrong on here too.\nhttps://www.themoviedb.org/tv/73223-black-clover/discuss/6b30e1acb3641f3889dc45e9\nit was reported already and when they solve it (or if our own catalog came out earlier.. one of the two) it will be solved.\nthanks your patience and your understanding.",
+          "date": "2027-01-02T11:58:19.375Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Azure Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "on The Reincarnated Elf Left ... - should be fine at least not dec 31 is now.",
+          "date": "2027-01-02T12:00:06.401Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Azure Sparrow",
+          "team_name": "megtortem",
+          "reactions": []
+        }
+      ],
       "images": []
     },
     {
@@ -3677,7 +3581,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.8526425327964042,
+      "score": 1.8513653419778238,
       "reactions": [],
       "comments_count": 11,
       "activity_7d": 11,
@@ -3824,7 +3728,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.947646861295539,
+      "score": 1.9463041755668848,
       "reactions": [],
       "comments_count": 10,
       "activity_7d": 10,
@@ -4091,7 +3995,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.6121945607330737,
+      "score": 1.6110831320282464,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 3,
@@ -4115,6 +4019,76 @@
           "date": "2026-12-31T07:40:28.087Z",
           "is_team": false,
           "author_key": "Ochre Robin",
+          "reactions": []
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "1587832198407528579",
+      "title": "Supermodelme: make it or break it",
+      "body": "Hi! This one´s missing from the database, could you please add it? \n\nthanks",
+      "author_key": "Sage Otter",
+      "posted_at": "2026-12-30T13:58:16.596Z",
+      "status": "source",
+      "resolved_at": "2027-01-02T12:04:06.965Z",
+      "terminal_attribution": {
+        "applied_at": "2027-01-02T12:04:06.965Z",
+        "applied_by": "megtortem"
+      },
+      "tags": [
+        "📺 TMDB",
+        "🔢 Episode Count"
+      ],
+      "status_tags": [],
+      "reactors_unique": 0,
+      "score": 0,
+      "reactions": [],
+      "comments_count": 5,
+      "activity_7d": 5,
+      "comments": [
+        {
+          "text": "the show is in TMDB https://www.themoviedb.org/tv/347509-supermodelme-make-it-or-break-it/edit",
+          "date": "2026-12-30T14:09:10.021Z",
+          "is_team": false,
+          "author_key": "Sage Otter",
+          "reactions": []
+        },
+        {
+          "text": "or it could be add to SuperModelMe as season 7. there is also a season 8 which was the male version",
+          "date": "2026-12-30T14:10:29.958Z",
+          "is_team": false,
+          "author_key": "Sage Otter",
+          "reactions": []
+        },
+        {
+          "text": "hello, if you added this to tmdb - and as far as i can see you did that - wait a few hours and it will appear in Refract. worst case is tomorrow morning",
+          "date": "2026-12-30T14:49:14.606Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Azure Heron",
+          "team_name": "megtortem",
+          "reactions": []
+        },
+        {
+          "text": "got it, cheers",
+          "date": "2026-12-30T14:53:14.903Z",
+          "is_team": false,
+          "author_key": "Sage Otter",
+          "reactions": [
+            {
+              "emoji": "👍",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "text": "tmdb deleted that, i guess you got a reason why.\nhttps://www.themoviedb.org/tv/233911-supermodelme/season/7\nprobably that's why... not a new show it's an old show but different season",
+          "date": "2026-12-31T16:26:10.349Z",
+          "is_team": true,
+          "team_role": "mod",
+          "author_key": "Azure Heron",
+          "team_name": "megtortem",
           "reactions": []
         }
       ],
@@ -4242,7 +4216,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.14333712843249366,
+      "score": 0.1432383134365325,
       "reactions": [
         {
           "emoji": "👍",
@@ -4387,7 +4361,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.7488417618111597,
+      "score": 0.748325518765983,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -4881,7 +4855,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000056056556352617154,
+      "score": 0.000056017911596369004,
       "reactions": [
         {
           "emoji": "👍",
@@ -4937,7 +4911,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00005876764022921561,
+      "score": 0.000058727126482390874,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5004,7 +4978,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000033224157948059395,
+      "score": 0.00003320125358915843,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -5111,7 +5085,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000007064720475758065,
+      "score": 0.000007059850137326479,
       "reactions": [],
       "comments_count": 4,
       "activity_7d": 0,
@@ -5250,7 +5224,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.000003649265196941472,
+      "score": 0.000003646749434768466,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5355,7 +5329,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000010497311946545383,
+      "score": 0.0000010490075218358183,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5528,7 +5502,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.2371838751518277,
+      "score": 0.23702036326958564,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5621,7 +5595,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 7.875655229885964e-7,
+      "score": 7.87022584220224e-7,
       "reactions": [],
       "comments_count": 3,
       "activity_7d": 0,
@@ -5786,7 +5760,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.34791180771905794,
+      "score": 0.34767196125184774,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -5874,7 +5848,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.6063589133326119,
+      "score": 0.6059408963524534,
       "reactions": [
         {
           "emoji": "✅",
@@ -6119,7 +6093,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 6.287698804009431,
+      "score": 6.283364135534365,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6511,7 +6485,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 3,
-      "score": 0.000001050976795979587,
+      "score": 0.0000010502522644573923,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6579,7 +6553,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.00021760228018242553,
+      "score": 0.0002174522676303916,
       "reactions": [
         {
           "emoji": "🛠️",
@@ -6741,7 +6715,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.00008097670413486195,
+      "score": 0.00008092087971044699,
       "reactions": [],
       "comments_count": 12,
       "activity_7d": 0,
@@ -6888,7 +6862,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 0.000005261190372201331,
+      "score": 0.000005257563367034821,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7060,7 +7034,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 0,
-      "score": 1.1267809160829359e-7,
+      "score": 1.1260041260572857e-7,
       "reactions": [],
       "comments_count": 2,
       "activity_7d": 0,
@@ -7103,7 +7077,7 @@
       ],
       "status_tags": [],
       "reactors_unique": 1,
-      "score": 0.0000033258132555334384,
+      "score": 0.0000033235204774723188,
       "reactions": [
         {
           "emoji": "💜",
